@@ -1,0 +1,26 @@
+# Shipment Recognition Failure (SRF)
+
+**A Theory of Over-Optimization and Calibration Delay in Human-AI Systems**  
+*Version 1.0 — Conceptual Working Paper*  
+**Author:** Jeremy Beebe (Nuera Research & Development Lab)
+
+## Overview
+
+Human-AI collaboration enables rapid ideation, drafting, revision, and analysis. However, these same capabilities may introduce a previously underexamined failure mode: **Shipment Recognition Failure (SRF)**—the inability of a human, an AI system, or a human-AI team to reliably recognize when a deliverable has crossed a sufficient-quality threshold for external evaluation.
+
+This repository contains the Version 1.0 conceptual manuscript, vector feedback-loop figures, Zenodo submission metadata, and the primary development conversation archive.
+
+## Repository Structure
+
+- [`manuscript/SRF_V1_Manuscript.md`](manuscript/SRF_V1_Manuscript.md) — Complete V1 conceptual working paper (with academic-caution revisions, *Scope and Status of Claims*, and references)
+- [`manuscript/SRF_V1_Manuscript.pdf`](manuscript/SRF_V1_Manuscript.pdf) — PDF-ready manuscript compiled from the Markdown source
+- [`figures/`](figures/) — Vector SVG diagrams:
+  - `fig1_shipment_loop.svg` (The Shipment Loop)
+  - `fig2_evaluator_trust_loop.svg` (The Evaluator Trust Loop)
+  - `fig3_coupled_srf_dynamics.svg` (Coupled SRF System Dynamics)
+- [`zenodo/`](zenodo/) — Zenodo preprint metadata (`zenodo_metadata.json`) and finalized abstract (`zenodo_abstract.txt`)
+- [`archive/SRF_Development_Conversation_2026-11-28.md`](archive/SRF_Development_Conversation_2026-11-28.md) — Primary qualitative record of the theory's development and real-time self-referential observation
+
+## License
+
+This work is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

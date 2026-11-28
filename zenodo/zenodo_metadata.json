@@ -1,0 +1,29 @@
+{
+  "title": "Shipment Recognition Failure (SRF): A Theory of Over-Optimization and Calibration Delay in Human-AI Systems",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0.0",
+  "publication_date": "2026-11-28",
+  "creators": [
+    {
+      "name": "Beebe, Jeremy",
+      "affiliation": "Nuera Research & Development Lab"
+    }
+  ],
+  "description": "Version 1.0 conceptual theory paper introducing Shipment Recognition Failure (SRF), a proposed failure mode in human, AI, and human-AI collaborative systems in which a deliverable has crossed a sufficient threshold for external evaluation, yet participants continue internal optimization because the shipment threshold is not accurately recognized, trusted, or defended.",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Shipment Recognition Failure",
+    "SRF",
+    "Human-AI Collaboration",
+    "Calibration",
+    "Decision Theory",
+    "Feedback Loops",
+    "Productivity",
+    "AI-Assisted Research",
+    "Knowledge Work"
+  ],
+  "language": "eng",
+  "access_right": "open",
+  "notes": "Conceptual working paper (Version 1.0). No external funding."
+}
