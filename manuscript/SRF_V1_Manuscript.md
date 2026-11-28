@@ -24,11 +24,14 @@ This paper introduces formal definitions, conceptual mechanisms, feedback-loop m
 
 ---
 
-## Scope and Status of Claims
+## Scope, Status of Claims, and Shipping Posture
 
 This manuscript presents a conceptual framework rather than an empirically validated theory. The proposed mechanisms, interactions, and feedback loops should be understood as hypotheses intended to guide future investigation. The framework is offered as an explanatory model for observed patterns in human-AI collaboration and should not be interpreted as establishing causal relationships without further empirical study.
 
 SRF is not presented as a replacement for impostor syndrome, perfectionism, or procrastination. Rather, it is proposed as a framework describing threshold-recognition failures that may emerge from interactions among these and other processes.
+
+**Operational Shipping Posture (v1.0.0 Release Rationale):**  
+In adherence to the core thesis of this framework—that shipping is fundamentally an information-acquisition and calibration event rather than a claim of ultimate perfection—this Version 1.0.0 manuscript is explicitly released in its nascent, conceptual state. While further theoretical extensions, broader literature synthesis, and empirical trials remain open for development, continued internal revision prior to initial exposure would itself constitute an instance of Shipment Recognition Failure. It is shipped now specifically to expose the core model to external reality, critique, and calibration.
 
 ---
 

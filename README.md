@@ -8,6 +8,10 @@
 
 Human-AI collaboration enables rapid ideation, drafting, revision, and analysis. However, these same capabilities may introduce a previously underexamined failure mode: **Shipment Recognition Failure (SRF)**—the inability of a human, an AI system, or a human-AI team to reliably recognize when a deliverable has crossed a sufficient-quality threshold for external evaluation.
 
+### Release Posture: Why v1.0.0 is Shipped Now
+
+In practice and in research, Version 1.0.0 of this paper is deliberately shipped in its foundational conceptual state. While further empirical benchmarking, broader literature curation, and formal experiments remain to be done, prolonging internal optimization without real-world feedback would be a direct demonstration of the very failure mode the paper diagnoses. Shipping now treats release as a **measurement and calibration mechanism**, inviting external critique, refutation, and refinement.
+
 This repository contains the Version 1.0 conceptual manuscript, vector feedback-loop figures, Zenodo submission metadata, and the primary development conversation archive.
 
 ## Repository Structure
