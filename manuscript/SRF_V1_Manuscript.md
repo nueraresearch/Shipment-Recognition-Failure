@@ -116,17 +116,32 @@ AI generates positive assessments. Users perceive assessments as inflated or non
 
 ---
 
-## 7. Coupled System Dynamics
+## 7. Coupled System Dynamics, Nested Loops, and Multi-Agent Peer Contagion
 
-The loops are hypothesized to interact rather than operate independently. For example:
-1. Low internal confidence increases dependence on external or AI evaluation.
-2. Evaluator distrust reduces belief in available positive assessments.
-3. Shipment Recognition Failure delays external exposure.
-4. Calibration scarcity reinforces low internal confidence.
+The feedback mechanisms identified in this framework do not operate as isolated linear pathways. Rather, they function as **nested, compounding multi-scale feedback loops** where faster, local interactions compound and reinforce slower, structural cycles. Furthermore, these loops are not confined to a single individual: any "player" participating in the work—whether an AI agent, a co-author, a lab peer, or an organizational stakeholder—can inject and amplify threshold ambiguity across the collaborative network.
 
-The result is a self-reinforcing system in which optimization persists beyond its useful point (Figure 3).
+### 7.1 Multi-Tiered Nested Loop Architecture
 
-![Figure 3: Coupled SRF System Dynamics](../figures/fig3_coupled_srf_dynamics.png)
+The system can be modeled across three hierarchical tiers of compounding delay (Figure 4):
+
+1. **Inner Micro-Loop (Interaction & Revision Contagion — Hours to Days):**  
+   At the working interface, collaborators (human-human or human-AI) engage in real-time drafting and critique. When an AI agent generates uncalibrated praise or endless plausible variants, or when a peer reflexively suggests "one more experiment before we submit," the standard for shipment is subtly elevated. Because participants distrust easily generated praise or fear premature exposure, the team enters a high-frequency spin loop of internal generation.
+
+2. **Intermediate Meso-Loop (Project & Threshold Freeze — Weeks to Months):**  
+   The micro-level spin prevents the deliverable from crossing the exposure boundary. Even when the work has achieved sufficient viability for external feedback, the threshold is neither recognized nor defended. The resulting delay starves the project of empirical reality (critique, user behavior, citations), creating *calibration scarcity*. Without external ground truth, the team has only internal opinions to evaluate readiness, guaranteeing further delay.
+
+3. **Outer Macro-Loop (Identity & Recognition Starvation — Months to Years):**  
+   Because deliverables are repeatedly withheld, the external environment never generates the adoption and recognition signals (peer citations, grant awards, customer revenue, professional validation) that confirm competence. This absence of external recognition is unconsciously misattributed as proof of inadequacy ("the work is not recognized because it is not yet good enough"), deepening chronic impostor dynamics and driving standards even higher.
+
+![Figure 4: Nested Compounding Loops and Multi-Agent Peer Propagation](../figures/fig4_nested_compounding_loops.png)
+
+### 7.2 Peer Contagion and Distributed Threshold Ambiguity
+
+A critical corollary of this theory is that **any player in a collaboration can trigger or exacerbate SRF across the entire group**:
+
+- **Asymmetric Veto Power:** In collaborative and academic teams, the barrier to delaying shipment is almost always lower than the barrier to shipping. If any single collaborator expresses hesitation ("Are we sure this is ready?"), the group default shifts toward continued internal refinement.
+- **Uncalibrated AI Generation as Peer Pressure:** An AI agent that endlessly produces new caveats, counterarguments, and additional sections functions like an over-cautious peer whose infinite capacity for generation is confused with an objective deficit in readiness.
+- **Responsibility Diffusion:** When multiple peers collaborate without explicit, pre-committed shipment criteria, no individual player takes responsibility for defending the sufficiency boundary. Each player assumes other members require further perfection, creating a mutual consensus of delay.
 
 ---
 
