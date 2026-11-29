@@ -1,13 +1,13 @@
----
+﻿---
 title: "Shipment Recognition Failure (SRF): A Theory of Over-Optimization and Calibration Delay in Human-AI Systems"
 author: "Jeremy Beebe (Nuera Research & Development Lab)"
 date: "2026-11-28"
-version: "1.0"
+version: "1.0.0"
 ---
 
 **Author:** Jeremy Beebe  
 **Affiliation:** Independent Researcher, Nuera Research & Development Lab  
-**Version:** 1.0 (Conceptual Working Paper)  
+**Version:** 1.0.0 (Conceptual Working Paper)  
 **Date:** November 28, 2026  
 
 ---
@@ -68,7 +68,7 @@ SRF focuses on the transition from internal iteration to a defined external eval
 
 ## 3. Defining Shipment Recognition Failure
 
-The **unit of analysis** is a work episode: a person or team develops a particular work product for a stated next step, such as peer review, user testing, or stakeholder feedback. “Shipping” means making that version available to an external evaluator or use context that can provide relevant information. It does not imply public release, deployment, or completion of the entire project.
+The **unit of analysis** is a work episode: a person or team develops a particular work product for a stated next step, such as peer review, user testing, or stakeholder feedback. â€œShippingâ€ means making that version available to an external evaluator or use context that can provide relevant information. It does not imply public release, deployment, or completion of the entire project.
 
 **Readiness for the next evaluation** means that the work meets the minimum task-specific criteria needed for that evaluation to be informative. The criteria depend on the next step: a prototype may be ready for usability testing while still lacking production quality; a manuscript may be ready for peer critique while remaining a conceptual draft. Readiness is not the same as final quality.
 
@@ -107,7 +107,7 @@ In collaborative projects, unclear ownership of the shipment decision may make d
 | Revision-option inflation | Many plausible revisions are available at low effort | More post-readiness iteration when criteria are unclear |
 | Team decision rights | Shipment authority or responsibility is diffuse | Longer interval between readiness and exposure |
 
-The table summarizes candidate mechanisms, not validated constructs or measures. “Readiness” must be defined against a specific next evaluation, and researchers should assess whether these mechanisms add explanatory value beyond adjacent constructs.
+The table summarizes candidate mechanisms, not validated constructs or measures. â€œReadinessâ€ must be defined against a specific next evaluation, and researchers should assess whether these mechanisms add explanatory value beyond adjacent constructs.
 
 ---
 
@@ -170,11 +170,11 @@ The transcript is a reflexive vignette, not a case study or evidence that the pr
 
 The propositions state relationships that distinguish the proposed process model. Each requires a study that separates readiness for evaluation from final work quality.
 
-- **P1 — Criterion clarity:** Clear, stage-specific readiness criteria will be associated with a shorter interval between independent assessments of readiness and actual external evaluation, because collaborators have a shared stopping cue.
-- **P2 — Feedback value and trust calibration:** The greater the expected informativeness and credibility of the next external evaluator, the more likely a team is to seek that evaluation instead of another internal revision. The prediction concerns calibrated trust, not simply greater trust.
-- **P3 — Revision-option supply:** Greater availability of plausible AI-generated revisions will predict more post-readiness iteration when stopping criteria are ambiguous; clear criteria should weaken this relationship.
-- **P4 — Calibration feedback:** Longer delays after a work product is independently judged ready for a specified evaluation will predict greater uncertainty about readiness at later observations, which in turn will predict further delay.
-- **P5 — Team governance:** Ambiguous decision rights and the absence of an assigned shipment owner will strengthen the relationship between threshold ambiguity and post-readiness delay. A named decision owner and explicit criteria should weaken it.
+- **P1 â€” Criterion clarity:** Clear, stage-specific readiness criteria will be associated with a shorter interval between independent assessments of readiness and actual external evaluation, because collaborators have a shared stopping cue.
+- **P2 â€” Feedback value and trust calibration:** The greater the expected informativeness and credibility of the next external evaluator, the more likely a team is to seek that evaluation instead of another internal revision. The prediction concerns calibrated trust, not simply greater trust.
+- **P3 â€” Revision-option supply:** Greater availability of plausible AI-generated revisions will predict more post-readiness iteration when stopping criteria are ambiguous; clear criteria should weaken this relationship.
+- **P4 â€” Calibration feedback:** Longer delays after a work product is independently judged ready for a specified evaluation will predict greater uncertainty about readiness at later observations, which in turn will predict further delay.
+- **P5 â€” Team governance:** Ambiguous decision rights and the absence of an assigned shipment owner will strengthen the relationship between threshold ambiguity and post-readiness delay. A named decision owner and explicit criteria should weaken it.
 
 These propositions can be studied with version histories, time-stamped feedback, and independent domain reviewers who judge whether each version is adequate for the stated *next evaluation*. A longitudinal design can measure time from that readiness judgment to exposure and record the stated reason for each additional revision. Controlled studies can vary criterion clarity, evaluator reliability, and the availability of AI-generated alternatives. Measures should distinguish work quality, readiness for evaluation, trust calibration, revision activity, and time-to-exposure.
 
@@ -196,25 +196,26 @@ Future work should first establish whether independent reviewers can reliably id
 
 This paper proposes SRF as a process-level account of continued internal iteration after readiness for a specified external evaluation may have been reached. It connects a stopping decision to feedback value, trust calibration, AI-generated revision options, and team decision rights. The paper's contribution is a set of definitions, candidate mechanisms, and testable propositions; whether these ideas form a distinct and useful theory depends on empirical comparison with adjacent constructs.
 
-External evaluation can improve work by providing information unavailable through internal reasoning, but only when its expected value justifies the risks and costs of exposure. The model's central empirical question is when that value exceeds the value of another revision—and what prevents a person or team from recognizing or acting on the difference.
+External evaluation can improve work by providing information unavailable through internal reasoning, but only when its expected value justifies the risks and costs of exposure. The model's central empirical question is when that value exceeds the value of another revisionâ€”and what prevents a person or team from recognizing or acting on the difference.
 
 ---
 
 ## References
 
-- Anderson, C. J. (2003). The psychology of doing nothing: Forms of decision avoidance result from reason and emotion. *Psychological Bulletin*, 129(1), 139–167. https://doi.org/10.1037/0033-2909.129.1.139
-- Arkes, H. R., & Blumer, C. (1985). The psychology of sunk cost. *Organizational Behavior and Human Decision Processes*, 35(1), 124–140. https://doi.org/10.1016/0749-5978(85)90049-4
-- Ashford, S. J., De Stobbeleir, K., & Nujella, M. (2016). To seek or not to seek: Is that the only question? Recent developments in feedback-seeking literature. *Annual Review of Organizational Psychology and Organizational Behavior*, 3, 213–239. https://doi.org/10.1146/annurev-orgpsych-041015-062314
-- Caplin, A., Dean, M., & Martin, D. (2011). Search and satisficing. *American Economic Review*, 101(7), 2899–2922. https://doi.org/10.1257/aer.101.7.2899
-- Clance, P. R., & Imes, S. A. (1978). The impostor phenomenon in high achieving women: Dynamics and therapeutic intervention. *Psychotherapy: Theory, Research & Practice*, 15(3), 241–247. https://doi.org/10.1037/h0086006
-- Hewitt, P. L., & Flett, G. L. (1991). Perfectionism in the self and social contexts: Conceptualization, assessment, and association with psychopathology. *Journal of Personality and Social Psychology*, 60(3), 456–470. https://doi.org/10.1037/0022-3514.60.3.456
-- Klingbeil, A., Grützner, C., & Schreck, P. (2024). Trust and reliance on AI: An experimental study on the extent and costs of overreliance on AI. *Computers in Human Behavior*, 160, 108352. https://doi.org/10.1016/j.chb.2024.108352
-- Lee, J. D., & See, K. A. (2004). Trust in automation: Designing for appropriate reliance. *Human Factors*, 46(1), 50–80. https://doi.org/10.1518/hfes.46.1.50.30392
+- Anderson, C. J. (2003). The psychology of doing nothing: Forms of decision avoidance result from reason and emotion. *Psychological Bulletin*, 129(1), 139â€“167. https://doi.org/10.1037/0033-2909.129.1.139
+- Arkes, H. R., & Blumer, C. (1985). The psychology of sunk cost. *Organizational Behavior and Human Decision Processes*, 35(1), 124â€“140. https://doi.org/10.1016/0749-5978(85)90049-4
+- Ashford, S. J., De Stobbeleir, K., & Nujella, M. (2016). To seek or not to seek: Is that the only question? Recent developments in feedback-seeking literature. *Annual Review of Organizational Psychology and Organizational Behavior*, 3, 213â€“239. https://doi.org/10.1146/annurev-orgpsych-041015-062314
+- Caplin, A., Dean, M., & Martin, D. (2011). Search and satisficing. *American Economic Review*, 101(7), 2899â€“2922. https://doi.org/10.1257/aer.101.7.2899
+- Clance, P. R., & Imes, S. A. (1978). The impostor phenomenon in high achieving women: Dynamics and therapeutic intervention. *Psychotherapy: Theory, Research & Practice*, 15(3), 241â€“247. https://doi.org/10.1037/h0086006
+- Hewitt, P. L., & Flett, G. L. (1991). Perfectionism in the self and social contexts: Conceptualization, assessment, and association with psychopathology. *Journal of Personality and Social Psychology*, 60(3), 456â€“470. https://doi.org/10.1037/0022-3514.60.3.456
+- Klingbeil, A., GrÃ¼tzner, C., & Schreck, P. (2024). Trust and reliance on AI: An experimental study on the extent and costs of overreliance on AI. *Computers in Human Behavior*, 160, 108352. https://doi.org/10.1016/j.chb.2024.108352
+- Lee, J. D., & See, K. A. (2004). Trust in automation: Designing for appropriate reliance. *Human Factors*, 46(1), 50â€“80. https://doi.org/10.1518/hfes.46.1.50.30392
 - Sharma, M., Tong, M., Korbak, T., Duvenaud, D., Askell, A., Bowman, S. R., Cheng, N., Durmus, E., Hatfield-Dodds, Z., Johnston, S. R., Kravec, S., Maxwell, T., McCandlish, S., Ndousse, K., Rausch, O., Schiefer, N., Yan, D., Zhang, M., & Perez, E. (2024). Towards understanding sycophancy in language models. In *Proceedings of the International Conference on Learning Representations*. https://arxiv.org/abs/2310.13548
-- Simon, H. A. (1955). A behavioral model of rational choice. *The Quarterly Journal of Economics*, 69(1), 99–118. https://doi.org/10.2307/1884852
-- Staw, B. M. (1976). Knee-deep in the big muddy: A study of escalating commitment to a chosen course of action. *Organizational Behavior and Human Performance*, 16(1), 27–44. https://doi.org/10.1016/0030-5073(76)90005-2
-- Steel, P. (2007). The nature of procrastination: A meta-analytic and theoretical review of quintessential self-regulatory failure. *Psychological Bulletin*, 133(1), 65–94. https://doi.org/10.1037/0033-2909.133.1.65
+- Simon, H. A. (1955). A behavioral model of rational choice. *The Quarterly Journal of Economics*, 69(1), 99â€“118. https://doi.org/10.2307/1884852
+- Staw, B. M. (1976). Knee-deep in the big muddy: A study of escalating commitment to a chosen course of action. *Organizational Behavior and Human Performance*, 16(1), 27â€“44. https://doi.org/10.1016/0030-5073(76)90005-2
+- Steel, P. (2007). The nature of procrastination: A meta-analytic and theoretical review of quintessential self-regulatory failure. *Psychological Bulletin*, 133(1), 65â€“94. https://doi.org/10.1037/0033-2909.133.1.65
 - Sterman, J. D. (2000). *Business Dynamics: Systems Thinking and Modeling for a Complex World*. Irwin/McGraw-Hill.
-- Sweeny, K., Melnyk, D., Miller, W., & Shepperd, J. A. (2010). Information avoidance: Who, what, when, and why. *Review of General Psychology*, 14(4), 340–353. https://doi.org/10.1037/a0021288
-- Wan, Q., Hu, S., Zhang, Y., Wang, P., Wen, B., & Lu, Z. (2024). “It felt like having a second mind”: Investigating human-AI co-creativity in prewriting with large language models. *Proceedings of the ACM on Human-Computer Interaction*, 8(CSCW1), Article 84. https://doi.org/10.1145/3637361
-- Wrosch, C., Scheier, M. F., Miller, G. E., Schulz, R., & Carver, C. S. (2003). Adaptive self-regulation of unattainable goals: Goal disengagement, goal reengagement, and subjective well-being. *Personality and Social Psychology Bulletin*, 29(12), 1494–1508. https://doi.org/10.1177/0146167203256921
+- Sweeny, K., Melnyk, D., Miller, W., & Shepperd, J. A. (2010). Information avoidance: Who, what, when, and why. *Review of General Psychology*, 14(4), 340â€“353. https://doi.org/10.1037/a0021288
+- Wan, Q., Hu, S., Zhang, Y., Wang, P., Wen, B., & Lu, Z. (2024). â€œIt felt like having a second mindâ€: Investigating human-AI co-creativity in prewriting with large language models. *Proceedings of the ACM on Human-Computer Interaction*, 8(CSCW1), Article 84. https://doi.org/10.1145/3637361
+- Wrosch, C., Scheier, M. F., Miller, G. E., Schulz, R., & Carver, C. S. (2003). Adaptive self-regulation of unattainable goals: Goal disengagement, goal reengagement, and subjective well-being. *Personality and Social Psychology Bulletin*, 29(12), 1494â€“1508. https://doi.org/10.1177/0146167203256921
+
