@@ -9,7 +9,7 @@ OUTPUT_PDF="$MANUSCRIPT_DIR/SRF_V1_Manuscript.pdf"
 OUTPUT_DOCX="$MANUSCRIPT_DIR/SRF_V1_Manuscript.docx"
 
 echo "==> Compiling DOCX..."
-pandoc "$SOURCE_MD" -o "$OUTPUT_DOCX"
+pandoc "$SOURCE_MD" -o "$OUTPUT_DOCX" --resource-path=".:.."
 echo "    Generated: $OUTPUT_DOCX"
 
 echo "==> Compiling PDF..."
