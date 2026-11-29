@@ -239,7 +239,7 @@ This appendix applies the two axes of §3.1 to the public release history of thi
 
 Two anchors, neither clean. Commit `da7a666` (28 November 2026, 23:47 UTC) is the author's declaration that the manuscript was prepared for archival. Commit `57a4d64` (29 November 2026, 03:01 UTC) is the first commit carrying the minted version DOI, so the deposit cannot postdate it. The Zenodo record declares a publication date of 28 November, one day earlier: a metadata convention, not evidence of an earlier deposit. No git tag marks the deposited commit, so the baseline is inferred rather than recorded.
 
-Sixteen commits (8 h 20 min) separate the first release commit from the deposit, and twelve of them (3 h 14 min) fall after the archival declaration: CI configuration, a README expansion, subsection renumbering, a unicode pass, a change of LaTeX engine, author-name and ORCID standardization, an affiliation change, a badge replacement, a double-newline repair, and caption standardization for deposit.
+Sixteen commits (8 h 20 min) separate the first release commit from the deposit, and twelve of them (3 h 14 min) fall after the archival declaration: CI configuration, a merge of the CI branch, a README expansion, subsection renumbering, a unicode pass, a change of LaTeX engine, author-name and ORCID standardization, an affiliation change, a badge replacement, a double-newline repair, caption standardization for deposit, and the DOI addition that closes the window.
 
 ### A.2 The post-readiness window
 
