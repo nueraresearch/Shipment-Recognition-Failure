@@ -84,19 +84,19 @@ For empirical classification, researchers should independently establish whether
 
 The model proposes four interacting mechanisms. They describe candidate explanations for continued iteration; they are not established causes.
 
-### 5.1 Readiness-Criterion Ambiguity
+### 4.1 Readiness-Criterion Ambiguity
 
 When the next evaluation and its minimum readiness criteria are unclear, decision-makers have fewer stable cues for deciding when to stop internal work. This ambiguity may make any additional revision look plausibly necessary. The mechanism concerns the clarity of the *next-stage threshold*, not the difficulty of the work in general.
 
-### 5.2 Feedback-Value and Trust Calibration
+### 4.2 Feedback-Value and Trust Calibration
 
 External feedback has value only to the extent that it is timely, relevant, and credible. Trust research emphasizes appropriate reliance on the system's actual capabilities (Lee & See, 2004). Sycophantic language-model behavior is documented in controlled evaluations (Sharma et al., 2024), which gives a concrete reason to examine whether users discount AI assessments. The model predicts that poorly calibrated trust in an evaluator, in either direction, can reduce the perceived information value of external feedback.
 
-### 5.3 Revision-Option Inflation and Delay Cost
+### 4.3 Revision-Option Inflation and Delay Cost
 
 An AI collaborator may supply many plausible revisions at low effort. The model proposes that, when no stopping rule is explicit, the availability of more options can be mistaken for evidence that the current version is not ready. At the same time, the costs of delay (lost feedback, delayed learning, and missed opportunity) may be less visible than potential benefits of another revision. This mechanism is consistent with questions raised by satisficing, decision-avoidance, and procrastination research (Caplin et al., 2011; Anderson, 2003; Steel, 2007), but the proposed AI-specific interaction remains to be tested.
 
-### 5.4 Team Decision Rights and Threshold Defense
+### 4.4 Team Decision Rights and Threshold Defense
 
 In collaborative projects, unclear ownership of the shipment decision may make delay easier than action. A team may lack a shared readiness criterion, a named decision owner, or a process for recording why a further revision is necessary. This is proposed as a team-level mechanism; the manuscript does not assume that one dissenting collaborator always causes delay. Feedback-seeking research suggests that interpersonal and group costs can shape how people seek or avoid information (Ashford et al., 2016), motivating direct study of team decision rules.
 
@@ -218,4 +218,5 @@ External evaluation can improve work by providing information unavailable throug
 - Sweeny, K., Melnyk, D., Miller, W., & Shepperd, J. A. (2010). Information avoidance: Who, what, when, and why. *Review of General Psychology*, 14(4), 340â€“353. https://doi.org/10.1037/a0021288
 - Wan, Q., Hu, S., Zhang, Y., Wang, P., Wen, B., & Lu, Z. (2024). â€œIt felt like having a second mindâ€: Investigating human-AI co-creativity in prewriting with large language models. *Proceedings of the ACM on Human-Computer Interaction*, 8(CSCW1), Article 84. https://doi.org/10.1145/3637361
 - Wrosch, C., Scheier, M. F., Miller, G. E., Schulz, R., & Carver, C. S. (2003). Adaptive self-regulation of unattainable goals: Goal disengagement, goal reengagement, and subjective well-being. *Personality and Social Psychology Bulletin*, 29(12), 1494â€“1508. https://doi.org/10.1177/0146167203256921
+
 
