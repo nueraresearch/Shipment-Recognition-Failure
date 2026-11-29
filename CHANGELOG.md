@@ -35,7 +35,9 @@ so a patch release corrects how the model is presented, not what it claims.
   printed once, as the caption. Figure 3 now follows the paragraph that discusses it, as figures
   1 and 4 already did. Figures 1 and 2 are placed in place; figures 3 and 4 float to the top of
   the following page, so no page holds two diagrams and no figure page is left without prose:
-  every figure page now carries 199–250 words. The PDF is 16 pages.
+  every figure page now carries 199–250 words. The PDF is 16 pages. Each image carries an
+  explicit `width=6.5in`, so the PDF and DOCX render the four diagrams at the same size instead
+  of 6.50in and 5.83in.
 
 ### Notes
 

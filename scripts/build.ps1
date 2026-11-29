@@ -40,7 +40,11 @@ if (-not (Get-Command pandoc -ErrorAction SilentlyContinue)) {
 Push-Location $ManuscriptDir
 try {
     Write-Host "==> Compiling DOCX..." -ForegroundColor Cyan
-    pandoc "SRF_V1_Manuscript.md" -o "SRF_V1_Manuscript.docx" --resource-path=".:.."
+    # reference.docx fixes Letter page geometry at 1in margins; without it pandoc assumes 1.33in
+    # margins and clamps every image to 5.83in, disagreeing with the PDF's 6.5in figures.
+    pandoc "SRF_V1_Manuscript.md" -o "SRF_V1_Manuscript.docx" `
+        --resource-path=".:.." `
+        --reference-doc=reference.docx
     Write-Host "   Generated: $OutputDocx" -ForegroundColor Green
 
     Write-Host "==> Compiling PDF..." -ForegroundColor Cyan

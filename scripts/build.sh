@@ -32,7 +32,12 @@ sha256_of_stdin() {
 cd "$MANUSCRIPT_DIR"
 
 echo "==> Compiling DOCX..."
-pandoc "SRF_V1_Manuscript.md" -o "SRF_V1_Manuscript.docx" --resource-path=".:.."
+# reference.docx sets Letter page geometry with 1in margins. Pandoc's built-in reference
+# document declares none, so it assumes 1.33in margins, clamps every image to the resulting
+# 5.83in text width, and the DOCX disagrees with the PDF's 6.5in figures.
+pandoc "SRF_V1_Manuscript.md" -o "SRF_V1_Manuscript.docx" \
+    --resource-path=".:.." \
+    --reference-doc=reference.docx
 echo "    Generated: $OUTPUT_DOCX"
 
 echo "==> Compiling PDF..."

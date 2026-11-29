@@ -39,6 +39,8 @@ Run from repo root or inside `scripts/`:
 
 Both outputs are compiled from inside `manuscript/` so the manuscript's `../figures/...` references resolve; compiling the DOCX from the repository root silently replaces every figure with its alt text.
 
+The DOCX build passes `--reference-doc=manuscript/reference.docx`, which sets Letter page geometry with 1in margins. Pandoc's built-in reference document declares no page size or margins, so pandoc assumes 1.33in margins and clamps every image to the resulting 5.83in text width — the PDF, with its 1in margins, renders the same figures at 6.50in. The reference document is a build input; `BUILD-INFO` hashes the manuscript and figures but not this file.
+
 ### Artifact provenance
 
 On success, both build scripts write `manuscript/BUILD-INFO`, recording the version, a SHA-256 of the manuscript, a digest of the figures, the pandoc version, the PDF engine used and the build time. Commit that file with the artifacts: it is the record of how they were produced.
