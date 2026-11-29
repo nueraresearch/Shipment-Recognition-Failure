@@ -1,0 +1,6 @@
+version=1.1.0
+source_sha256=049cb67014f298d15b6085c8c6524e47734b966518484c1c9993dec1f5b824c4
+figures_sha256=006077ec9d9a36d3f6acad8c94b7fb6aa83c0baacccbdf2d27fa53d88845fd9f
+pandoc=pandoc 3.14
+engine=tectonic
+built=2026-11-29T22:06:07Z

@@ -26,18 +26,32 @@ sha256_of_stdin() {
     fi
 }
 
+# Both outputs are built from inside manuscript/ so the manuscript's `../figures/...` references
+# resolve. Building the DOCX from the repo root instead resolves them outside the repo, and
+# pandoc silently replaces every figure with its alt text.
+cd "$MANUSCRIPT_DIR"
+
 echo "==> Compiling DOCX..."
-pandoc "$SOURCE_MD" -o "$OUTPUT_DOCX" --resource-path=".:.."
+pandoc "SRF_V1_Manuscript.md" -o "SRF_V1_Manuscript.docx" --resource-path=".:.."
 echo "    Generated: $OUTPUT_DOCX"
 
 echo "==> Compiling PDF..."
-ENGINE="xelatex"
-if ! command -v xelatex >/dev/null 2>&1; then
-    ENGINE="pdflatex"
-    echo "    xelatex not found; falling back to pdflatex"
-fi
+# An engine that exists but cannot start (a missing shared library, say) must not be chosen,
+# so each candidate is tested by running it rather than by looking it up on PATH.
+usable_engine() { command -v "$1" >/dev/null 2>&1 && "$1" --version >/dev/null 2>&1; }
 
-cd "$MANUSCRIPT_DIR"
+ENGINE=""
+# xelatex first (best Unicode handling), then tectonic (fetches its own packages, so it works where
+# a bare LaTeX install is missing styles), then pdflatex as the last resort.
+for candidate in xelatex tectonic pdflatex; do
+    if usable_engine "$candidate"; then ENGINE="$candidate"; break; fi
+done
+if [[ -z "$ENGINE" ]]; then
+    echo "    no usable TeX engine: need xelatex, pdflatex or tectonic on PATH" >&2
+    exit 1
+fi
+[[ "$ENGINE" == "xelatex" ]] || echo "    using $ENGINE"
+
 pandoc "SRF_V1_Manuscript.md" -o "SRF_V1_Manuscript.pdf" \
     --pdf-engine="$ENGINE" \
     --resource-path=".:.." \

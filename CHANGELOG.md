@@ -18,14 +18,19 @@ so a patch release corrects how the model is presented, not what it claims.
   declaration, then ten post-deposit commits in ninety-five minutes. Classified indeterminate.
 - **`VERSION` and `scripts/set-version.sh`.** One command rewrites every published version
   string, regenerates the Zenodo payload copy, and sweeps for the superseded version;
-  `--check` fails when a surface declares the wrong version. `scripts/build.sh` runs it
-  before compiling.
+  `--check` fails when a surface declares the wrong version. Each build writes
+  `manuscript/BUILD-INFO` (version, manuscript and figure hashes, toolchain) and
+  `--check-build` compares that record with `VERSION` and the sources before a commit or deposit.
 
 ### Changed
 
 - §11 points at §3.1; §8 points at Appendix A.
 - The manuscript's `Publication Status` and every metadata file move together because they are
   generated from `VERSION`, not maintained by hand.
+- **Build:** the DOCX is compiled from `manuscript/` so its four figures embed instead of being
+  replaced by alt text; the PDF engine is chosen by running each candidate (`xelatex`, then
+  `tectonic`, then `pdflatex`); the artifact check moved out of the build into
+  `release.sh`, and `.docx`/`.pdf` are rebuilt at 1.1.0.
 
 ### Notes
 

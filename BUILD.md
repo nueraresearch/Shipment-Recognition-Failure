@@ -29,10 +29,15 @@ Run from repo root or inside `scripts/`:
 
 ### Prerequisites for Local Compilation:
 - [Pandoc](https://pandoc.org/) (>= 2.19)
-- LaTeX distribution:
+- A LaTeX engine, one of:
   - Windows: [MiKTeX](https://miktex.org/) or [TeX Live](https://tug.org/texlive/)
   - Linux: `sudo apt install pandoc texlive-xetex texlive-latex-extra`
   - macOS: `brew install pandoc basictex`
+  - Anywhere, no root and no TeX distribution: [Tectonic](https://tectonic-typesetting.github.io/), a single static binary that fetches its own packages
+
+`scripts/build.sh` tests each engine by running it, preferring `xelatex`, then `tectonic`, then `pdflatex`, and fails with a clear message if none starts. Testing matters: a TeX binary can be installed yet unable to run (a missing shared library), and a bare `pdflatex` install can lack styles such as `caption.sty`.
+
+Both outputs are compiled from inside `manuscript/` so the manuscript's `../figures/...` references resolve; compiling the DOCX from the repository root silently replaces every figure with its alt text.
 
 ### Artifact provenance
 

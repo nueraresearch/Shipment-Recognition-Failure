@@ -46,7 +46,7 @@ try {
     Write-Host "==> Compiling PDF..." -ForegroundColor Cyan
     # Prefer xelatex: it handles the manuscript's non-ASCII text (Grützner, em dashes) natively.
     # pdflatex routes those through inputenc and can abort on a character it has no mapping for.
-    $Engine = if (Get-Command xelatex -ErrorAction SilentlyContinue) { "xelatex" } elseif (Get-Command pdflatex -ErrorAction SilentlyContinue) { "pdflatex" } else { throw "Neither xelatex nor pdflatex found in PATH." }
+    $Engine = if (Get-Command xelatex -ErrorAction SilentlyContinue) { "xelatex" } elseif (Get-Command pdflatex -ErrorAction SilentlyContinue) { "pdflatex" } elseif (Get-Command tectonic -ErrorAction SilentlyContinue) { "tectonic" } else { throw "No TeX engine found in PATH: need xelatex, pdflatex or tectonic." }
     if ($Engine -eq "pdflatex") {
         Write-Warning "xelatex not found; falling back to pdflatex. Non-ASCII characters in the manuscript may fail to compile."
     }
