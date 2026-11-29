@@ -24,7 +24,7 @@
 
   <!-- Upper Left: Additional Evaluation -->
   <rect x="25" y="130" width="180" height="42" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
-  <text x="115" y="156" text-anchor="middle" font-size="13" fill="#1f2937">Additional Evaluation</text>
+  <text x="115" y="156" text-anchor="middle" font-size="13" fill="#1f2937">Internal Re-assessment</text>
 
   <!-- Arrows -->
   <path d="M 370 71 Q 445 71 445 126" fill="none" stroke="#1f2937" stroke-width="2" marker-end="url(#arrow)"/>

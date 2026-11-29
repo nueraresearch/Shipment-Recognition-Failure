@@ -89,7 +89,7 @@ Let `N_e(t)` denote the expected net decision value of external evaluation at ti
 
 Two axes are used in this paper to keep the definition from absorbing every long revision history. Both are scored from records an independent reader could inspect: independent readiness assessments, dated revisions, and the agreed date of the next evaluation.
 
-**Criterion-traceability.** For each revision made after independent assessors judged the version ready for the stated next evaluation, was that revision required by a criterion stated before the episode began? A repair traceable to an explicit, pre-registered criterion is correction. A revision that cannot be traced to any such criterion is a candidate instance of SRF. Where no criteria were stated at all, the revision is classified as **indeterminate** rather than as SRF: unstated criteria are the first mechanism under test, and scoring them as the outcome would test nothing. For such episodes, assessors should reconstruct the criteria the project was operating under and report the reconstruction as an inference.
+**Criterion-traceability.** For each revision made after independent assessors judged the version ready for the stated next evaluation, was that revision required by a criterion stated before the episode began? A repair traceable to an explicit, pre-registered criterion is correction. A revision that cannot be traced to any such criterion is a candidate instance of SRF. Where no criteria were stated at all, the revision is classified as **indeterminate** rather than as SRF: unstated criteria are the first mechanism under test, and scoring them as the outcome would test nothing. Only a criterion written down before the episode began qualifies. A criterion that a reader can reconstruct from the artifact's function but that was never written down, a *structural* criterion, is treated as unstated for scoring: reconstructing it is the inference this axis exists to expose, and counting it as a pre-existing rule would let an unstated standard of care pass as one. Where several criteria apply, the revision takes the least favourable of their verdicts. For such episodes, assessors should reconstruct the criteria the project was operating under and report the reconstruction as an inference.
 
 **Cost against the evaluation window.** The comparison of expected net value is not observable and is not scored. Three observable proxies stand in for it: whether an evaluation window that had been agreed passed unused; whether revisions continued after the agreed date of the next evaluation without that evaluation being requested or conducted; and whether the delay exceeded the interval the project itself expected between readiness and evaluation. A revision that is defensible yet extends past all three is a candidate instance of SRF. A revision that repairs a defect the scheduled evaluation would itself have surfaced is not, because the repair changes what that evaluation could test.
 
@@ -153,7 +153,7 @@ The proposed shipment loop represents delayed exposure reducing external feedbac
 
 ### 5.2 Evaluator-Trust Loop
 
-The trust loop depicts one proposed pathway: an evaluator gives positive assessments; users perceive those assessments as poorly calibrated; trust in the evaluator declines; and users seek more internal evaluation rather than external feedback (Figure 2). This is a hypothesis about some evaluators and contexts, not a general claim that users distrust AI.
+The trust loop depicts one proposed pathway: an evaluator gives positive assessments; users perceive those assessments as poorly calibrated; trust in the evaluator declines; and users re-assess the work internally rather than requesting external feedback (Figure 2). The figure diagrams the internal branch only: its closing link runs from internal re-assessment back to AI evaluation, and it does not model the separate decision to approach an outside evaluator, which is the relationship P2 states. This is a hypothesis about some evaluators and contexts, not a general claim that users distrust AI.
 
 ![The Evaluator Trust Loop](../figures/fig2_evaluator_trust_loop.png){width=6.5in}
 
@@ -257,18 +257,18 @@ Criteria are labeled by provenance: explicit (written in the repository before t
 | C4 | One version, one DOI, one date, consistently | Explicit |
 | C5 | Loop diagrams carry link polarity and loop identifier | External |
 
-C3 and C4 are written down: the README describes the PDF and DOCX as strictly derived artifacts and states a versioning policy, and BUILD.md documents both local builds. C1 follows from what an archival deposit is for. C2 is the author's standard, asserted here for the first time. C5 is the convention of Sterman (2000), cited in Section 5, and was never stated for these figures.
+C3 and C4 are written down: the README describes the PDF and DOCX as strictly derived artifacts and states a versioning policy, and BUILD.md documents both local builds. C1 follows from what an archival deposit is for, so it is recorded here but does not qualify as traceable under the rule in §3.1. C2 is the author's standard, asserted here for the first time. C5 is the convention of Sterman (2000), cited in Section 5, and was never stated for these figures.
 
-Scoring follows §3.1: traceable where C1 to C4 required the change; indeterminate where only C2 or C5 did, since those criteria were never written down; derived where it follows from earlier rows.
+Scoring follows §3.1's rule that only a criterion written down before the window opened qualifies. C3 and C4 are written down, so a change they require is traceable. C1, C2 and C5 are not written down, so a change required only by them is indeterminate whatever its merit. A row requiring more than one criterion takes the least favourable verdict; a row that only restates an earlier decision is derived and is excluded from the count.
 
 ### A.4 Scoring of the window
 
 | # | Commit | Change | Criterion and verdict |
 |---|---|---|---|
-| 1 | `23b42c9` | UTF-8 repair; Grützner | C1: yes |
+| 1 | `23b42c9` | UTF-8 repair; Grützner | C1: indeterminate |
 | 2 | `15aa70b` | Deleted unbuilt HTML | C3: yes |
 | 3 | `7a85f73` | H1-H5 vs P1-P5; formal model | C2: indeterminate |
-| 4 | `1f5eefd` | Figures: 300 DPI, polarities, R1-R3 | C1, C3: traceable; C5: indeterminate |
+| 4 | `1f5eefd` | Figures: 300 DPI, polarities, R1-R3 | C3: traceable; C1, C5: indeterminate |
 | 5 | `7821a38` | False CI claim removed | C2: indeterminate |
 | 6 | `b104bb0` | xelatex over pdflatex | C3: yes |
 | 7 | `d382290` | Phantom Makefile removed | C2: indeterminate |
@@ -278,11 +278,11 @@ Scoring follows §3.1: traceable where C1 to C4 required the change; indetermina
 
 Three rows need a note. Row 3 repaired a README that still called the propositions hypotheses H1 to H5 from an earlier draft, while Section 9 has always used P1 to P5. Row 4 is the one genuine mixture: the re-render repaired PNGs that did not match their SVG frames, while the polarity and loop labels implement C5 and added a visible claim about the model. Row 6 reversed an engine change introduced during pre-deposit iteration. Row 10's DOI half was a factual error; the changelog answered no prior criterion.
 
-Four of the nine substantive changes are traceable, five indeterminate, one derived. Counting accuracy of claims as an established criterion would move three of the five indeterminate rows to traceable; that criterion is not established, which is precisely why they are indeterminate rather than scored.
+Three of the nine substantive changes are traceable, six indeterminate, one derived. Row 1 is indeterminate rather than traceable only because C1 was never written down; the repair was plainly right, which is the case the third category exists to record without crediting as the construct's own success. Counting accuracy of claims as an established criterion would move rows 3, 5 and 7 to traceable, leaving six traceable and three indeterminate; that criterion is not established, which is precisely why they are indeterminate rather than scored.
 
 ### A.5 Mechanism inventory
 
-Scored against the four conditions of Section 4: readiness-criterion ambiguity present in latent form, since the criteria that decided five of the nine repairs (C2 and C5) existed only as judgement; low confidence in external feedback absent, since the findings were acted on directly; high supply of plausible revisions absent, since revisions were bounded by defects found rather than by option availability; weak decision rights absent, since there was one author and no ambiguity. The initiating condition held and the three amplifiers did not, which is the configuration for a single weak turn of the loop rather than a compounding one.
+Scored against the four conditions of Section 4: readiness-criterion ambiguity present in latent form, since the criteria that decided six of the nine repairs (C1, C2 and C5) existed only as judgement; low confidence in external feedback absent, since the findings were acted on directly; high supply of plausible revisions absent, since revisions were bounded by defects found rather than by option availability; weak decision rights absent, since there was one author and no ambiguity. The initiating condition held and the three amplifiers did not, which is the configuration for a single weak turn of the loop rather than a compounding one.
 
 ### A.6 Threats to validity
 
@@ -295,7 +295,7 @@ Scored against the four conditions of Section 4: readiness-criterion ambiguity p
 
 ### A.7 Verdict
 
-Under the rule in §3.1 the episode is classified **indeterminate**, not SRF. Nine substantive revisions followed the readiness declaration: four traceable, five indeterminate, none non-traceable. No cost proxy was met, and two of the three were not even measurable, because the project had agreed no evaluation date and so had nothing for "window passed unused" or "revision after the agreed date" to test against. At the provisional half threshold an indeterminate share of five in nine blocks either label, and the classification survives at one third. At two thirds it would become correction, since five in nine falls short of that bound. Because the verdict changes across the sensitivity range, the episode is reported as indeterminate at the episode level, and it neither confirms nor disconfirms the construct. It is the clearest illustration available of why the third category is needed: scored as a confirming instance it would be an easy target, since every revision was defensible.
+Under the rule in §3.1 the episode is classified **indeterminate**, not SRF. Nine substantive revisions followed the readiness declaration: three traceable, six indeterminate, none non-traceable. No cost proxy was met, and two of the three were not even measurable, because the project had agreed no evaluation date and so had nothing for "window passed unused" or "revision after the agreed date" to test against. An indeterminate share of six in nine meets the predominance bound at the provisional half threshold, and keeps meeting it at one third and at two thirds, so the classification does not depend on where the threshold is set and the rule for a verdict that changes across the range is never triggered. The episode therefore neither confirms nor disconfirms the construct. It is the clearest illustration available of why the third category is needed: scored as a confirming instance it would be an easy target, since every revision was defensible.
 
 The mechanism evidence in A.5 is nonetheless informative: it is the configuration of a single weak turn of a loop rather than a compounding one, because the initiating condition held while the three amplifiers did not. That is the configuration the propositions should be tested against first.
 

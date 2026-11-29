@@ -39,6 +39,24 @@ so a patch release corrects how the model is presented, not what it claims.
   explicit `width=6.5in`, so the PDF and DOCX render the four diagrams at the same size instead
   of 6.50in and 5.83in.
 
+### Fixed
+
+- **Appendix A counted an unwritten criterion as traceable.** §3.1 makes a revision traceable
+  only to a criterion *stated* before the episode, but A.3 scored C1 — structural, and never
+  written down — as qualifying. The rule is now the governing reading: C1, C2 and C5 are
+  recorded as criteria but do not qualify, and a row required by several criteria takes the
+  least favourable verdict. Row 1 moves from traceable to indeterminate, so the counts are
+  **three traceable, six indeterminate, none non-traceable**, and A.7's remark that the
+  classification would become correction at two thirds no longer holds: six in nine meets the
+  bound at one third, one half and two thirds alike, so the verdict no longer depends on the
+  threshold.
+- **Figure 2's closing node was ambiguous.** It read `Additional Evaluation`, so the R2 loop
+  could be read as distrust driving *requests* for external evaluation — the opposite of P2,
+  which predicts that a more credible external evaluator makes that request more likely. The
+  node now reads `Internal Re-assessment`, and §5.2 states that the figure diagrams the
+  internal branch only and does not model the decision to approach an outside evaluator. The
+  PNG is re-rendered from its SVG at 1950 px wide with 300 DPI metadata.
+
 ### Notes
 
 - Release dates are still edited by hand; the script reports the four locations.
