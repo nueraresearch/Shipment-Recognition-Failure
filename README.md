@@ -118,7 +118,8 @@ Prolonging internal polishing without external exposure would itself constitute 
 ├── manuscript/
 │   ├── SRF_V1_Manuscript.md    # Primary source manuscript in GitHub Flavored Markdown
 │   ├── SRF_V1_Manuscript.pdf   # Publication-ready compiled PDF (XeLaTeX / pdflatex)
-│   └── SRF_V1_Manuscript.docx  # Compiled Word document
+│   ├── SRF_V1_Manuscript.docx  # Compiled Word document
+│   └── BUILD-INFO              # What built the binaries: version, source and figure hashes
 ├── scripts/
 │   ├── build.ps1               # Local Windows PowerShell compilation script
 │   ├── build.sh                # Local POSIX / Linux / macOS compilation script

@@ -34,14 +34,19 @@ Run from repo root or inside `scripts/`:
   - Linux: `sudo apt install pandoc texlive-xetex texlive-latex-extra`
   - macOS: `brew install pandoc basictex`
 
-### Prerequisites for the artifact version check:
+### Artifact provenance
 
-After compiling, both scripts read the version out of the built PDF and DOCX and **fail the build** if either disagrees with `VERSION`. `scripts/build.sh` calls `scripts/set-version.sh --check-artifacts`; `scripts/build.ps1` performs the same check natively, so Windows needs no Git Bash. Both fail, rather than skipping, when an artifact cannot be read at all.
+On success, both build scripts write `manuscript/BUILD-INFO`, recording the version, a SHA-256 of the manuscript, a digest of the figures, the pandoc version, the PDF engine used and the build time. Commit that file with the artifacts: it is the record of how they were produced.
 
-- `pdftotext`, from poppler-utils, to read the PDF:
-  - Debian / Ubuntu: `sudo apt install poppler-utils`
-  - macOS: `brew install poppler`
-  - Windows: MiKTeX ships `pdftotext`; otherwise install poppler and put it on `PATH`
-- `unzip`, to read `word/document.xml` inside the DOCX on Linux and macOS (present by default). `build.ps1` reads the DOCX through `System.IO.Compression` and does not need it.
+```
+version=<VERSION>
+source_sha256=<hash of manuscript/SRF_V1_Manuscript.md>
+figures_sha256=<digest over figures/*.png then figures/*.svg>
+pandoc=pandoc <version>
+engine=xelatex
+built=<ISO-8601 UTC timestamp>
+```
 
-Note that `build.ps1` does not run the source-side `set-version.sh --check` before compiling; only the artifact check is mirrored there. Run `./scripts/set-version.sh --check` in Git Bash if you want the source strings validated on Windows as well.
+`./scripts/set-version.sh --check-build` compares the stamp with `VERSION` and with the current source and figure hashes. It fails when the stamp is missing, when the stamp's version is not `VERSION`, or when the manuscript or a figure has changed since the build — so it catches a stale artifact whether or not the version moved. It reads no PDF text, so it needs no extractor; `pdftotext` and `unzip` are no longer prerequisites.
+
+The check is **not** part of the ordinary build. A compile should fail only for compile reasons; the check runs from `scripts/release.sh` before the commit and deposit steps, and can be run by hand at any time. On Windows, run it in Git Bash.

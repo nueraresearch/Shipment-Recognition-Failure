@@ -8,8 +8,8 @@
 # It does not commit, tag, push, or deposit. Those are printed at the end with the exact
 # version substituted, because they are publishing actions.
 #
-# Prerequisites: pandoc, xelatex (or pdflatex), and pdftotext (poppler-utils) for the
-# artifact check. A CHANGELOG entry for the target version must already exist.
+# Prerequisites: pandoc and xelatex (or pdflatex). A CHANGELOG entry for the target
+# version must already exist.
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -59,8 +59,6 @@ command -v pandoc >/dev/null 2>&1 || die "pandoc not found (>= 2.19)"
 if ! command -v xelatex >/dev/null 2>&1 && ! command -v pdflatex >/dev/null 2>&1; then
   die "neither xelatex nor pdflatex found; install a TeX distribution (xelatex preferred)"
 fi
-command -v pdftotext >/dev/null 2>&1 ||
-  die "pdftotext not found; the artifact check needs it (install poppler-utils)"
 
 grep -q "^## \[$VERSION\]" CHANGELOG.md ||
   die "CHANGELOG.md has no '## [$VERSION]' entry; write it before releasing"
@@ -83,12 +81,12 @@ step "3. Checking sources declare $VERSION"
 ./scripts/set-version.sh --check
 
 # ---------------------------------------------------------------- 4. rebuild
-step "4. Rebuilding PDF and DOCX (build.sh verifies the artifacts too)"
+step "4. Rebuilding PDF and DOCX (the build records its provenance in manuscript/BUILD-INFO)"
 ./scripts/build.sh
 
 # ---------------------------------------------------------------- 5. verify
-step "5. Verifying the built artifacts"
-./scripts/set-version.sh --check-artifacts
+step "5. Checking the artifacts were built from these sources at $VERSION"
+./scripts/set-version.sh --check-build
 
 # ---------------------------------------------------------------- 6. next
 step "6. Review, then commit and publish"
@@ -102,7 +100,8 @@ Nothing has been committed, tagged, pushed, or deposited. The remaining steps:
   2. Commit the sources and binaries together, so the pair never disagrees in history:
 
        git add manuscript/SRF_V1_Manuscript.md manuscript/SRF_V1_Manuscript.pdf \\
-               manuscript/SRF_V1_Manuscript.docx README.md CITATION.cff CHANGELOG.md \\
+               manuscript/SRF_V1_Manuscript.docx manuscript/BUILD-INFO README.md \\
+               CITATION.cff CHANGELOG.md \\
                .zenodo.json zenodo/zenodo_metadata.json VERSION
        git commit -m "release: $VERSION"
 

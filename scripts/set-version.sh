@@ -2,7 +2,7 @@
 # Single source of truth for the release version.
 #
 #   ./scripts/set-version.sh --check          do the sources declare VERSION?
-#   ./scripts/set-version.sh --check-artifacts  do the built PDF and DOCX declare VERSION?
+#   ./scripts/set-version.sh --check-build    do the artifacts match VERSION and the sources?
 #   ./scripts/set-version.sh --dry-run x.y.z  show what a bump would touch
 #   ./scripts/set-version.sh x.y.z            rewrite VERSION and every published string
 #
@@ -26,7 +26,10 @@ DERIVED_ZENODO="zenodo/zenodo_metadata.json"
 # Publication surface: files that must keep stating the current version.
 TARGETS=("README.md" "CITATION.cff" "$AUTHORED_ZENODO" "manuscript/SRF_V1_Manuscript.md")
 # History, never rewritten and never reported: past versions mentioned here are facts.
-SWEEP_EXCLUDES=(":(exclude)CHANGELOG.md" ":(exclude)archive" ":(exclude)VERSION")
+# History files and build records legitimately hold superseded versions: CHANGELOG describes them,
+# archive preserves them, and BUILD-INFO records the version the last build saw, which is the
+# previous one until the rebuild happens.
+SWEEP_EXCLUDES=(":(exclude)CHANGELOG.md" ":(exclude)archive" ":(exclude)VERSION" ":(exclude)BUILD-INFO")
 
 die() { printf 'set-version: %s\n' "$*" >&2; exit 1; }
 
@@ -66,7 +69,7 @@ sweep() {
   if git -C "$ROOT" rev-parse --git-dir >/dev/null 2>&1; then
     hits="$(git -C "$ROOT" grep -nF -- "$old" -- . "${SWEEP_EXCLUDES[@]}" 2>/dev/null || true)"
   else
-    hits="$(grep -rnF --exclude=CHANGELOG.md --exclude-dir=archive --exclude-dir=.git -- "$old" "$ROOT" 2>/dev/null || true)"
+    hits="$(grep -rnF --exclude=CHANGELOG.md --exclude=BUILD-INFO --exclude-dir=archive --exclude-dir=.git -- "$old" "$ROOT" 2>/dev/null || true)"
   fi
   if [[ -n "$hits" ]]; then
     printf '  LEFTOVER still contains %s (review, do not blindly rewrite):\n' "$old"
@@ -76,50 +79,55 @@ sweep() {
   return 0
 }
 
-# The version a built artifact embeds, read from its rendered text rather than its metadata:
-# the PDF prints the front-matter version, and the DOCX carries the same string in the body.
-declared_artifact_version() {
-  local path="$1"
-  case "$path" in
-    *.pdf)
-      command -v pdftotext >/dev/null 2>&1 || return 2
-      pdftotext "$path" - 2>/dev/null | grep -oE 'Version [0-9]+\.[0-9]+\.[0-9]+' | head -1 | awk '{print $2}' ;;
-    *.docx)
-      command -v unzip >/dev/null 2>&1 || return 2
-      unzip -p "$path" word/document.xml 2>/dev/null | sed 's/<[^>]*>*//g' |
-        grep -oE 'Version [0-9]+\.[0-9]+\.[0-9]+' | head -1 | awk '{print $2}' ;;
-  esac
+# Provenance stamp written by the build (scripts/build.sh, scripts/build.ps1). The build records
+# what produced the artifacts and from which sources; this compares that record with VERSION and
+# with the current source hashes. It replaces reading the version back out of the PDF and DOCX,
+# which needed an extractor per platform and could not see a source change at all.
+STAMP="manuscript/BUILD-INFO"
+
+sha256_of() {
+  if command -v sha256sum >/dev/null 2>&1; then sha256sum "$1" | awk '{print $1}'
+  else shasum -a 256 "$1" | awk '{print $1}'; fi
 }
 
-artifacts_check() {
-  local v="$1" status=0 f found
-  for f in manuscript/SRF_V1_Manuscript.pdf manuscript/SRF_V1_Manuscript.docx; do
-    if [[ ! -f "$ROOT/$f" ]]; then
-      printf '  MISSING %s (rebuild before committing or depositing)\n' "$f"
-      status=1
-      continue
-    fi
-    rc=0
-    found="$(declared_artifact_version "$ROOT/$f")" || rc=$?
-    if [[ $rc -eq 2 ]]; then
-      # A missing extractor is a failure, not a skip: an unverified artifact is exactly
-      # the state that lets a stale PDF ship under new metadata.
-      if [[ "$f" == *.pdf ]]; then
-        printf '  ERROR  %s cannot be verified: pdftotext is not installed (install poppler-utils)\n' "$f"
-      else
-        printf '  ERROR  %s cannot be verified: unzip is not installed\n' "$f"
-      fi
-      status=1
-      continue
-    fi
-    if [[ -z "$found" ]]; then
-      printf '  DRIFT  %s: no version string found in the rendered text\n' "$f"
-      status=1
-    elif [[ "$found" != "$v" ]]; then
-      printf '  STALE  %s declares [%s], expected %s (rebuild it)\n' "$f" "$found" "$v"
-      status=1
-    fi
-  done
+sha256_of_stdin() {
+  if command -v sha256sum >/dev/null 2>&1; then sha256sum | awk '{print $1}'
+  else shasum -a 256 | awk '{print $1}'; fi
+}
+
+# Must match the digest computed in scripts/build.sh and scripts/build.ps1.
+figures_digest() {
+  local f
+  for f in "$ROOT"/figures/*.png "$ROOT"/figures/*.svg; do
+    [[ -f "$f" ]] && printf '%s\n' "$(sha256_of "$f")"
+  done | sha256_of_stdin
+}
+
+stamp_value() { sed -n "s/^$1=//p" "$ROOT/$STAMP" 2>/dev/null | head -1; }
+
+stamp_check() {
+  local v="$1" status=0 got want
+  if [[ ! -f "$ROOT/$STAMP" ]]; then
+    printf '  MISSING %s: no record of what built the artifacts; run ./scripts/build.sh\n' "$STAMP"
+    return 1
+  fi
+  got="$(stamp_value version)"
+  if [[ "$got" != "$v" ]]; then
+    printf '  STALE  %s records version [%s], expected %s\n' "$STAMP" "${got:-none}" "$v"
+    status=1
+  fi
+  want="$(sha256_of "$ROOT/manuscript/SRF_V1_Manuscript.md")"
+  got="$(stamp_value source_sha256)"
+  if [[ "$got" != "$want" ]]; then
+    printf '  STALE  the manuscript changed since the last build; rebuild\n'
+    status=1
+  fi
+  want="$(figures_digest)"
+  got="$(stamp_value figures_sha256)"
+  if [[ "$got" != "$want" ]]; then
+    printf '  STALE  figures changed since the last build; rebuild\n'
+    status=1
+  fi
   return $status
 }
 
@@ -130,17 +138,17 @@ current="$(tr -d '[:space:]' < "$VERSION_FILE")"
 mode="bump"
 case "${1:-}" in
   --check|check)    mode="check" ;;
-  --check-artifacts|check-artifacts) mode="checkartifacts" ;;
+  --check-build|checkbuild) mode="checkbuild" ;;
   --dry-run|dryrun) mode="dryrun"; shift ;;
   -h|--help)        sed -n '2,18p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'; exit 0 ;;
 esac
 
-if [[ "$mode" == "checkartifacts" ]]; then
-  if artifacts_check "$current"; then
-    printf 'set-version: built artifacts declare %s\n' "$current"
+if [[ "$mode" == "checkbuild" ]]; then
+  if stamp_check "$current"; then
+    printf 'set-version: artifacts were built from these sources at %s\n' "$current"
     exit 0
   fi
-  printf 'set-version: rebuild with ./scripts/build.sh so the artifacts match VERSION\n'
+  printf 'set-version: rebuild with ./scripts/build.sh, or restore the sources the artifacts came from\n'
   exit 1
 fi
 
