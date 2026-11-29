@@ -33,3 +33,14 @@ Run from repo root or inside `scripts/`:
   - Windows: [MiKTeX](https://miktex.org/) or [TeX Live](https://tug.org/texlive/)
   - Linux: `sudo apt install pandoc texlive-xetex texlive-latex-extra`
   - macOS: `brew install pandoc basictex`
+
+### Prerequisites for the artifact version check:
+
+After compiling, `scripts/build.sh` runs `scripts/set-version.sh --check-artifacts`, which reads the version out of the built PDF and DOCX and **fails the build** if either disagrees with `VERSION`. It fails, rather than skipping, when it cannot read an artifact at all.
+
+- `pdftotext`, from poppler-utils, to read the PDF:
+  - Debian / Ubuntu: `sudo apt install poppler-utils`
+  - macOS: `brew install poppler`
+  - Windows: MiKTeX ships `pdftotext`; otherwise install poppler and put it on `PATH`
+- `unzip`, to read `word/document.xml` inside the DOCX (present by default on Linux and macOS)
+- `scripts/build.ps1` does not run the artifact check. On Windows, run `./scripts/set-version.sh --check-artifacts` in Git Bash after building, or wire it into the PowerShell script.

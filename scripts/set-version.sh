@@ -99,10 +99,19 @@ artifacts_check() {
       status=1
       continue
     fi
-    found="$(declared_artifact_version "$ROOT/$f")" || {
-      printf '  SKIP   %s: needs pdftotext or unzip to verify\n' "$f"
+    rc=0
+    found="$(declared_artifact_version "$ROOT/$f")" || rc=$?
+    if [[ $rc -eq 2 ]]; then
+      # A missing extractor is a failure, not a skip: an unverified artifact is exactly
+      # the state that lets a stale PDF ship under new metadata.
+      if [[ "$f" == *.pdf ]]; then
+        printf '  ERROR  %s cannot be verified: pdftotext is not installed (install poppler-utils)\n' "$f"
+      else
+        printf '  ERROR  %s cannot be verified: unzip is not installed\n' "$f"
+      fi
+      status=1
       continue
-    }
+    fi
     if [[ -z "$found" ]]; then
       printf '  DRIFT  %s: no version string found in the rendered text\n' "$f"
       status=1
