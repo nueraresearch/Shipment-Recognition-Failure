@@ -9,7 +9,7 @@
 [![Version: 1.0.0](https://img.shields.io/badge/version-1.0.0-blue.svg?style=flat-square)](https://semver.org/spec/v2.0.0.html)
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC--BY--4.0-green.svg?style=flat-square)](https://creativecommons.org/licenses/by/4.0/)
 [![Status: Conceptual Working Paper](https://img.shields.io/badge/status-conceptual_working_paper-orange.svg?style=flat-square)](#scope-and-status-of-claims)
-[![Build: Verified](https://img.shields.io/badge/manuscript-PDF%20%7C%20DOCX%20verified-brightgreen.svg?style=flat-square)](BUILD.md)
+[![Manuscript: PDF & DOCX](https://img.shields.io/badge/manuscript-PDF%20%7C%20DOCX%20%28pandoc%20%2B%20XeLaTeX%29-lightgrey.svg?style=flat-square)](BUILD.md)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24641139.svg)](https://doi.org/10.5281/zenodo.24641139)
 
 [**Read Manuscript (PDF)**](manuscript/SRF_V1_Manuscript.pdf) &nbsp;|&nbsp; 
@@ -22,7 +22,7 @@
 
 </div>
 
-> **Notice — 28 November 2026:** This repository contains a Version `1.0.0` conceptual working paper and proposed formal model. It defines mechanisms, causal loop diagrams, and falsifiable propositions for empirical testing. **No empirical trials or human-subject experiments are reported in this release.** It does not claim proven psychological or cognitive status.
+> **Notice — 28 November 2026:** This repository contains a Version `1.0.0` conceptual working paper and a preliminary conceptual model. It defines mechanisms, causal loop diagrams, falsifiable propositions, and a stopping rule stated qualitatively rather than as a parameterized or estimated formal model. **No empirical trials or human-subject experiments are reported in this release.** No model is fitted or simulated, and the work does not claim proven psychological or cognitive status.
 
 ---
 
@@ -91,7 +91,7 @@ The framework formalizes three nested feedback loops that reinforce over-optimiz
 | **Ontology & Definition** | Formal definition of SRF as a threshold-stopping problem distinct from procrastination, perfectionism, and impostor phenomenon. | Empirical proof that SRF constitutes an independent cognitive or psychological construct. |
 | **Mechanistic Structure** | Causal loop models separating readiness criteria, evaluator credibility, and collaborative decision rights. | Quantitative threshold equations parameterized across specific domains. |
 | **Systemic Failure Mode** | Qualitative identification of Evaluator Trust Failure in LLM-assisted workflows. | Controlled experimental trials measuring human-AI revision duration versus human-only baselines. |
-| **Falsifiable Propositions** | Five pre-specified hypotheses (H1–H5) mapping revision cycles, explicit gating, and external review checkpoints. | Longitudinal verification across commercial startups or academic peer review pipelines. |
+| **Falsifiable Propositions** | Five pre-specified propositions (P1–P5) mapping revision cycles, explicit gating, and external review checkpoints. | Longitudinal verification across commercial startups or academic peer review pipelines. |
 
 ---
 
@@ -138,7 +138,7 @@ Prolonging internal polishing without external exposure would itself constitute 
 
 The PDF and DOCX manuscripts are strictly derived artifacts built directly from `manuscript/SRF_V1_Manuscript.md`:
 
-- **Cloud CI/CD:** Any commit touching `manuscript/` or `figures/` automatically triggers the [GitHub Actions Build Workflow](.github/workflows/build-manuscript.yml), which provisions Pandoc and XeLaTeX, compiles the documents, and publishes the build artifacts.
+- **Cloud CI/CD:** Any commit touching `manuscript/` or `figures/` triggers the [GitHub Actions Build Workflow](.github/workflows/build-manuscript.yml), which is configured to provision Pandoc and XeLaTeX, compile the documents, and publish the build artifacts. **As of 29 November 2026 GitHub Actions does not start on this account (billing lock), so no committed artifact has been produced by CI**; the PDF and DOCX in `manuscript/` were built with the local scripts below.
 - **Local Compilation:**
   ```powershell
   # Windows
