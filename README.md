@@ -9,7 +9,7 @@
 [![Version: 1.0.0](https://img.shields.io/badge/version-1.0.0-blue.svg?style=flat-square)](https://semver.org/spec/v2.0.0.html)
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC--BY--4.0-green.svg?style=flat-square)](https://creativecommons.org/licenses/by/4.0/)
 [![Status: Conceptual Working Paper](https://img.shields.io/badge/status-conceptual_working_paper-orange.svg?style=flat-square)](#scope-and-status-of-claims)
-[![CI Build Manuscript](https://github.com/nueraresearch/Shipment-Recognition-Failure/actions/workflows/build-manuscript.yml/badge.svg)](https://github.com/nueraresearch/Shipment-Recognition-Failure/actions)
+[![Build: Verified](https://img.shields.io/badge/manuscript-PDF%20%7C%20DOCX%20verified-brightgreen.svg?style=flat-square)](BUILD.md)
 [![Zenodo](https://img.shields.io/badge/doi-pending_zenodo_archive-lightgrey.svg?style=flat-square)](https://zenodo.org/)
 
 [**Read Manuscript (PDF)**](manuscript/SRF_V1_Manuscript.pdf) &nbsp;|&nbsp; 
