@@ -23,8 +23,12 @@ try {
     Write-Host "   Generated: $OutputDocx" -ForegroundColor Green
 
     Write-Host "==> Compiling PDF..." -ForegroundColor Cyan
-    # Default to pdflatex on Windows as MiKTeX pdflatex runs without interactive GUI prompts
-    $Engine = if (Get-Command pdflatex -ErrorAction SilentlyContinue) { "pdflatex" } elseif (Get-Command xelatex -ErrorAction SilentlyContinue) { "xelatex" } else { throw "Neither pdflatex nor xelatex found in PATH." }
+    # Prefer xelatex: it handles the manuscript's non-ASCII text (Grützner, em dashes) natively.
+    # pdflatex routes those through inputenc and can abort on a character it has no mapping for.
+    $Engine = if (Get-Command xelatex -ErrorAction SilentlyContinue) { "xelatex" } elseif (Get-Command pdflatex -ErrorAction SilentlyContinue) { "pdflatex" } else { throw "Neither xelatex nor pdflatex found in PATH." }
+    if ($Engine -eq "pdflatex") {
+        Write-Warning "xelatex not found; falling back to pdflatex. Non-ASCII characters in the manuscript may fail to compile."
+    }
 
     pandoc "SRF_V1_Manuscript.md" -o "SRF_V1_Manuscript.pdf" `
         --pdf-engine=$Engine `
