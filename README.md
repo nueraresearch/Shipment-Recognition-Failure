@@ -18,11 +18,10 @@ This repository contains the Version 1.0 conceptual manuscript, vector feedback-
 
 - [`manuscript/SRF_V1_Manuscript.md`](manuscript/SRF_V1_Manuscript.md) — Complete V1 conceptual working paper (with academic-caution revisions, *Scope and Status of Claims*, and references)
 - [`manuscript/SRF_V1_Manuscript.pdf`](manuscript/SRF_V1_Manuscript.pdf) — PDF-ready manuscript compiled from the Markdown source
-- [`figures/`](figures/) — Vector SVG diagrams:
-  - `fig1_shipment_loop.svg` (The Shipment Loop)
-  - `fig2_evaluator_trust_loop.svg` (The Evaluator Trust Loop)
-  - `fig3_coupled_srf_dynamics.svg` (Coupled SRF System Dynamics)
-  - `fig4_nested_compounding_loops.svg` (Nested Compounding Loops & Multi-Agent Peer Propagation)
+- [`figures/`](figures/) — Vector SVG diagrams and rendered PNGs
+- [`scripts/`](scripts/) — Automated local build scripts (`build.ps1` for PowerShell, `build.sh` for Bash)
+- [`.github/workflows/build-manuscript.yml`](.github/workflows/build-manuscript.yml) — GitHub Actions CI pipeline that automatically compiles PDF and DOCX on push
+- [`BUILD.md`](BUILD.md) — Documentation on how the automated build machinery operates
 - [`zenodo/`](zenodo/) — Zenodo preprint metadata (`zenodo_metadata.json`) and finalized abstract (`zenodo_abstract.txt`)
 - [`archive/SRF_Development_Conversation_2026-11-28.md`](archive/SRF_Development_Conversation_2026-11-28.md) — Primary qualitative record of the theory's development and real-time self-referential observation
 
