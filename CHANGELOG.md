@@ -32,9 +32,10 @@ so a patch release corrects how the model is presented, not what it claims.
   `tectonic`, then `pdflatex`); the artifact check moved out of the build into
   `release.sh`, and `.docx`/`.pdf` are rebuilt at 1.1.0.
 - **Figures:** the four diagrams no longer carry their titles inside the image, so each title is
-  printed once, as the caption. Figures are placed in place (`float` package, `\floatplacement`)
-  rather than deferred to float pages, which had left figures 3 and 4 alone on near-empty pages
-  far from the text discussing them; the PDF is 16 pages.
+  printed once, as the caption. Figure 3 now follows the paragraph that discusses it, as figures
+  1 and 4 already did. Figures 1 and 2 are placed in place; figures 3 and 4 float to the top of
+  the following page, so no page holds two diagrams and no figure page is left without prose:
+  every figure page now carries 199–250 words. The PDF is 16 pages.
 
 ### Notes
 

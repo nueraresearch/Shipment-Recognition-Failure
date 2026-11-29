@@ -157,9 +157,17 @@ The trust loop depicts one proposed pathway: an evaluator gives positive assessm
 
 ![The Evaluator Trust Loop](../figures/fig2_evaluator_trust_loop.png)
 
+Figure 3 sketches a further candidate pathway: impostor-related confidence doubts may increase dependence on evaluator judgments; if those judgments are perceived as inflated, evaluator trust may fall, and the person may defer external evaluation. The relations are conjectural. The figure does not establish a causal link between the impostor phenomenon, evaluator trust, and shipment decisions; each link requires separate testing (Clance & Imes, 1978; Lee & See, 2004; Sharma et al., 2024).
+
+```{=latex}
+\floatplacement{figure}{t}
+```
+
 ![Coupled SRF System Dynamics](../figures/fig3_coupled_srf_dynamics.png)
 
-Figure 3 sketches a further candidate pathway: impostor-related confidence doubts may increase dependence on evaluator judgments; if those judgments are perceived as inflated, evaluator trust may fall, and the person may defer external evaluation. The relations are conjectural. The figure does not establish a causal link between the impostor phenomenon, evaluator trust, and shipment decisions; each link requires separate testing (Clance & Imes, 1978; Lee & See, 2004; Sharma et al., 2024).
+```{=latex}
+\floatplacement{figure}{t}
+```
 
 ---
 
