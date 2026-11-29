@@ -282,7 +282,7 @@ Three of the nine substantive changes are traceable, six indeterminate, one deri
 
 ### A.5 Mechanism inventory
 
-Scored against the four conditions of Section 4: readiness-criterion ambiguity present in latent form, since the criteria that decided six of the nine repairs (C1, C2 and C5) existed only as judgement; low confidence in external feedback absent, since the findings were acted on directly; high supply of plausible revisions absent, since revisions were bounded by defects found rather than by option availability; weak decision rights absent, since there was one author and no ambiguity. The initiating condition held and the three amplifiers did not, which is the configuration for a single weak turn of the loop rather than a compounding one.
+Scored against the four conditions of Section 4: readiness-criterion ambiguity present in latent form, since the criteria that decided five of the nine repairs (C1, C2 and C5) existed only as judgement; low confidence in external feedback absent, since the findings were acted on directly; high supply of plausible revisions absent, since revisions were bounded by defects found rather than by option availability; weak decision rights absent, since there was one author and no ambiguity. The initiating condition held and the three amplifiers did not, which is the configuration for a single weak turn of the loop rather than a compounding one.
 
 ### A.6 Threats to validity
 
