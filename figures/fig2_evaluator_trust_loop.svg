@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 38 560 262" width="560" height="262" font-family="Arial, Helvetica, sans-serif">
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
@@ -6,8 +6,6 @@
   <marker id="looparrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/></marker>
   </defs>
   <rect width="560" height="300" fill="#ffffff"/>
-  <text x="280" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#111827">Figure 2: The Evaluator Trust Loop</text>
-
   <!-- Top: AI Evaluation -->
   <rect x="190" y="50" width="180" height="42" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
   <text x="280" y="76" text-anchor="middle" font-size="14" font-weight="bold" fill="#78350f">AI Evaluation</text>

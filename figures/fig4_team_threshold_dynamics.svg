@@ -1,12 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 500" width="680" height="500" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 38 680 462" width="680" height="462" font-family="Arial, Helvetica, sans-serif">
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#1f2937"/>
     </marker>
   </defs>
   <rect width="680" height="500" fill="#ffffff"/>
-  <text x="340" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#111827">Figure 4: Proposed Team-Level Threshold Dynamics</text>
-
   <!-- Outer Box: Project Context -->
   <rect x="25" y="45" width="630" height="435" rx="14" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6,4"/>
   <text x="45" y="70" font-size="13" font-weight="bold" fill="#6d28d9">PROJECT CONTEXT: Readiness criteria and feedback value</text>

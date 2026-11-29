@@ -31,6 +31,10 @@ so a patch release corrects how the model is presented, not what it claims.
   replaced by alt text; the PDF engine is chosen by running each candidate (`xelatex`, then
   `tectonic`, then `pdflatex`); the artifact check moved out of the build into
   `release.sh`, and `.docx`/`.pdf` are rebuilt at 1.1.0.
+- **Figures:** the four diagrams no longer carry their titles inside the image, so each title is
+  printed once, as the caption. Figures are placed in place (`float` package, `\floatplacement`)
+  rather than deferred to float pages, which had left figures 3 and 4 alone on near-empty pages
+  far from the text discussing them; the PDF is 16 pages.
 
 ### Notes
 

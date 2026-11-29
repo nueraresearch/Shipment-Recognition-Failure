@@ -6,6 +6,13 @@ institute:
   - "Nuera Research and Developmental Laboratories"
 date: "November 29, 2026"
 version: "1.1.0"
+header-includes: |
+  \usepackage{float}
+  \floatplacement{figure}{H}
+  \renewcommand{\topfraction}{0.85}
+  \renewcommand{\bottomfraction}{0.7}
+  \renewcommand{\textfraction}{0.1}
+  \renewcommand{\floatpagefraction}{0.7}
 ---
 
 **Author:** J.B.T. Beebe [ORCID: [0009-0009-2394-9714](https://orcid.org/0009-0009-2394-9714)]  
