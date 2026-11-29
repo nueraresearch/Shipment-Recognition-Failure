@@ -31,4 +31,13 @@ pandoc "SRF_V1_Manuscript.md" -o "SRF_V1_Manuscript.pdf" \
     -V fontsize=11pt
 
 echo "    Generated: $OUTPUT_PDF (using $ENGINE)"
+
+echo "==> Verifying the artifacts carry VERSION..."
+if [[ -x "$SCRIPT_DIR/set-version.sh" ]]; then
+    "$SCRIPT_DIR/set-version.sh" --check-artifacts || {
+        echo "    build failed: a built artifact does not declare the version in VERSION" >&2
+        exit 1
+    }
+fi
+
 echo "==> Build complete!"

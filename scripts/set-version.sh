@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Single source of truth for the release version.
 #
-#   ./scripts/set-version.sh --check          is the tree consistent with VERSION?
+#   ./scripts/set-version.sh --check          do the sources declare VERSION?
+#   ./scripts/set-version.sh --check-artifacts  do the built PDF and DOCX declare VERSION?
 #   ./scripts/set-version.sh --dry-run 1.1.0  show what a bump would touch
 #   ./scripts/set-version.sh 1.1.0            rewrite VERSION and every published string
 #
@@ -75,6 +76,44 @@ sweep() {
   return 0
 }
 
+# The version a built artifact embeds, read from its rendered text rather than its metadata:
+# the PDF prints the front-matter version, and the DOCX carries the same string in the body.
+declared_artifact_version() {
+  local path="$1"
+  case "$path" in
+    *.pdf)
+      command -v pdftotext >/dev/null 2>&1 || return 2
+      pdftotext "$path" - 2>/dev/null | grep -oE 'Version [0-9]+\.[0-9]+\.[0-9]+' | head -1 | awk '{print $2}' ;;
+    *.docx)
+      command -v unzip >/dev/null 2>&1 || return 2
+      unzip -p "$path" word/document.xml 2>/dev/null | sed 's/<[^>]*>*//g' |
+        grep -oE 'Version [0-9]+\.[0-9]+\.[0-9]+' | head -1 | awk '{print $2}' ;;
+  esac
+}
+
+artifacts_check() {
+  local v="$1" status=0 f found
+  for f in manuscript/SRF_V1_Manuscript.pdf manuscript/SRF_V1_Manuscript.docx; do
+    if [[ ! -f "$ROOT/$f" ]]; then
+      printf '  MISSING %s (rebuild before committing or depositing)\n' "$f"
+      status=1
+      continue
+    fi
+    found="$(declared_artifact_version "$ROOT/$f")" || {
+      printf '  SKIP   %s: needs pdftotext or unzip to verify\n' "$f"
+      continue
+    }
+    if [[ -z "$found" ]]; then
+      printf '  DRIFT  %s: no version string found in the rendered text\n' "$f"
+      status=1
+    elif [[ "$found" != "$v" ]]; then
+      printf '  STALE  %s declares [%s], expected %s (rebuild it)\n' "$f" "$found" "$v"
+      status=1
+    fi
+  done
+  return $status
+}
+
 [[ -f "$VERSION_FILE" ]] || die "VERSION file not found"
 current="$(tr -d '[:space:]' < "$VERSION_FILE")"
 [[ "$current" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || die "VERSION does not hold x.y.z: '$current'"
@@ -82,9 +121,19 @@ current="$(tr -d '[:space:]' < "$VERSION_FILE")"
 mode="bump"
 case "${1:-}" in
   --check|check)    mode="check" ;;
+  --check-artifacts|check-artifacts) mode="checkartifacts" ;;
   --dry-run|dryrun) mode="dryrun"; shift ;;
   -h|--help)        sed -n '2,18p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'; exit 0 ;;
 esac
+
+if [[ "$mode" == "checkartifacts" ]]; then
+  if artifacts_check "$current"; then
+    printf 'set-version: built artifacts declare %s\n' "$current"
+    exit 0
+  fi
+  printf 'set-version: rebuild with ./scripts/build.sh so the artifacts match VERSION\n'
+  exit 1
+fi
 
 if [[ "$mode" == "check" ]]; then
   status=0
