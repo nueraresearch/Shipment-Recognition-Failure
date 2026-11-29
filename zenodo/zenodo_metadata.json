@@ -10,7 +10,7 @@
       "affiliation": "Nuera Research & Development Lab"
     }
   ],
-  "description": "Version 1.0 conceptual theory paper introducing Shipment Recognition Failure (SRF), a proposed failure mode in human, AI, and human-AI collaborative systems in which a deliverable has crossed a sufficient threshold for external evaluation, yet participants continue internal optimization because the shipment threshold is not accurately recognized, trusted, or defended.",
+  "description": "Version 1.0 conceptual paper proposing Shipment Recognition Failure (SRF) as a process-level account of continued internal iteration after a work product may be adequate for a specified next external evaluation. It defines readiness in relation to that next step, positions SRF alongside research on satisficing, decision avoidance, feedback seeking, perfectionism, and human-AI collaboration, and states testable propositions and boundary conditions. The proposed model has not been empirically validated.",
   "license": "cc-by-4.0",
   "keywords": [
     "Shipment Recognition Failure",
