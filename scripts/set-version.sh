@@ -3,8 +3,8 @@
 #
 #   ./scripts/set-version.sh --check          do the sources declare VERSION?
 #   ./scripts/set-version.sh --check-artifacts  do the built PDF and DOCX declare VERSION?
-#   ./scripts/set-version.sh --dry-run 1.1.0  show what a bump would touch
-#   ./scripts/set-version.sh 1.1.0            rewrite VERSION and every published string
+#   ./scripts/set-version.sh --dry-run x.y.z  show what a bump would touch
+#   ./scripts/set-version.sh x.y.z            rewrite VERSION and every published string
 #
 # VERSION is authoritative. `zenodo/zenodo_metadata.json` is a generated copy of
 # `.zenodo.json`; edit the latter and let this script copy it.
@@ -204,6 +204,7 @@ if [[ $status -eq 0 ]]; then
   printf 'set-version: sweep clean, no superseded version left outside history files\n'
 fi
 
+if [[ "${SET_VERSION_QUIET:-0}" != "1" ]]; then
 cat <<EOF
 
 Release dates still need a hand edit (the script does not guess dates):
@@ -214,3 +215,4 @@ Release dates still need a hand edit (the script does not guess dates):
 
 Then rebuild: ./scripts/build.sh   (or .\\scripts\\build.ps1)
 EOF
+fi

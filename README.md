@@ -122,6 +122,7 @@ Prolonging internal polishing without external exposure would itself constitute 
 ├── scripts/
 │   ├── build.ps1               # Local Windows PowerShell compilation script
 │   ├── build.sh                # Local POSIX / Linux / macOS compilation script
+│   ├── release.sh              # One command: bump, date, check, rebuild, verify
 │   └── set-version.sh          # One-command version bump + drift check
 ├── zenodo/
 │   ├── zenodo_abstract.txt     # Plaintext abstract formatted for archive deposit
