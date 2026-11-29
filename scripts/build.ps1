@@ -16,15 +16,16 @@ if (-not (Get-Command pandoc -ErrorAction SilentlyContinue)) {
     throw "Pandoc is required but not found in PATH."
 }
 
-Write-Host "==> Compiling DOCX..." -ForegroundColor Cyan
-pandoc $SourceMd -o $OutputDocx
-Write-Host "   Generated: $OutputDocx" -ForegroundColor Green
-
-Write-Host "==> Compiling PDF..." -ForegroundColor Cyan
-$Engine = if (Get-Command xelatex -ErrorAction SilentlyContinue) { "xelatex" } elseif (Get-Command pdflatex -ErrorAction SilentlyContinue) { "pdflatex" } else { throw "Neither xelatex nor pdflatex found in PATH." }
-
 Push-Location $ManuscriptDir
 try {
+    Write-Host "==> Compiling DOCX..." -ForegroundColor Cyan
+    pandoc "SRF_V1_Manuscript.md" -o "SRF_V1_Manuscript.docx" --resource-path=".:.."
+    Write-Host "   Generated: $OutputDocx" -ForegroundColor Green
+
+    Write-Host "==> Compiling PDF..." -ForegroundColor Cyan
+    # Default to pdflatex on Windows as MiKTeX pdflatex runs without interactive GUI prompts
+    $Engine = if (Get-Command pdflatex -ErrorAction SilentlyContinue) { "pdflatex" } elseif (Get-Command xelatex -ErrorAction SilentlyContinue) { "xelatex" } else { throw "Neither pdflatex nor xelatex found in PATH." }
+
     pandoc "SRF_V1_Manuscript.md" -o "SRF_V1_Manuscript.pdf" `
         --pdf-engine=$Engine `
         --resource-path=".:.." `
