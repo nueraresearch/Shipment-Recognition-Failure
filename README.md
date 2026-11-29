@@ -1,6 +1,6 @@
 ﻿<div align="center">
 
-# ðŸ“¦ Shipment Recognition Failure (SRF)
+# 📦 Shipment Recognition Failure (SRF)
 
 ### A Theory of Over-Optimization and Calibration Delay in Human-AI Systems
 
@@ -22,20 +22,20 @@
 
 </div>
 
-> **Notice â€” 28 November 2026:** This repository contains a Version `1.0.0` conceptual working paper and proposed formal model. It defines mechanisms, causal loop diagrams, and falsifiable propositions for empirical testing. **No empirical trials or human-subject experiments are reported in this release.** It does not claim proven psychological or cognitive status.
+> **Notice — 28 November 2026:** This repository contains a Version `1.0.0` conceptual working paper and proposed formal model. It defines mechanisms, causal loop diagrams, and falsifiable propositions for empirical testing. **No empirical trials or human-subject experiments are reported in this release.** It does not claim proven psychological or cognitive status.
 
 ---
 
-## ðŸ§­ Theoretical Foundations & Core Question
+## 🧭 Theoretical Foundations & Core Question
 
 Modern generative AI systems reduce the transaction cost of continuous revision to near zero. While this accelerates initial drafting, it introduces a systemic failure mode: **work products that cross the threshold of viability for external critique are repeatedly withheld for internal refinement.**
 
 ```
-[ Internal Drafting ] â”€â”€â–¶ [ Threshold of Sufficiency ] â”€â”€â–¶ [ Reality / External Feedback ]
-                                      â”‚
+[ Internal Drafting ] ──▶ [ Threshold of Sufficiency ] ──▶ [ Reality / External Feedback ]
+                                      │
                          [ Shipment Recognition Failure ]
-                                      â”‚
-                                      â–¼
+                                      │
+                                      ▼
                       ( Endless Internal Optimization Loop )
 ```
 
@@ -44,7 +44,7 @@ Modern generative AI systems reduce the transaction cost of continuous revision 
 
 ---
 
-## âš™ï¸ Proposed Mechanisms
+## ⚙️ Proposed Mechanisms
 
 The framework models SRF as an emergent property of four coupled dynamics:
 
@@ -55,7 +55,7 @@ The framework models SRF as an emergent property of four coupled dynamics:
 
 ---
 
-## ðŸ”„ System Dynamics & Causal Loops
+## 🔄 System Dynamics & Causal Loops
 
 The framework formalizes three nested feedback loops that reinforce over-optimization:
 
@@ -84,57 +84,57 @@ The framework formalizes three nested feedback loops that reinforce over-optimiz
 
 ---
 
-## ðŸ“¦ What is Established vs. Unestablished
+## 📦 What is Established vs. Unestablished
 
 | Dimension | Established in Version `1.0.0` | Not Established / Requires Empirical Study |
 | :--- | :--- | :--- |
 | **Ontology & Definition** | Formal definition of SRF as a threshold-stopping problem distinct from procrastination, perfectionism, and impostor phenomenon. | Empirical proof that SRF constitutes an independent cognitive or psychological construct. |
 | **Mechanistic Structure** | Causal loop models separating readiness criteria, evaluator credibility, and collaborative decision rights. | Quantitative threshold equations parameterized across specific domains. |
 | **Systemic Failure Mode** | Qualitative identification of Evaluator Trust Failure in LLM-assisted workflows. | Controlled experimental trials measuring human-AI revision duration versus human-only baselines. |
-| **Falsifiable Propositions** | Five pre-specified hypotheses (H1â€“H5) mapping revision cycles, explicit gating, and external review checkpoints. | Longitudinal verification across commercial startups or academic peer review pipelines. |
+| **Falsifiable Propositions** | Five pre-specified hypotheses (H1–H5) mapping revision cycles, explicit gating, and external review checkpoints. | Longitudinal verification across commercial startups or academic peer review pipelines. |
 
 ---
 
-## ðŸš€ Version 1.0.0 Shipping Posture
+## 🚀 Version 1.0.0 Shipping Posture
 
-In strict adherence to the theory's thesisâ€”that **shipping is an information-acquisition event rather than a declaration of completion**â€”this Version `1.0.0` manuscript is deliberately released in its conceptual working state. 
+In strict adherence to the theory's thesis—that **shipping is an information-acquisition event rather than a declaration of completion**—this Version `1.0.0` manuscript is deliberately released in its conceptual working state. 
 
 Prolonging internal polishing without external exposure would itself constitute a textbook instance of Shipment Recognition Failure. Releasing Version `1.0.0` establishes an immutable, timestamped baseline to collect real-world critique, adversarial testing, and community calibration.
 
 ---
 
-## ðŸ“‚ Repository Contents
+## 📂 Repository Contents
 
 ```text
-â”œâ”€â”€ .github/workflows/
-â”‚   â””â”€â”€ build-manuscript.yml    # Automated CI/CD pipeline compiling PDF/DOCX on push
-â”œâ”€â”€ archive/
-â”‚   â””â”€â”€ SRF_Development_...md   # Verbatim transcript of initial theory emergence & reflexivity
-â”œâ”€â”€ figures/
-â”‚   â”œâ”€â”€ fig1_shipment_loop.*    # The Shipment Loop (SVG & PNG)
-â”‚   â”œâ”€â”€ fig2_evaluator_trust.*  # The Evaluator Trust Loop (SVG & PNG)
-â”‚   â”œâ”€â”€ fig3_coupled_srf_*      # Coupled System Dynamics (SVG & PNG)
-â”‚   â””â”€â”€ fig4_team_threshold_*   # Multi-Agent Team Dynamics (SVG & PNG)
-â”œâ”€â”€ manuscript/
-â”‚   â”œâ”€â”€ SRF_V1_Manuscript.md    # Primary source manuscript in GitHub Flavored Markdown
-â”‚   â”œâ”€â”€ SRF_V1_Manuscript.pdf   # Publication-ready compiled PDF (XeLaTeX / pdflatex)
-â”‚   â””â”€â”€ SRF_V1_Manuscript.docx  # Compiled Word document
-â”œâ”€â”€ scripts/
-â”‚   â”œâ”€â”€ build.ps1               # Local Windows PowerShell compilation script
-â”‚   â””â”€â”€ build.sh                # Local POSIX / Linux / macOS compilation script
-â”œâ”€â”€ zenodo/
-â”‚   â”œâ”€â”€ zenodo_abstract.txt     # Plaintext abstract formatted for archive deposit
-â”‚   â””â”€â”€ zenodo_metadata.json    # Preprint archive metadata payload
-â”œâ”€â”€ .zenodo.json                # Root-level Zenodo release automation metadata
-â”œâ”€â”€ BUILD.md                    # Compilation specifications and toolchain guide
-â”œâ”€â”€ CITATION.cff                # Citation metadata specification
-â”œâ”€â”€ LICENSE                     # Creative Commons Attribution 4.0 International
-â””â”€â”€ README.md                   # Repository overview and specification
+├── .github/workflows/
+│   └── build-manuscript.yml    # Automated CI/CD pipeline compiling PDF/DOCX on push
+├── archive/
+│   └── SRF_Development_...md   # Verbatim transcript of initial theory emergence & reflexivity
+├── figures/
+│   ├── fig1_shipment_loop.*    # The Shipment Loop (SVG & PNG)
+│   ├── fig2_evaluator_trust.*  # The Evaluator Trust Loop (SVG & PNG)
+│   ├── fig3_coupled_srf_*      # Coupled System Dynamics (SVG & PNG)
+│   └── fig4_team_threshold_*   # Multi-Agent Team Dynamics (SVG & PNG)
+├── manuscript/
+│   ├── SRF_V1_Manuscript.md    # Primary source manuscript in GitHub Flavored Markdown
+│   ├── SRF_V1_Manuscript.pdf   # Publication-ready compiled PDF (XeLaTeX / pdflatex)
+│   └── SRF_V1_Manuscript.docx  # Compiled Word document
+├── scripts/
+│   ├── build.ps1               # Local Windows PowerShell compilation script
+│   └── build.sh                # Local POSIX / Linux / macOS compilation script
+├── zenodo/
+│   ├── zenodo_abstract.txt     # Plaintext abstract formatted for archive deposit
+│   └── zenodo_metadata.json    # Preprint archive metadata payload
+├── .zenodo.json                # Root-level Zenodo release automation metadata
+├── BUILD.md                    # Compilation specifications and toolchain guide
+├── CITATION.cff                # Citation metadata specification
+├── LICENSE                     # Creative Commons Attribution 4.0 International
+└── README.md                   # Repository overview and specification
 ```
 
 ---
 
-## ðŸ› ï¸ Automated Build Machinery
+## 🛠️ Automated Build Machinery
 
 The PDF and DOCX manuscripts are strictly derived artifacts built directly from `manuscript/SRF_V1_Manuscript.md`:
 
@@ -151,7 +151,7 @@ The PDF and DOCX manuscripts are strictly derived artifacts built directly from 
 
 ---
 
-## ðŸ·ï¸ Versioning Policy
+## 🏷️ Versioning Policy
 
 This repository adheres strictly to **[Semantic Versioning 2.0.0 (SemVer)](https://semver.org/spec/v2.0.0.html)**:
 - **`MAJOR` (x.0.0):** Incompatible structural modifications to core definitions, rejection/replacement of central theoretical mechanisms, or major breaking revisions to propositions.
@@ -160,7 +160,7 @@ This repository adheres strictly to **[Semantic Versioning 2.0.0 (SemVer)](https
 
 ---
 
-## ðŸ“– Citation
+## 📖 Citation
 
 If you reference this conceptual framework, please cite it using the metadata in [`CITATION.cff`](CITATION.cff):
 
@@ -178,7 +178,7 @@ If you reference this conceptual framework, please cite it using the metadata in
 
 ---
 
-## ðŸ“„ License
+## 📄 License
 
 This theoretical framework, manuscript, figures, and associated documentation are licensed under the **[Creative Commons Attribution 4.0 International License (CC BY 4.0)](LICENSE)**.
 
