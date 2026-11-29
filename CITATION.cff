@@ -3,7 +3,8 @@ message: "If you use this work, please cite it as:"
 title: "Shipment Recognition Failure (SRF): A Theory of Over-Optimization and Calibration Delay in Human-AI Systems"
 authors:
   - family-names: Beebe
-    given-names: Jeremy
+    given-names: J.B.T.
+    orcid: "https://orcid.org/0009-0009-2394-9714"
     affiliation: Nuera Research & Development Lab
 version: 1.0.0
 date-released: 2026-11-28

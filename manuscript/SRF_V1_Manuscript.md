@@ -1,11 +1,11 @@
 ﻿---
 title: "Shipment Recognition Failure (SRF): A Theory of Over-Optimization and Calibration Delay in Human-AI Systems"
-author: "Jeremy Beebe (Nuera Research & Development Lab)"
+author: "J.B.T. Beebe (Nuera Research & Development Lab)"
 date: "2026-11-28"
 version: "1.0.0"
 ---
 
-**Author:** Jeremy Beebe  
+**Author:** J.B.T. Beebe · ORCID [0009-0009-2394-9714](https://orcid.org/0009-0009-2394-9714)  
 **Affiliation:** Independent Researcher, Nuera Research & Development Lab  
 **Version:** 1.0.0 (Conceptual Working Paper)  
 **Date:** November 28, 2026  
@@ -220,3 +220,4 @@ External evaluation can improve work by providing information unavailable throug
 - Wrosch, C., Scheier, M. F., Miller, G. E., Schulz, R., & Carver, C. S. (2003). Adaptive self-regulation of unattainable goals: Goal disengagement, goal reengagement, and subjective well-being. *Personality and Social Psychology Bulletin*, 29(12), 1494""1508. https://doi.org/10.1177/0146167203256921
 
 
+
