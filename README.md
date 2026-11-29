@@ -168,7 +168,7 @@ If you reference this conceptual framework, please cite it using the metadata in
 @article{beebe2026srf,
   author       = {Beebe, J.B.T.},
   title        = {Shipment Recognition Failure (SRF): A Theory of Over-Optimization and Calibration Delay in Human-AI Systems},
-  journal      = {Nuera Research \& Development Lab Preprints},
+  journal      = {Nuera Research and Developmental Laboratories Preprints},
   year         = {2026},
   version      = {1.0.0},
   url          = {https://github.com/nueraresearch/Shipment-Recognition-Failure}
