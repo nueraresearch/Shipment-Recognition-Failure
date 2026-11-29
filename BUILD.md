@@ -1,6 +1,6 @@
 # Build Pipeline for Shipment Recognition Failure Manuscript
 
-This project includes automated local build scripts (PowerShell & Bash/Makefile) and an automated GitHub Actions CI/CD workflow to compile the manuscript from Markdown into publication-ready PDF and DOCX formats.
+This project includes local build scripts (`scripts/build.ps1` for Windows, `scripts/build.sh` for Linux and macOS) and a GitHub Actions workflow that is intended to compile the manuscript from Markdown into publication-ready PDF and DOCX formats.
 
 ## 1. GitHub Actions CI/CD (configured, currently not executing)
 
