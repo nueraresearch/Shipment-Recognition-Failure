@@ -8,6 +8,11 @@ SOURCE_MD="$MANUSCRIPT_DIR/SRF_V1_Manuscript.md"
 OUTPUT_PDF="$MANUSCRIPT_DIR/SRF_V1_Manuscript.pdf"
 OUTPUT_DOCX="$MANUSCRIPT_DIR/SRF_V1_Manuscript.docx"
 
+echo "==> Checking version strings..."
+if [[ -x "$SCRIPT_DIR/set-version.sh" ]]; then
+    "$SCRIPT_DIR/set-version.sh" --check || echo "    warning: published version strings disagree with VERSION (scripts/set-version.sh)"
+fi
+
 echo "==> Compiling DOCX..."
 pandoc "$SOURCE_MD" -o "$OUTPUT_DOCX" --resource-path=".:.."
 echo "    Generated: $OUTPUT_DOCX"

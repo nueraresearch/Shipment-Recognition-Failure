@@ -5,6 +5,34 @@ Notable changes to this repository, newest first. Versions follow
 [README.md](README.md). The manuscript is a conceptual working paper,
 so a patch release corrects how the model is presented, not what it claims.
 
+## [1.1.0] — 2026-11-29
+
+### Added
+
+- **§3.1, operationalizing the construct.** Two scoring axes — criterion-traceability, and cost
+  against the evaluation window measured by three observable proxies rather than by the
+  unobservable net-value comparison — an episode-level aggregation rule with three outcomes
+  (correction, SRF, indeterminate), and a requirement to report counts with every label.
+- **Appendix A, a post-readiness iteration case.** Applies the scheme to this repository's own
+  release history: sixteen pre-deposit commits, twelve of them after the author's archival
+  declaration, then ten post-deposit commits in ninety-five minutes. Classified indeterminate.
+- **`VERSION` and `scripts/set-version.sh`.** One command rewrites every published version
+  string, regenerates the Zenodo payload copy, and sweeps for the superseded version;
+  `--check` fails when a surface declares the wrong version. `scripts/build.sh` runs it
+  before compiling.
+
+### Changed
+
+- §11 points at §3.1; §8 points at Appendix A.
+- The manuscript's `Publication Status` and every metadata file move together because they are
+  generated from `VERSION`, not maintained by hand.
+
+### Notes
+
+- Release dates are still edited by hand; the script reports the four locations.
+- The PDF and DOCX in `manuscript/` are built by the maintainer for this release. CI remains
+  blocked by the account billing lock.
+
 ## [1.0.1] — 2026-11-29
 
 ### Fixed

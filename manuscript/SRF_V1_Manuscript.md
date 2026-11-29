@@ -5,12 +5,12 @@ author:
 institute:
   - "Nuera Research and Developmental Laboratories"
 date: "November 29, 2026"
-version: "1.0.1"
+version: "1.1.0"
 ---
 
 **Author:** J.B.T. Beebe [ORCID: [0009-0009-2394-9714](https://orcid.org/0009-0009-2394-9714)]  
 **Affiliation:** Independent Researcher, Nuera Research and Developmental Laboratories  
-**Publication Status:** Version 1.0.1 (Conceptual Working Paper / Preprint)  
+**Publication Status:** Version 1.1.0 (Conceptual Working Paper / Preprint)  
 
 ---
 
@@ -78,7 +78,19 @@ The **unit of analysis** is a work episode: a person or team develops a particul
 
 Let `N_e(t)` denote the expected net decision value of external evaluation at time `t`, and `N_i(t)` the expected net decision value of one additional internal iteration. These values include likely information or improvement and relevant costs, such as effort, exposure risk, privacy, and safety. The proposed stopping point is reached when `N_e(t) > N_i(t)`, provided material requirements for the next evaluation are met. SRF is continued deferral after this condition may hold because of readiness ambiguity, miscalibrated evaluator trust, revision-option inflation, or unclear decision rights. The inequality is a conceptual decision rule, not a claim that actors can calculate precise numerical values.
 
-For empirical classification, researchers should independently establish whether the version was adequate for the stated next evaluation, document unresolved requirements, and record whether another internal revision or external evaluation occurred. A delay is not SRF when a material requirement remains unmet, external feedback is unavailable or uninformative, or the expected risk reduction from further work makes `N_i(t) >= N_e(t)`. Because the net-value comparison is not directly observable, studies should use pre-registered criteria, multiple independent reviewers, and sensitivity analyses rather than treating any long revision history as SRF. SRF is not a clinical diagnosis.
+### 3.1 Operationalizing the construct: criterion-traceability and observable delay
+
+Two axes are used in this paper to keep the definition from absorbing every long revision history. Both are scored from records an independent reader could inspect: independent readiness assessments, dated revisions, and the agreed date of the next evaluation.
+
+**Criterion-traceability.** For each revision made after independent assessors judged the version ready for the stated next evaluation, was that revision required by a criterion stated before the episode began? A repair traceable to an explicit, pre-registered criterion is correction. A revision that cannot be traced to any such criterion is a candidate instance of SRF. Where no criteria were stated at all, the revision is classified as **indeterminate** rather than as SRF: unstated criteria are the first mechanism under test, and scoring them as the outcome would test nothing. For such episodes, assessors should reconstruct the criteria the project was operating under and report the reconstruction as an inference.
+
+**Cost against the evaluation window.** The comparison of expected net value is not observable and is not scored. Three observable proxies stand in for it: whether an evaluation window that had been agreed passed unused; whether revisions continued after the agreed date of the next evaluation without that evaluation being requested or conducted; and whether the delay exceeded the interval the project itself expected between readiness and evaluation. A revision that is defensible yet extends past all three is a candidate instance of SRF. A revision that repairs a defect the scheduled evaluation would itself have surfaced is not, because the repair changes what that evaluation could test.
+
+An episode is classified as SRF when its revisions are non-traceable, or traceable yet extended past those observable windows without the next evaluation being conducted. Episodes with unwritten criteria are reported as indeterminate, alongside the mechanism evidence, rather than folded into either outcome.
+
+Episodes aggregate by counting, not by impression. Count the substantive revisions made after the independent readiness judgment. If none is non-traceable and no observable cost proxy is met, the episode is **correction**. If at least one revision is non-traceable and at least one cost proxy is met, the episode is **SRF**. Otherwise the episode is **indeterminate**, which covers two cases: no revision is non-traceable but indeterminate revisions are half or more of the window, or a non-traceable revision exists yet no cost proxy is met. Every classification is reported with its three counts, traceable, indeterminate and non-traceable, together with the proxies that were met; a label given without them cannot be checked. Appendix A applies this scheme to one public history.
+
+For empirical classification, researchers should independently establish whether the version was adequate for the stated next evaluation, document unresolved requirements, and record whether another internal revision or external evaluation occurred. A delay is not SRF when a material requirement remains unmet, external feedback is unavailable or uninformative, or the expected risk reduction from further work makes `N_i(t) >= N_e(t)`. Because the net-value comparison is not itself observable, studies should use pre-registered criteria, multiple independent reviewers, and sensitivity analyses rather than treating any long revision history as SRF. SRF is not a clinical diagnosis.
 
 ---
 
@@ -168,6 +180,8 @@ The development conversation archived with this paper records one interaction in
 
 The transcript is a reflexive vignette, not a case study or evidence that the proposed process generalizes. It cannot establish whether the paper was ready, whether the AI response was miscalibrated, or how often similar interactions occur. The vignette motivates the propositions below; it does not test them.
 
+Appendix A records a second, later episode of the same kind: what happened after the first archival deposit of this repository, scored against the two axes of §3.1.
+
 ## 9. Propositions and Empirical Tests
 
 The propositions state relationships that distinguish the proposed process model. Each requires a study that separates readiness for evaluation from final work quality.
@@ -190,7 +204,7 @@ This paper is a conceptual model. Its mechanisms and propositions remain unvalid
 
 ## 11. Future Directions
 
-Future work should first establish whether independent reviewers can reliably identify readiness for a specified next evaluation, separate from judging final quality. Researchers can then test whether SRF predicts post-readiness delay above established measures of decision avoidance, procrastination, and perfectionism; examine the calibration of internal and external evaluators; and test how AI-assisted option generation and team decision rights affect the stopping decision. Cross-domain replication is needed before claiming that the process generalizes beyond the settings studied.
+Future work should first establish whether independent reviewers can reliably identify readiness for a specified next evaluation, separate from judging final quality. Researchers can then test whether SRF predicts post-readiness delay above established measures of decision avoidance, procrastination, and perfectionism; examine the calibration of internal and external evaluators; and test how AI-assisted option generation and team decision rights affect the stopping decision. Cross-domain replication is needed before claiming that the process generalizes beyond the settings studied. Studies of this kind should score post-readiness iteration with the two axes in §3.1 rather than by the volume of revisions alone, and should report episodes with unwritten criteria as indeterminate rather than as either outcome.
 
 ---
 
@@ -199,6 +213,76 @@ Future work should first establish whether independent reviewers can reliably id
 This paper proposes SRF as a process-level account of continued internal iteration after readiness for a specified external evaluation may have been reached. It connects a stopping decision to feedback value, trust calibration, AI-generated revision options, and team decision rights. The paper's contribution is a set of definitions, candidate mechanisms, and testable propositions; whether these ideas form a distinct and useful theory depends on empirical comparison with adjacent constructs.
 
 External evaluation can improve work by providing information unavailable through internal reasoning, but only when its expected value justifies the risks and costs of exposure. The model's central empirical question is when that value exceeds the value of another revision---and what prevents a person or team from recognizing or acting on the difference.
+
+---
+
+## Appendix A. A Post-Readiness Iteration Case in This Repository
+
+This appendix applies the two axes of §3.1 to the public release history of this paper's own repository. The README states the self-referential claim before any of the data below were examined. The case is a convenience case with a complete timestamped record, not a test of the theory.
+
+### A.1 Anchors
+
+Two anchors, neither clean. Commit `da7a666` (28 November 2026, 23:47 UTC) is the author's declaration that the manuscript was prepared for archival. Commit `57a4d64` (29 November 2026, 03:01 UTC) is the first commit carrying the minted version DOI, so the deposit cannot postdate it. The Zenodo record declares a publication date of 28 November, one day earlier: a metadata convention, not evidence of an earlier deposit. No git tag marks the deposited commit, so the baseline is inferred rather than recorded.
+
+Sixteen commits (8 h 20 min) separate the first release commit from the deposit, and twelve of them (3 h 14 min) fall after the archival declaration: CI configuration, a README expansion, subsection renumbering, a unicode pass, a change of LaTeX engine, author-name and ORCID standardization, an affiliation change, a badge replacement, a double-newline repair, and caption standardization for deposit.
+
+### A.2 The post-readiness window
+
+Ten commits between 19:16 and 20:51 UTC on 29 November, beginning 16 h 16 min after the deposit and spanning 1 h 35 min. The deposit record, queried after the window closed, reports seven views, four unique, and no downloads; no review or citation is recorded. The trigger was a solicited assessment of the repository, which substituted for peer review; the assessment was performed by an AI agent that then also made the repairs (A.6).
+
+### A.3 Criteria used for scoring
+
+Criteria are labeled by provenance: explicit (written in the repository before the window opened), structural (follows from a stated function but was never written as a rule), normative (held by the author, stated nowhere in the repository), external (a disciplinary convention).
+
+| ID | Criterion | Provenance |
+|---|---|---|
+| C1 | Archived text renders the characters it intends | Structural |
+| C2 | Statements about the repository are true of the tree | Normative |
+| C3 | Documented build reproduces the binaries; every artifact has a producing step | Explicit |
+| C4 | One version, one DOI, one date, consistently | Explicit |
+| C5 | Loop diagrams carry link polarity and loop identifier | External |
+
+C3 and C4 are written down: the README describes the PDF and DOCX as strictly derived artifacts and states a versioning policy, and BUILD.md documents both local builds. C1 follows from what an archival deposit is for. C2 is the author's standard, asserted here for the first time. C5 is the convention of Sterman (2000), cited in Section 5, and was never stated for these figures.
+
+Scoring follows §3.1: traceable where C1 to C4 required the change; indeterminate where only C2 or C5 did, since those criteria were never written down; derived where it follows from earlier rows.
+
+### A.4 Scoring of the window
+
+| # | Commit | Change | Criterion and verdict |
+|---|---|---|---|
+| 1 | `23b42c9` | UTF-8 repair; Grützner | C1: yes |
+| 2 | `15aa70b` | Deleted unbuilt HTML | C3: yes |
+| 3 | `7a85f73` | H1-H5 vs P1-P5; formal model | C2: indeterminate |
+| 4 | `1f5eefd` | Figures: 300 DPI, polarities, R1-R3 | C1, C3: traceable; C5: indeterminate |
+| 5 | `7821a38` | False CI claim removed | C2: indeterminate |
+| 6 | `b104bb0` | xelatex over pdflatex | C3: yes |
+| 7 | `d382290` | Phantom Makefile removed | C2: indeterminate |
+| 8 | `7e9ca54` | DOCX resource path | C3: yes |
+| 9 | `ddde69d` | Version and date bump | derived |
+| 10 | `793de2a` | Concept DOI; changelog | C4: traceable; none: indeterminate |
+
+Three rows need a note. Row 3 repaired a README that still called the propositions hypotheses H1 to H5 from an earlier draft, while Section 9 has always used P1 to P5. Row 4 is the one genuine mixture: the re-render repaired PNGs that did not match their SVG frames, while the polarity and loop labels implement C5 and added a visible claim about the model. Row 6 reversed an engine change introduced during pre-deposit iteration. Row 10's DOI half was a factual error; the changelog answered no prior criterion.
+
+Four of the nine substantive changes are traceable, five indeterminate, one derived. Counting accuracy of claims as an established criterion would move three of the five indeterminate rows to traceable; that criterion is not established, which is precisely why they are indeterminate rather than scored.
+
+### A.5 Mechanism inventory
+
+Scored against the four conditions of Section 4: readiness-criterion ambiguity present in latent form, since the criteria that decided five of the nine repairs (C2 and C5) existed only as judgement; low confidence in external feedback absent, since the findings were acted on directly; high supply of plausible revisions absent, since revisions were bounded by defects found rather than by option availability; weak decision rights absent, since there was one author and no ambiguity. The initiating condition held and the three amplifiers did not, which is the configuration for a single weak turn of the loop rather than a compounding one.
+
+### A.6 Threats to validity
+
+- Single case, one author, one artifact. No claim of generality; the mechanism inventory in A.5 is one reading among several that a reader with the same record could defend.
+- The evaluator was also the repairer. The assessment was produced by an AI agent that then made all nine changes at the author's direction, so no independent party appears anywhere in the loop, and any bias in deciding which defects counted is unresolvable from the record.
+- The trigger was solicited. No external reader had responded to the deposit; an assessment request stood in for peer critique, which is the substitution this paper treats as costly.
+- The record shows committed work only. Uncommitted deliberation and abandoned edits are invisible, and elapsed time between commits is not effort.
+- The deposited commit is unknown, because no tag marks it.
+- This appendix is itself a further turn of the loop. It was written after the release was declared complete, and the count in A.2 is already stale.
+
+### A.7 Verdict
+
+Under the rule in §3.1 the episode is classified **indeterminate**, not SRF. Nine substantive revisions followed the readiness declaration: four traceable, five indeterminate, none non-traceable. No cost proxy was met, and two of the three were not even measurable, because the project had agreed no evaluation date and so had nothing for "window passed unused" or "revision after the agreed date" to test against. With an indeterminate share of five in nine, the episode neither confirms nor disconfirms the construct. It is the clearest illustration available of why the third category is needed: scored as a confirming instance it would be an easy target, since every revision was defensible.
+
+The mechanism evidence in A.5 is nonetheless informative: it is the configuration of a single weak turn of a loop rather than a compounding one, because the initiating condition held while the three amplifiers did not. That is the configuration the propositions should be tested against first.
 
 ---
 
