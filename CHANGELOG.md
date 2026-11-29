@@ -1,0 +1,62 @@
+# Changelog
+
+Notable changes to this repository, newest first. Versions follow
+[Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html) under the policy in
+[README.md](README.md). The manuscript is a conceptual working paper,
+so a patch release corrects how the model is presented, not what it claims.
+
+## [1.0.1] — 2026-11-29
+
+### Fixed
+
+- **`Grützner` was double-encoded** in `manuscript/SRF_V1_Manuscript.md`, so the compiled
+  PDF and DOCX printed `GrÃ¼tzner`. A repository-wide sweep found no other damaged text.
+- **DOCX builds lost their figure paths on Linux and macOS.** `scripts/build.sh` ran the
+  DOCX conversion from the repository root without `--resource-path`, so the manuscript's
+  `../figures/...` references resolved outside the tree. It now passes `.:..`, matching the
+  PDF step and `scripts/build.ps1`.
+- **The Windows build preferred `pdflatex`.** `scripts/build.ps1` selected `pdflatex`
+  whenever MiKTeX exposed it, which routes `Grützner` and the manuscript's em dashes
+  through `inputenc` and can abort the compile. It now prefers `xelatex` and keeps
+  `pdflatex` only as a warned fallback.
+- **`BUILD.md` described a pipeline that does not run.** It claimed CI rebuilt and committed
+  the artifacts on every push and advertised a Makefile alongside the two scripts. The
+  section now records that GitHub Actions has never started on this account (billing lock)
+  and that the local scripts are the reference build; the Makefile reference is gone.
+- **Removed the orphan `manuscript/SRF_V1_Manuscript.html`.** No script or workflow produced
+  it, it appeared in no manifest, and its author metadata was stale.
+
+### Changed
+
+- **Figures 1–4 regenerated** from their SVGs at 1950 px wide with 300 DPI metadata, so each
+  prints at the 6.5 in text width. The previous PNGs were 800×600 (about 96 DPI) and did not
+  match the SVG frames, so the built PDF never showed what the sources contained.
+- **Figures 1–3 now read as causal loop diagrams:** every link carries a `+` or `−` marker
+  and each loop carries an `R1`/`R2`/`R3` identifier. Link signs follow the manuscript's own
+  wording; no links were added or removed.
+- **Fig. 4 typography refitted** so its longest labels fit inside their frames.
+- **README aligned with the manuscript:** the propositions are `P1`–`P5` as in §9, the notice
+  no longer calls the stop rule a formal model, and the CI description matches reality.
+- **Version and date metadata** moved to 1.0.1 and 2026-11-29 in `README.md`, `CITATION.cff`,
+  `.zenodo.json`, `zenodo/zenodo_metadata.json` and the manuscript front matter.
+
+### Notes
+
+- No theoretical claim changed. The model is still conceptual and empirically unvalidated,
+  and all three loops remain reinforcing — the gap of a missing balancing loop stands.
+- The PDF and DOCX are derived artifacts, not sources. Rebuild them with `./scripts/build.sh`
+  or `.\scripts\build.ps1` after pulling this release; CI cannot do it while the account
+  billing lock stands.
+- `10.5281/zenodo.24641139` is the **version** DOI of the frozen 1.0.0 record, not a concept
+  DOI. Its concept DOI is `10.5281/zenodo.24641137`. The 1.0.1 deposit will mint a new
+  version DOI.
+
+## [1.0.0] — 2026-11-28
+
+### Added
+
+- Initial public release and Zenodo deposit of the conceptual working paper: definitions,
+  four candidate mechanisms, four causal loop diagrams, propositions P1–P5, boundary
+  conditions, limitations, and an empirical approach for assessing post-readiness delay.
+- Local build scripts (`scripts/build.sh`, `scripts/build.ps1`) and a GitHub Actions
+  workflow intended to compile the PDF and DOCX.

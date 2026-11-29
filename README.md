@@ -10,7 +10,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC--BY--4.0-green.svg?style=flat-square)](https://creativecommons.org/licenses/by/4.0/)
 [![Status: Conceptual Working Paper](https://img.shields.io/badge/status-conceptual_working_paper-orange.svg?style=flat-square)](#scope-and-status-of-claims)
 [![Manuscript: PDF & DOCX](https://img.shields.io/badge/manuscript-PDF%20%7C%20DOCX%20%28pandoc%20%2B%20XeLaTeX%29-lightgrey.svg?style=flat-square)](BUILD.md)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24641139.svg)](https://doi.org/10.5281/zenodo.24641139)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24641137.svg)](https://doi.org/10.5281/zenodo.24641137)
 
 [**Read Manuscript (PDF)**](manuscript/SRF_V1_Manuscript.pdf) &nbsp;|&nbsp; 
 [**Read Manuscript (Markdown)**](manuscript/SRF_V1_Manuscript.md) &nbsp;|&nbsp; 
@@ -127,6 +127,7 @@ Prolonging internal polishing without external exposure would itself constitute 
 │   └── zenodo_metadata.json    # Preprint archive metadata payload
 ├── .zenodo.json                # Root-level Zenodo release automation metadata
 ├── BUILD.md                    # Compilation specifications and toolchain guide
+├── CHANGELOG.md                # Release notes for each version
 ├── CITATION.cff                # Citation metadata specification
 ├── LICENSE                     # Creative Commons Attribution 4.0 International
 └── README.md                   # Repository overview and specification
@@ -162,7 +163,7 @@ This repository adheres strictly to **[Semantic Versioning 2.0.0 (SemVer)](https
 
 ## 📖 Citation
 
-If you reference this conceptual framework, please cite it using the metadata in [`CITATION.cff`](CITATION.cff):
+If you reference this conceptual framework, please cite it using the metadata in [`CITATION.cff`](CITATION.cff). Both cite the Zenodo **concept** DOI `10.5281/zenodo.24641137`, which always resolves to the most recent deposited version. Version 1.0.1 has not been deposited yet, so the concept DOI currently resolves to the frozen 1.0.0 record (version DOI `10.5281/zenodo.24641139`); once 1.0.1 is deposited it will resolve there instead.
 
 ```bibtex
 @article{beebe2026srf,
@@ -171,8 +172,9 @@ If you reference this conceptual framework, please cite it using the metadata in
   journal      = {Nuera Research and Developmental Laboratories Preprints},
   year         = {2026},
   version      = {1.0.1},
-  doi          = {10.5281/zenodo.24641139},
-  url          = {https://doi.org/10.5281/zenodo.24641139}
+  doi          = {10.5281/zenodo.24641137},
+  url          = {https://doi.org/10.5281/zenodo.24641137},
+  note         = {Version 1.0.1 not yet deposited; concept DOI resolves to the latest deposited version (1.0.0)}
 }
 ```
 
