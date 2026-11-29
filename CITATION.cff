@@ -1,4 +1,4 @@
-cff-version: 1.2.0
+﻿cff-version: 1.2.0
 message: "If you use this work, please cite it as:"
 title: "Shipment Recognition Failure (SRF): A Theory of Over-Optimization and Calibration Delay in Human-AI Systems"
 authors:
@@ -9,6 +9,7 @@ authors:
 version: 1.0.0
 date-released: 2026-11-28
 license: CC-BY-4.0
+doi: 10.5281/zenodo.24641139
 type: article
 repository-code: "https://github.com/nueraresearch/Shipment-Recognition-Failure"
 abstract: >-
@@ -25,3 +26,4 @@ keywords:
   - Calibration
   - Decision theory
   - Feedback loops
+

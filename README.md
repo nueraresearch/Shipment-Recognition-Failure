@@ -10,7 +10,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC--BY--4.0-green.svg?style=flat-square)](https://creativecommons.org/licenses/by/4.0/)
 [![Status: Conceptual Working Paper](https://img.shields.io/badge/status-conceptual_working_paper-orange.svg?style=flat-square)](#scope-and-status-of-claims)
 [![Build: Verified](https://img.shields.io/badge/manuscript-PDF%20%7C%20DOCX%20verified-brightgreen.svg?style=flat-square)](BUILD.md)
-[![Zenodo](https://img.shields.io/badge/doi-pending_zenodo_archive-lightgrey.svg?style=flat-square)](https://zenodo.org/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24641139.svg)](https://doi.org/10.5281/zenodo.24641139)
 
 [**Read Manuscript (PDF)**](manuscript/SRF_V1_Manuscript.pdf) &nbsp;|&nbsp; 
 [**Read Manuscript (Markdown)**](manuscript/SRF_V1_Manuscript.md) &nbsp;|&nbsp; 
@@ -171,7 +171,8 @@ If you reference this conceptual framework, please cite it using the metadata in
   journal      = {Nuera Research and Developmental Laboratories Preprints},
   year         = {2026},
   version      = {1.0.0},
-  url          = {https://github.com/nueraresearch/Shipment-Recognition-Failure}
+  doi          = {10.5281/zenodo.24641139},
+  url          = {https://doi.org/10.5281/zenodo.24641139}
 }
 ```
 
