@@ -6,7 +6,7 @@
 
 **A process-level theoretical framework modeling why human and human-AI teams continue internal iteration past the point where external evaluation becomes more informative.**
 
-[![Version: 1.0.0](https://img.shields.io/badge/version-1.0.0-blue.svg?style=flat-square)](https://semver.org/spec/v2.0.0.html)
+[![Version: 1.0.1](https://img.shields.io/badge/version-1.0.1-blue.svg?style=flat-square)](https://semver.org/spec/v2.0.0.html)
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC--BY--4.0-green.svg?style=flat-square)](https://creativecommons.org/licenses/by/4.0/)
 [![Status: Conceptual Working Paper](https://img.shields.io/badge/status-conceptual_working_paper-orange.svg?style=flat-square)](#scope-and-status-of-claims)
 [![Manuscript: PDF & DOCX](https://img.shields.io/badge/manuscript-PDF%20%7C%20DOCX%20%28pandoc%20%2B%20XeLaTeX%29-lightgrey.svg?style=flat-square)](BUILD.md)
@@ -22,7 +22,7 @@
 
 </div>
 
-> **Notice — 28 November 2026:** This repository contains a Version `1.0.0` conceptual working paper and a preliminary conceptual model. It defines mechanisms, causal loop diagrams, falsifiable propositions, and a stopping rule stated qualitatively rather than as a parameterized or estimated formal model. **No empirical trials or human-subject experiments are reported in this release.** No model is fitted or simulated, and the work does not claim proven psychological or cognitive status.
+> **Notice — 29 November 2026:** This repository contains a Version `1.0.1` conceptual working paper and a preliminary conceptual model. It defines mechanisms, causal loop diagrams, falsifiable propositions, and a stopping rule stated qualitatively rather than as a parameterized or estimated formal model. **No empirical trials or human-subject experiments are reported in this release.** No model is fitted or simulated, and the work does not claim proven psychological or cognitive status.
 
 ---
 
@@ -86,7 +86,7 @@ The framework formalizes three nested feedback loops that reinforce over-optimiz
 
 ## 📦 What is Established vs. Unestablished
 
-| Dimension | Established in Version `1.0.0` | Not Established / Requires Empirical Study |
+| Dimension | Established in Version `1.0.1` | Not Established / Requires Empirical Study |
 | :--- | :--- | :--- |
 | **Ontology & Definition** | Formal definition of SRF as a threshold-stopping problem distinct from procrastination, perfectionism, and impostor phenomenon. | Empirical proof that SRF constitutes an independent cognitive or psychological construct. |
 | **Mechanistic Structure** | Causal loop models separating readiness criteria, evaluator credibility, and collaborative decision rights. | Quantitative threshold equations parameterized across specific domains. |
@@ -95,11 +95,11 @@ The framework formalizes three nested feedback loops that reinforce over-optimiz
 
 ---
 
-## 🚀 Version 1.0.0 Shipping Posture
+## 🚀 Version 1.0.1 Shipping Posture
 
-In strict adherence to the theory's thesis—that **shipping is an information-acquisition event rather than a declaration of completion**—this Version `1.0.0` manuscript is deliberately released in its conceptual working state. 
+In strict adherence to the theory's thesis—that **shipping is an information-acquisition event rather than a declaration of completion**—this Version `1.0.1` manuscript is deliberately released in its conceptual working state. 
 
-Prolonging internal polishing without external exposure would itself constitute a textbook instance of Shipment Recognition Failure. Releasing Version `1.0.0` establishes an immutable, timestamped baseline to collect real-world critique, adversarial testing, and community calibration.
+Prolonging internal polishing without external exposure would itself constitute a textbook instance of Shipment Recognition Failure. Releasing Version `1.0.1` establishes an immutable, timestamped baseline to collect real-world critique, adversarial testing, and community calibration.
 
 ---
 
@@ -170,7 +170,7 @@ If you reference this conceptual framework, please cite it using the metadata in
   title        = {Shipment Recognition Failure (SRF): A Theory of Over-Optimization and Calibration Delay in Human-AI Systems},
   journal      = {Nuera Research and Developmental Laboratories Preprints},
   year         = {2026},
-  version      = {1.0.0},
+  version      = {1.0.1},
   doi          = {10.5281/zenodo.24641139},
   url          = {https://doi.org/10.5281/zenodo.24641139}
 }

@@ -6,8 +6,8 @@ authors:
     given-names: J.B.T.
     orcid: "https://orcid.org/0009-0009-2394-9714"
     affiliation: Nuera Research and Developmental Laboratories
-version: 1.0.0
-date-released: 2026-11-28
+version: 1.0.1
+date-released: 2026-11-29
 license: CC-BY-4.0
 doi: 10.5281/zenodo.24641139
 type: article
