@@ -1,14 +1,16 @@
-﻿---
+---
 title: "Shipment Recognition Failure (SRF): A Theory of Over-Optimization and Calibration Delay in Human-AI Systems"
-author: "J.B.T. Beebe (Nuera Research and Developmental Laboratories)"
-date: "2026-11-28"
+author:
+  - "J.B.T. Beebe"
+institute:
+  - "Nuera Research and Developmental Laboratories"
+date: "November 28, 2026"
 version: "1.0.0"
 ---
 
-**Author:** J.B.T. Beebe · ORCID [0009-0009-2394-9714](https://orcid.org/0009-0009-2394-9714)
-**Affiliation:** Independent Researcher, Nuera Research and Developmental Laboratories
-**Version:** 1.0.0 (Conceptual Working Paper)
-**Date:** November 28, 2026
+**Author:** J.B.T. Beebe [ORCID: [0009-0009-2394-9714](https://orcid.org/0009-0009-2394-9714)]  
+**Affiliation:** Independent Researcher, Nuera Research and Developmental Laboratories  
+**Publication Status:** Version 1.0.0 (Conceptual Working Paper / Preprint)  
 
 ---
 
@@ -128,15 +130,15 @@ This loop should be strongest when readiness criteria are ambiguous and credible
 
 The proposed shipment loop represents delayed exposure reducing external feedback and leaving readiness beliefs less calibrated (Figure 1). The direction and strength of these links require empirical testing.
 
-![Figure 1: The Shipment Loop](../figures/fig1_shipment_loop.png)
+![The Shipment Loop](../figures/fig1_shipment_loop.png)
 
 ### 5.2 Evaluator-Trust Loop
 
 The trust loop depicts one proposed pathway: an evaluator gives positive assessments; users perceive those assessments as poorly calibrated; trust in the evaluator declines; and users seek more internal evaluation rather than external feedback (Figure 2). This is a hypothesis about some evaluators and contexts, not a general claim that users distrust AI.
 
-![Figure 2: The Evaluator Trust Loop](../figures/fig2_evaluator_trust_loop.png)
+![The Evaluator Trust Loop](../figures/fig2_evaluator_trust_loop.png)
 
-![Figure 3: Coupled SRF System Dynamics](../figures/fig3_coupled_srf_dynamics.png)
+![Coupled SRF System Dynamics](../figures/fig3_coupled_srf_dynamics.png)
 
 Figure 3 sketches a further candidate pathway: impostor-related confidence doubts may increase dependence on evaluator judgments; if those judgments are perceived as inflated, evaluator trust may fall, and the person may defer external evaluation. The relations are conjectural. The figure does not establish a causal link between the impostor phenomenon, evaluator trust, and shipment decisions; each link requires separate testing (Clance & Imes, 1978; Lee & See, 2004; Sharma et al., 2024).
 
@@ -148,7 +150,7 @@ The stopping decision may be distributed across collaborators. A team can share 
 
 This is not a claim that dissent or caution is harmful. A collaborator may identify a real defect, risk, or missing requirement that makes shipment premature. The proposed mechanism concerns unresolved or shifting requirements that keep extending internal work after the agreed criteria for the next evaluation have been met. Figure 4 illustrates candidate levels at which threshold ambiguity could arise; its relationships are propositions for testing, not established stages or timelines.
 
-![Figure 4: Candidate Sources of Shared Threshold Ambiguity](../figures/fig4_team_threshold_dynamics.png)
+![Candidate Sources of Shared Threshold Ambiguity](../figures/fig4_team_threshold_dynamics.png)
 
 ---
 
