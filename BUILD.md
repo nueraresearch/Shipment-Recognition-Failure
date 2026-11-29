@@ -36,11 +36,12 @@ Run from repo root or inside `scripts/`:
 
 ### Prerequisites for the artifact version check:
 
-After compiling, `scripts/build.sh` runs `scripts/set-version.sh --check-artifacts`, which reads the version out of the built PDF and DOCX and **fails the build** if either disagrees with `VERSION`. It fails, rather than skipping, when it cannot read an artifact at all.
+After compiling, both scripts read the version out of the built PDF and DOCX and **fail the build** if either disagrees with `VERSION`. `scripts/build.sh` calls `scripts/set-version.sh --check-artifacts`; `scripts/build.ps1` performs the same check natively, so Windows needs no Git Bash. Both fail, rather than skipping, when an artifact cannot be read at all.
 
 - `pdftotext`, from poppler-utils, to read the PDF:
   - Debian / Ubuntu: `sudo apt install poppler-utils`
   - macOS: `brew install poppler`
   - Windows: MiKTeX ships `pdftotext`; otherwise install poppler and put it on `PATH`
-- `unzip`, to read `word/document.xml` inside the DOCX (present by default on Linux and macOS)
-- `scripts/build.ps1` does not run the artifact check. On Windows, run `./scripts/set-version.sh --check-artifacts` in Git Bash after building, or wire it into the PowerShell script.
+- `unzip`, to read `word/document.xml` inside the DOCX on Linux and macOS (present by default). `build.ps1` reads the DOCX through `System.IO.Compression` and does not need it.
+
+Note that `build.ps1` does not run the source-side `set-version.sh --check` before compiling; only the artifact check is mirrored there. Run `./scripts/set-version.sh --check` in Git Bash if you want the source strings validated on Windows as well.
