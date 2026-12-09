@@ -241,7 +241,7 @@ This appendix applies the two axes of §3.1 to the public release history of thi
 
 ### A.1 Anchors
 
-Two anchors, neither clean. Commit `da7a666` (28 November 2026, 23:47 UTC) is the author's declaration that the manuscript was prepared for archival. Commit `57a4d64` (29 November 2026, 03:01 UTC) is the first commit carrying the minted version DOI, so the deposit cannot postdate it. The Zenodo record declares a publication date of 28 November, one day earlier: a metadata convention, not evidence of an earlier deposit. No git tag marks the deposited commit, so the baseline is inferred rather than recorded.
+Two candidate anchors, and one recorded. Commit `da7a666` (28 November 2026, 23:47 UTC) is the author's declaration that the manuscript was prepared for archival. Commit `57a4d64` (29 November 2026, 03:01 UTC) is the first commit carrying the minted version DOI, so the deposit cannot postdate it. The Zenodo record declares a publication date of 28 November, one day earlier: a metadata convention, not evidence of an earlier deposit. Annotated tag `v1.0.0` marks commit `e9b0a3f`, committed at 02:47 UTC on 29 November and tagged three minutes later, eleven minutes before the DOI commit, so the release tree is recorded. The tag does not show which files Zenodo received, because an upload leaves no trace in git.
 
 Sixteen commits (8 h 20 min) separate the first release commit from the deposit, and twelve of them (3 h 14 min) fall after the archival declaration: CI configuration, a merge of the CI branch, a README expansion, subsection renumbering, a unicode pass, a change of LaTeX engine, author-name and ORCID standardization, an affiliation change, a badge replacement, a double-newline repair, caption standardization for deposit, and the DOI addition that closes the window.
 
@@ -294,7 +294,7 @@ Scored against the four conditions of Section 4: readiness-criterion ambiguity p
 - The evaluator was also the repairer. The assessment was produced by an AI agent that then made all nine changes at the author's direction, so no independent party appears anywhere in the loop, and any bias in deciding which defects counted is unresolvable from the record.
 - The trigger was solicited. No external reader had responded to the deposit; an assessment request stood in for peer critique, which is the substitution this paper treats as costly.
 - The record shows committed work only. Uncommitted deliberation and abandoned edits are invisible, and elapsed time between commits is not effort.
-- The deposited commit is unknown, because no tag marks it.
+- The tag records the release tree, not the upload. `v1.0.0` marks `e9b0a3f`, but a deposit is made outside git, so no record shows which files were uploaded.
 - This appendix is itself a further turn of the loop. It was written after the release was declared complete, and the count in A.2 is already stale.
 
 ### A.7 Verdict
