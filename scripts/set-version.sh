@@ -21,10 +21,12 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 VERSION_FILE="$ROOT/VERSION"
+DEPOSITED_FILE="$ROOT/DEPOSITED"
 AUTHORED_ZENODO=".zenodo.json"
 DERIVED_ZENODO="zenodo/zenodo_metadata.json"
-# Publication surface: files that must keep stating the current version.
-TARGETS=("README.md" "CITATION.cff" "$AUTHORED_ZENODO" "manuscript/SRF_V1_Manuscript.md")
+# Publication surface: files that must keep stating the current version. CITATION.cff is not
+# one of them: its DOI must resolve to a deposit, so it states DEPOSITED, not VERSION.
+TARGETS=("README.md" "$AUTHORED_ZENODO" "manuscript/SRF_V1_Manuscript.md")
 # History, never rewritten and never reported: past versions mentioned here are facts.
 # History files and build records legitimately hold superseded versions: CHANGELOG describes them,
 # archive preserves them, and BUILD-INFO records the version the last build saw, which is the
@@ -46,6 +48,27 @@ declared_version() {
   esac
 }
 
+# CITATION.cff must cite the deposited record, not VERSION: a DOI that resolves to a
+# different text than the one it names misleads every third party who cites it.
+deposited_check() {
+  local d found
+  if [[ ! -f "$DEPOSITED_FILE" ]]; then
+    printf '  DRIFT  DEPOSITED: missing file (one line: the version Zenodo holds)\n'
+    return 1
+  fi
+  d="$(tr -d '[:space:]' < "$DEPOSITED_FILE")"
+  if [[ ! "$d" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+    printf '  DRIFT  DEPOSITED does not hold x.y.z: [%s]\n' "$d"
+    return 1
+  fi
+  found="$(declared_version "$ROOT/CITATION.cff")"
+  [[ "$found" == "$d" ]] || {
+    printf '  DRIFT  CITATION.cff declares [%s], expected the deposited version %s\n' "${found:-none}" "$d"
+    return 1
+  }
+  return 0
+}
+
 # Every publication surface must declare the version; the Zenodo copy must match its source.
 presence_check() {
   local v="$1" status=0 f found
@@ -59,6 +82,7 @@ presence_check() {
   done
   cmp -s "$ROOT/$AUTHORED_ZENODO" "$ROOT/$DERIVED_ZENODO" ||
     { printf '  DRIFT  %s is not a copy of %s\n' "$DERIVED_ZENODO" "$AUTHORED_ZENODO"; status=1; }
+  deposited_check || status=1
   return $status
 }
 
@@ -216,10 +240,12 @@ if [[ "${SET_VERSION_QUIET:-0}" != "1" ]]; then
 cat <<EOF
 
 Release dates still need a hand edit (the script does not guess dates):
-  CITATION.cff                     date-released
   .zenodo.json                     publication_date  (zenodo copy is generated)
   manuscript/SRF_V1_Manuscript.md  front matter date
   README.md                        the dated Notice
+
+CITATION.cff still cites DEPOSITED, not VERSION. At the deposit, set its version,
+date-released and doi, and update DEPOSITED, in the same commit.
 
 Then rebuild: ./scripts/build.sh   (or .\\scripts\\build.ps1)
 EOF

@@ -4,9 +4,11 @@
 #   ./scripts/release.sh x.y.z                release today's date
 #   ./scripts/release.sh x.y.z YYYY-MM-DD     release an explicit date
 #   ./scripts/release.sh x.y.z --force        proceed from a dirty working tree
+#   ./scripts/release.sh --tag                tag the committed release (VERSION)
 #
-# It does not commit, tag, push, or deposit. Those are printed at the end with the exact
-# version substituted, because they are publishing actions.
+# It does not commit, push, or deposit. Those are printed at the end, because they are
+# publishing actions. The one it does run is the annotated tag, and only in --tag mode,
+# after checking that the tree is clean and the artifacts match VERSION.
 #
 # Prerequisites: pandoc and xelatex (or pdflatex). A CHANGELOG entry for the target
 # version must already exist.
@@ -20,22 +22,42 @@ die() { printf '\nrelease: %s\n' "$*" >&2; exit 1; }
 step() { printf '\n==> %s\n' "$*"; }
 
 usage() {
-  sed -n '2,14p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'
+  sed -n '2,11p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'
   exit 0
 }
 
-VERSION_ARG=""; DATE_ARG=""; FORCE=0
+VERSION_ARG=""; DATE_ARG=""; FORCE=0; TAG_ONLY=0
 for arg in "$@"; do
   case "$arg" in
     -h|--help) usage ;;
     --force)   FORCE=1 ;;
+    --tag)     TAG_ONLY=1 ;;
     [0-9]*.[0-9]*.[0-9]*) VERSION_ARG="$arg" ;;
     [0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]) DATE_ARG="$arg" ;;
     *) die "unrecognized argument: $arg (try --help)" ;;
   esac
 done
 
-[[ -n "$VERSION_ARG" ]] || die "usage: release.sh <x.y.z> [YYYY-MM-DD] [--force]"
+# Tag mode exists so a deposit cannot happen without a tag. It runs only on a clean tree
+# whose artifacts match VERSION, and it never moves an existing tag.
+if [[ $TAG_ONLY -eq 1 ]]; then
+  V="$(tr -d '[:space:]' < VERSION)"
+  [[ "$V" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || die "VERSION does not hold x.y.z: '$V'"
+  git rev-parse --git-dir >/dev/null 2>&1 || die "not a git repository"
+  if [[ -n "$(git status --porcelain)" ]]; then
+    git status --short | sed 's/^/    /'
+    die "working tree is dirty; commit the release before tagging"
+  fi
+  git rev-parse -q --verify "refs/tags/v$V" >/dev/null && die "tag v$V already exists"
+  ./scripts/set-version.sh --check || die "sources do not declare $V"
+  ./scripts/set-version.sh --check-build || die "artifacts were not built from these sources at $V"
+  git tag -a "v$V" -m "SRF $V"
+  printf '\nrelease: created annotated tag v%s at %s\n' "$V" "$(git rev-parse --short HEAD)"
+  printf 'Next: git push origin main && git push origin v%s\n' "$V"
+  exit 0
+fi
+
+[[ -n "$VERSION_ARG" ]] || die "usage: release.sh <x.y.z> [YYYY-MM-DD] [--force] | --tag"
 [[ "$VERSION_ARG" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || die "version must be x.y.z, got '$VERSION_ARG'"
 
 VERSION="$VERSION_ARG"
@@ -69,12 +91,12 @@ SET_VERSION_QUIET=1 ./scripts/set-version.sh "$VERSION"
 
 # ---------------------------------------------------------------- 2. dates
 step "2. Setting release dates to $ISO_DATE"
-perl -pi -e "s/^date-released: .*/date-released: $ISO_DATE/" CITATION.cff
 perl -pi -e "s/\"publication_date\": \".*\"/\"publication_date\": \"$ISO_DATE\"/" .zenodo.json
 perl -pi -e "s/^date: \".*\"/date: \"$LONG_DATE\"/" manuscript/SRF_V1_Manuscript.md
 perl -pi -e "s/\*\*Notice — [^*]*:\*\*/**Notice — $NOTICE_DATE:**/" README.md
 cp .zenodo.json zenodo/zenodo_metadata.json
-echo "    CITATION.cff, .zenodo.json (+ zenodo copy), manuscript front matter, README notice"
+echo "    .zenodo.json (+ zenodo copy), manuscript front matter, README notice"
+echo "    CITATION.cff is left at the deposited version ($(tr -d '[:space:]' < DEPOSITED)); its date is the deposit date"
 
 # ---------------------------------------------------------------- 3. checks
 step "3. Checking sources declare $VERSION"
@@ -105,9 +127,10 @@ Nothing has been committed, tagged, pushed, or deposited. The remaining steps:
                .zenodo.json zenodo/zenodo_metadata.json VERSION
        git commit -m "release: $VERSION"
 
-  3. Tag and push:
+  3. Tag and push. The tag is made by the script, on the committed tree, so it cannot
+     point at the wrong commit or be forgotten:
 
-       git tag -a v$VERSION -m "SRF $VERSION"
+       ./scripts/release.sh --tag
        git push origin main && git push origin v$VERSION
 
   4. Deposit: on the existing Zenodo record, "New version" (never a new record).
