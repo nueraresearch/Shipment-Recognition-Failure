@@ -115,18 +115,22 @@ External feedback has value only to the extent that it is timely, relevant, and 
 
 ### 4.3 Revision-Option Inflation and Delay Cost
 
-An AI collaborator may supply many plausible revisions at low effort. The model proposes that, when no stopping rule is explicit, the availability of more options can be mistaken for evidence that the current version is not ready. At the same time, the costs of delay (lost feedback, delayed learning, and missed opportunity) may be less visible than potential benefits of another revision. This mechanism is consistent with questions raised by satisficing, decision-avoidance, and procrastination research (Caplin et al., 2011; Anderson, 2003; Steel, 2007), but the proposed AI-specific interaction remains to be tested.
+An AI collaborator, a template, or a colleague can supply many plausible revisions at low marginal effort. The model proposes that this supply matters through the criterion rather than through the count. Where a stopping rule is explicit, a supplied option can be checked against it and either taken or dismissed. Where it is not, each additional option is a further candidate the producer cannot rule out, and availability can function as evidence that the current version is not ready. At the same time, the costs of delay (lost feedback, delayed learning, and missed opportunity) may be less visible than the potential benefits of another revision. The prediction is therefore conditional on ambiguous criteria, which is what P3 states and what the study plan in §9 tests.
+
+The conditional is load-bearing, because the two accounts this paragraph draws on make opposite predictions about count alone. Under satisficing, more options per unit of search raise the chance of clearing the aspiration level, so search should end sooner (Caplin et al., 2011); the present account predicts later. A study that raises supply with criteria held clear can therefore falsify P3 in the direction of its own cited source.
 
 ### 4.4 Team Decision Rights and Threshold Defense
 
-In collaborative projects, unclear ownership of the shipment decision may make delay easier than action. A team may lack a shared readiness criterion, a named decision owner, or a process for recording why a further revision is necessary. This is proposed as a team-level mechanism; the manuscript does not assume that one dissenting collaborator always causes delay. Feedback-seeking research suggests that interpersonal and group costs can shape how people seek or avoid information (Ashford et al., 2016), motivating direct study of team decision rules.
+The model proposes a team-level condition in plain terms: a work product's shipment decision may belong to no one in particular, so that anyone can ask for further work while no one can be identified as the party who decides that enough has been done. A team may lack a shared readiness criterion, a named decision owner, or a process for recording why a further revision is necessary. This is proposed as a team-level mechanism; the manuscript does not assume that one dissenting collaborator always causes delay. The manuscript uses "decision rights" descriptively for this, not as a claim about the allocation of authority in the organisational literature's sense. Ashford et al. (2016) motivate direct study of the interpersonal and group costs that shape whether information is sought or withheld, but no source cited here tests a relationship between ownership and delay.
+
+Two cautions follow. Ownership is not monotone in delay: a named owner is a threshold defender and also a potential blocker, so the prediction concerns the clarity of the stopping rule rather than the presence of a decider. And ownership is confounded in the field with team size and with the number of people whose dissent is legitimate; a study must measure or hold both.
 
 | Proposed mechanism | Candidate condition | Observable prediction |
 | --- | --- | --- |
 | Readiness-criterion ambiguity | No shared, stage-specific readiness criteria | Lower agreement about when a version is ready for evaluation |
 | Feedback-value and trust calibration | External evaluator's usefulness or reliability is uncertain | Readiness evidence has a weaker association with exposure decisions |
 | Revision-option inflation | Many plausible revisions are available at low effort | More post-readiness iteration when criteria are unclear |
-| Team decision rights | Shipment authority or responsibility is diffuse | Longer interval between readiness and exposure |
+| Team decision rights | Requests for further work need not name the criterion they believe unmet | Longer interval, strongest when readiness criteria are unclear |
 
 The table summarizes candidate mechanisms, not validated constructs or measures. "Readiness" must be defined against a specific next evaluation, and researchers should assess whether these mechanisms add explanatory value beyond adjacent constructs.
 
@@ -173,7 +177,7 @@ Figure 3 sketches a further candidate pathway: impostor-related confidence doubt
 
 ## 6. Team-Level Threshold Governance
 
-The stopping decision may be distributed across collaborators. A team can share responsibility for a work product while lacking a shared criterion for when it is ready for its next evaluation. The proposed model predicts more delay when readiness requirements are implicit, the decision owner is unclear, and any participant can request additional work without stating what evidence would satisfy the request.
+The stopping decision may be distributed across collaborators. A team can share responsibility for a work product while lacking a shared criterion for when it is ready for its next evaluation. The proposed model predicts more delay when readiness requirements are implicit and when a request for further work need not name the criterion it believes is unmet. The second condition is the operative one: a request that names a criterion is a repair and can be scored as one under §3.1, while a request that names none can be neither answered nor refused.
 
 This is not a claim that dissent or caution is harmful. A collaborator may identify a real defect, risk, or missing requirement that makes shipment premature. The proposed mechanism concerns unresolved or shifting requirements that keep extending internal work after the agreed criteria for the next evaluation have been met. Figure 4 illustrates candidate levels at which threshold ambiguity could arise; its relationships are propositions for testing, not established stages or timelines.
 
@@ -203,9 +207,9 @@ The propositions state relationships that distinguish the proposed process model
 
 - **P1 --- Criterion clarity:** Clear, stage-specific readiness criteria will be associated with a shorter interval between independent assessments of readiness and actual external evaluation, because collaborators have a shared stopping cue.
 - **P2 --- Feedback value and trust calibration:** The greater the expected informativeness and credibility of the next external evaluator, the more likely a team is to seek that evaluation instead of another internal revision. The prediction concerns calibrated trust, not simply greater trust.
-- **P3 --- Revision-option supply:** Greater availability of plausible AI-generated revisions will predict more post-readiness iteration when stopping criteria are ambiguous; clear criteria should weaken this relationship.
+- **P3 --- Revision-option supply:** Greater availability of plausible revisions will predict more post-readiness iteration when stopping criteria are ambiguous, and will not predict it when criteria are clear. Where supply rises with criteria held clear, the competing satisficing prediction — that more options shorten the interval to an acceptable version (Caplin et al., 2011) — is the result that would falsify the proposition.
 - **P4 --- Calibration feedback:** Longer delays after a work product is independently judged ready for a specified evaluation will predict greater uncertainty about readiness at later observations, which in turn will predict further delay.
-- **P5 --- Team governance:** Ambiguous decision rights and the absence of an assigned shipment owner will strengthen the relationship between threshold ambiguity and post-readiness delay. A named decision owner and explicit criteria should weaken it.
+- **P5 --- Team governance:** Where no rule requires a request for further work to name the criterion it believes unmet, the association between threshold ambiguity and post-readiness delay will be stronger; a named shipment owner with explicit criteria should weaken it. The moderator is the blocking rule, not the ambiguity of decision rights, which is the variable P1 already carries.
 
 These propositions can be studied with version histories, time-stamped feedback, and independent domain reviewers who judge whether each version is adequate for the stated *next evaluation*. A longitudinal design can measure time from that readiness judgment to exposure and record the stated reason for each additional revision. Controlled studies can vary criterion clarity, evaluator reliability, and the availability of AI-generated alternatives. Measures should distinguish work quality, readiness for evaluation, trust calibration, revision activity, and time-to-exposure.
 
