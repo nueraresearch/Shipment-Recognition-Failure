@@ -44,7 +44,7 @@ Would you answer five questions? The paper is attached. Half an hour, no prepara
 Thank you,
 Jeremy Beebe
 
-Paper: doi.org/10.5281/zenodo.24641139 (the attached draft is 1.1.0, newer than the deposit)
+Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
 
 ---
 
@@ -77,7 +77,7 @@ Would you answer five questions? The paper is attached. Half an hour, no prepara
 Thank you,
 Jeremy Beebe
 
-Paper: doi.org/10.5281/zenodo.24641139 (the attached draft is 1.1.0, newer than the deposit)
+Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
 
 ---
 
@@ -110,7 +110,7 @@ Would you answer five questions? The paper is attached. Half an hour, no prepara
 Thank you,
 Jeremy Beebe
 
-Paper: doi.org/10.5281/zenodo.24641139 (the attached draft is 1.1.0, newer than the deposit)
+Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
 
 ---
 
