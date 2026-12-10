@@ -95,7 +95,7 @@ Dear Dr Stefan,
 
 I am Jeremy Beebe, an independent researcher. I have written a short paper on what I call shipment recognition failure: the delay between a work product being good enough and it being sent for the evaluation it was made for.
 
-Your 2025 experiment on willfully ignoring decision support is close to the point where my model differs. You show that information which would change a decision can be declined. The model here says the delay tracks how credible and costly the evaluator is, with the informativeness of the evaluation held fixed, and that internal review substitutes for the real one.
+Your 2025 experiment on willfully ignoring decision support is close to the point where my model differs. You show that information which would change a decision can be declined. The model here says the delay tracks how credible and costly the evaluator is, with the informativeness of the evaluation held fixed, and that internal iteration can stand in for the external evaluation.
 
 Would you answer five questions? The paper and a one-page table of the nearest accounts are attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
 
