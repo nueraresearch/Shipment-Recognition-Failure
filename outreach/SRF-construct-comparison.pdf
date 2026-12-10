@@ -37,7 +37,7 @@ endobj
 endobj
 7 0 obj
 <<
-/Author (Jeremy Beebe) /CreationDate (D:20261210003311+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261210003311+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (Jeremy Beebe) /CreationDate (D:20261210164204+00'00') /Creator (\(unspecified\)) /Keywords (section8-sha256:747f2e4eb378b3914a02428744f8ddff7f3ee9978cc8e92f8b06034804b60c31; sprint doc \2478 \267 artifact 01a2296f-29b3-7eb6-a9db-bfdcc0edb9d6 \267 revision 14 \267 block 0ccfm4p \267 copied 2026-12-10) /ModDate (D:20261210164204+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (What shipment recognition failure predicts that neighbouring accounts do not) /Title (SRF construct comparison) /Trapped /False
 >>
 endobj
@@ -63,12 +63,12 @@ xref
 0000000446 00000 n 
 0000000639 00000 n 
 0000000707 00000 n 
-0000001058 00000 n 
-0000001117 00000 n 
+0000001266 00000 n 
+0000001325 00000 n 
 trailer
 <<
 /ID 
-[<d08ebb8b95553495e7e10f7f5981e6a5><d08ebb8b95553495e7e10f7f5981e6a5>]
+[<4822894bfe6bfad9b7b20ebdb620b08b><4822894bfe6bfad9b7b20ebdb620b08b>]
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 7 0 R
@@ -76,5 +76,5 @@ trailer
 /Size 10
 >>
 startxref
-4473
+4681
 %%EOF
