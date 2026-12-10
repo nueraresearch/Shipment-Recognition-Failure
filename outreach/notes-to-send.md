@@ -31,13 +31,13 @@ I am Jeremy Beebe, an independent researcher. I have written a short paper on wh
 
 Your 2025 work on intentional decision avoidance is the closest test I know, because both accounts explain the same late evaluation from different premises.
 
-Would you answer five questions? The paper is attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
+Would you answer five questions? The paper and a one-page table of the nearest accounts are attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
 
 1. What does this model predict that decision avoidance does not?
 2. Which of the five propositions in Section 9 would you expect to fail first, and why?
 3. Is the coding scheme usable by someone who did not write it?
 4. What study would you run, and what result would make you drop the idea?
-5. Is the difference between internal review and the real evaluation clear enough to score?
+5. Is the difference between internal iteration and the external evaluation clear enough to apply the coding scheme?
 
 "No" is a useful answer, and I will report what I do with the replies. I will not name you or quote you without your permission. If you can answer by Wednesday, 16 December, that would help.
 
@@ -64,13 +64,13 @@ I am Jeremy Beebe, an independent researcher. I have written a short paper on wh
 
 The model says something your literature does not: that ambiguity in the criteria, and decision rights that let anyone ask for more work, suppress seeking while the cost of seeking is held fixed.
 
-Would you answer five questions? The paper is attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
+Would you answer five questions? The paper and a one-page table of the nearest accounts are attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
 
 1. What does this model predict that feedback seeking does not?
 2. Which of the five propositions in Section 9 would you expect to fail first, and why?
 3. Is the coding scheme usable by someone who did not write it?
 4. What study would you run, and what result would make you drop the idea?
-5. Is the difference between internal review and the real evaluation clear enough to score?
+5. Is the difference between internal iteration and the external evaluation clear enough to apply the coding scheme?
 
 "No" is a useful answer, and I will report what I do with the replies. I will not name you or quote you without your permission. If you can answer by Wednesday, 16 December, that would help.
 
@@ -97,13 +97,13 @@ I am Jeremy Beebe, an independent researcher. I have written a short paper on wh
 
 Your 2025 experiment on willfully ignoring decision support is close to the point where my model differs. You show that information which would change a decision can be declined. The model here says the delay tracks how credible and costly the evaluator is, with the informativeness of the evaluation held fixed, and that internal review substitutes for the real one.
 
-Would you answer five questions? The paper is attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
+Would you answer five questions? The paper and a one-page table of the nearest accounts are attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
 
 1. What does this model predict that information avoidance does not?
 2. Which of the five propositions in Section 9 would you expect to fail first, and why?
 3. Is the coding scheme usable by someone who did not write it?
 4. What study would you run, and what result would make you drop the idea?
-5. Is the difference between internal review and the real evaluation clear enough to score?
+5. Is the difference between internal iteration and the external evaluation clear enough to apply the coding scheme?
 
 "No" is a useful answer, and I will report what I do with the replies. I will not name you or quote you without your permission. If you can answer by Wednesday, 16 December, that would help.
 
@@ -143,6 +143,6 @@ Body:
 > 2. Which of the five propositions in Section 9 would you expect to fail first, and why?
 > 3. Is the coding scheme usable by someone who did not write it?
 > 4. What study would you run, and what result would make you drop the idea?
-> 5. Is the difference between internal review and the real evaluation clear enough to score?
+> 5. Is the difference between internal iteration and the external evaluation clear enough to apply the coding scheme?
 >
 > A one-line answer is enough. I will post what I do with the replies, and I will not name you or quote you without your permission. Please answer by **Wednesday, 16 December**.
