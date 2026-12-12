@@ -2,12 +2,12 @@
 
 Reply deadline in every note: **Wednesday, 16 December**.
 
-Attach to each note two files:
+Each note links two files by public URL, because the Gmail drafts could not carry them as attachments:
 
-1. `manuscript/SRF_V1_Manuscript.pdf` — the 1.1.0 build, 17 pages.
-2. `outreach/SRF-construct-comparison.pdf` — the §8 table on one page, made today. Open it once and check it shows as one page.
+1. https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/manuscript/SRF_V1_Manuscript.pdf — the 1.1.0 build, 17 pages.
+2. https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/outreach/SRF-construct-comparison.pdf — the §8 table on one page. Open it once and check it shows as one page.
 
-The notes work without file 2, but question 1 is easier to answer with it.
+Both links returned HTTP 200 on 12 December. You can still attach the files by hand in Gmail before you send; the notes do not claim that you did. The notes work without file 2, but question 1 is easier to answer with it.
 
 I opened every page listed below myself, between 9 and 12 December, and each one printed the address used. No page says whether the person will answer; that stays unknown until a reply arrives.
 
@@ -33,7 +33,12 @@ I am Jeremy Beebe, an independent researcher. I have written a short paper on wh
 
 Your 2025 work on intentional decision avoidance is the closest test I know, because both accounts explain the same late evaluation from different premises.
 
-Would you answer five questions? The paper and a one-page table of the nearest accounts are attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
+Would you answer five questions? The paper and a one-page table of the nearest accounts are here:
+
+1.1.0 draft: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/manuscript/SRF_V1_Manuscript.pdf
+One-page table: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/outreach/SRF-construct-comparison.pdf
+
+Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
 
 1. What does this model predict that decision avoidance does not?
 2. Which of the five propositions in Section 9 would you expect to fail first, and why?
@@ -46,7 +51,7 @@ Would you answer five questions? The paper and a one-page table of the nearest a
 Thank you,
 Jeremy Beebe
 
-Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
+Deposited paper: https://doi.org/10.5281/zenodo.24641137 (this points to the newest deposited version, 1.0.0; the 1.1.0 draft linked above is newer)
 
 ---
 
@@ -66,7 +71,12 @@ I am Jeremy Beebe, an independent researcher. I have written a short paper on wh
 
 The model says something your literature does not: that ambiguity in the criteria, and decision rights that let anyone ask for more work, suppress seeking while the cost of seeking is held fixed.
 
-Would you answer five questions? The paper and a one-page table of the nearest accounts are attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
+Would you answer five questions? The paper and a one-page table of the nearest accounts are here:
+
+1.1.0 draft: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/manuscript/SRF_V1_Manuscript.pdf
+One-page table: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/outreach/SRF-construct-comparison.pdf
+
+Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
 
 1. What does this model predict that feedback seeking does not?
 2. Which of the five propositions in Section 9 would you expect to fail first, and why?
@@ -79,7 +89,7 @@ Would you answer five questions? The paper and a one-page table of the nearest a
 Thank you,
 Jeremy Beebe
 
-Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
+Deposited paper: https://doi.org/10.5281/zenodo.24641137 (this points to the newest deposited version, 1.0.0; the 1.1.0 draft linked above is newer)
 
 ---
 
@@ -99,7 +109,12 @@ I am Jeremy Beebe, an independent researcher. I have written a short paper on wh
 
 Your 2025 experiment on willfully ignoring decision support is close to the point where my model differs. You show that information which would change a decision can be declined. The model here says the delay tracks how credible and costly the evaluator is, with the informativeness of the evaluation held fixed, and that internal iteration can stand in for the external evaluation.
 
-Would you answer five questions? The paper and a one-page table of the nearest accounts are attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
+Would you answer five questions? The paper and a one-page table of the nearest accounts are here:
+
+1.1.0 draft: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/manuscript/SRF_V1_Manuscript.pdf
+One-page table: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/outreach/SRF-construct-comparison.pdf
+
+Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
 
 1. What does this model predict that information avoidance does not?
 2. Which of the five propositions in Section 9 would you expect to fail first, and why?
@@ -112,7 +127,7 @@ Would you answer five questions? The paper and a one-page table of the nearest a
 Thank you,
 Jeremy Beebe
 
-Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
+Deposited paper: https://doi.org/10.5281/zenodo.24641137 (this points to the newest deposited version, 1.0.0; the 1.1.0 draft linked above is newer)
 
 ---
 
@@ -132,7 +147,12 @@ I am Jeremy Beebe, an independent researcher. I have written a short paper on wh
 
 Your 2007 review in *Psychological Bulletin* made procrastination a matter of temporal motivation: a reward that sits further away is worth less, and delay follows from that. My model keeps delay as the outcome and changes its source. The stop is the expected verdict of a named evaluator, and delay rises with the benefit of one more revision and with effort already spent, not with task aversiveness or low self-efficacy.
 
-Would you answer five questions? The paper and a one-page table of the nearest accounts are attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
+Would you answer five questions? The paper and a one-page table of the nearest accounts are here:
+
+1.1.0 draft: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/manuscript/SRF_V1_Manuscript.pdf
+One-page table: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/outreach/SRF-construct-comparison.pdf
+
+Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
 
 1. What does this model predict that temporal motivation theory does not?
 2. Which of the five propositions in Section 9 would you expect to fail first, and why?
@@ -145,7 +165,7 @@ Would you answer five questions? The paper and a one-page table of the nearest a
 Thank you,
 Jeremy Beebe
 
-Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
+Deposited paper: https://doi.org/10.5281/zenodo.24641137 (this points to the newest deposited version, 1.0.0; the 1.1.0 draft linked above is newer)
 
 ---
 
@@ -165,7 +185,12 @@ I am Jeremy Beebe, an independent researcher. I have written a short paper on wh
 
 Your 2024 *PNAS* paper with Mikhail Spektor separates search from choice and shows that people stop sampling to cut three kinds of uncertainty. It is the closest model of stopping I know. My stop is a different one: a producer decides when to hand over a finished product, and the stopping value is the expected verdict of a named evaluator. Delay there persists after the product clears the producer's own bar.
 
-Would you answer five questions? The paper and a one-page table of the nearest accounts are attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
+Would you answer five questions? The paper and a one-page table of the nearest accounts are here:
+
+1.1.0 draft: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/manuscript/SRF_V1_Manuscript.pdf
+One-page table: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/outreach/SRF-construct-comparison.pdf
+
+Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
 
 1. What does this model predict that predecisional search does not?
 2. Which of the five propositions in Section 9 would you expect to fail first, and why?
@@ -178,7 +203,7 @@ Would you answer five questions? The paper and a one-page table of the nearest a
 Thank you,
 Jeremy Beebe
 
-Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
+Deposited paper: https://doi.org/10.5281/zenodo.24641137 (this points to the newest deposited version, 1.0.0; the 1.1.0 draft linked above is newer)
 
 ---
 
@@ -198,7 +223,12 @@ I am Jeremy Beebe, an independent researcher. I have written a short paper on wh
 
 Your 2025 experiment in the *Journal of Business Economics* shows that a devil's advocate lowers escalation of commitment in both error climates. My model starts one step earlier. It asks when the actor seeks an outside challenge, and it says the delay tracks the credibility of the named evaluator and the supply of further revisions, with the cost of asking held fixed.
 
-Would you answer five questions? The paper and a one-page table of the nearest accounts are attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
+Would you answer five questions? The paper and a one-page table of the nearest accounts are here:
+
+1.1.0 draft: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/manuscript/SRF_V1_Manuscript.pdf
+One-page table: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/outreach/SRF-construct-comparison.pdf
+
+Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
 
 1. What does this model predict that escalation research does not?
 2. Which of the five propositions in Section 9 would you expect to fail first, and why?
@@ -211,7 +241,7 @@ Would you answer five questions? The paper and a one-page table of the nearest a
 Thank you,
 Jeremy Beebe
 
-Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
+Deposited paper: https://doi.org/10.5281/zenodo.24641137 (this points to the newest deposited version, 1.0.0; the 1.1.0 draft linked above is newer)
 
 ---
 
@@ -231,7 +261,12 @@ I am Jeremy Beebe, an independent researcher. I have written a short paper on wh
 
 Your 2023 longitudinal study in the *British Journal of Health Psychology* traces the harm of chronic procrastination through stress and fewer health behaviours. The delay there comes from self-regulation under aversive affect. My model keeps the delay and takes the aversion out: delay rises with the perceived benefit of one more revision and with effort already invested, and the evaluator's credibility sets it.
 
-Would you answer five questions? The paper and a one-page table of the nearest accounts are attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
+Would you answer five questions? The paper and a one-page table of the nearest accounts are here:
+
+1.1.0 draft: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/manuscript/SRF_V1_Manuscript.pdf
+One-page table: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/outreach/SRF-construct-comparison.pdf
+
+Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
 
 1. What does this model predict that procrastination research does not?
 2. Which of the five propositions in Section 9 would you expect to fail first, and why?
@@ -244,7 +279,7 @@ Would you answer five questions? The paper and a one-page table of the nearest a
 Thank you,
 Jeremy Beebe
 
-Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
+Deposited paper: https://doi.org/10.5281/zenodo.24641137 (this points to the newest deposited version, 1.0.0; the 1.1.0 draft linked above is newer)
 
 ---
 
@@ -264,7 +299,12 @@ I am Jeremy Beebe, an independent researcher. I have written a short paper on wh
 
 Your 2025 *Psychological Science* paper with Jane Risen and Katherine Kinzler shows that children avoid available information more as they get older, when they have a reason to avoid it. That is the clearest evidence I know that avoidance is chosen and not passive. My model puts the same choice on the producer's side: whether to collect the evaluator's verdict, where the delay tracks the verdict's credibility with its informativeness held fixed.
 
-Would you answer five questions? The paper and a one-page table of the nearest accounts are attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
+Would you answer five questions? The paper and a one-page table of the nearest accounts are here:
+
+1.1.0 draft: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/manuscript/SRF_V1_Manuscript.pdf
+One-page table: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/outreach/SRF-construct-comparison.pdf
+
+Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
 
 1. What does this model predict that information avoidance does not?
 2. Which of the five propositions in Section 9 would you expect to fail first, and why?
@@ -277,7 +317,7 @@ Would you answer five questions? The paper and a one-page table of the nearest a
 Thank you,
 Jeremy Beebe
 
-Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
+Deposited paper: https://doi.org/10.5281/zenodo.24641137 (this points to the newest deposited version, 1.0.0; the 1.1.0 draft linked above is newer)
 
 ---
 
@@ -297,7 +337,12 @@ I am Jeremy Beebe, an independent researcher. I have written a short paper on wh
 
 Your 2023 simulation paper in *JASSS* with Martina Testori and colleagues finds that cooperation survives when receivers discount gossip from senders they judge unreliable. My paper is not about gossip, and its nearest neighbour is feedback seeking. I write to you because the model's central move is social: a named evaluator's credibility sets how long the producer waits, and I do not know whether that move holds up when a group, not one person, holds the verdict.
 
-Would you answer five questions? The paper and a one-page table of the nearest accounts are attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
+Would you answer five questions? The paper and a one-page table of the nearest accounts are here:
+
+1.1.0 draft: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/manuscript/SRF_V1_Manuscript.pdf
+One-page table: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/outreach/SRF-construct-comparison.pdf
+
+Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
 
 1. What does this model predict that work on cooperation and reputation does not?
 2. Which of the five propositions in Section 9 would you expect to fail first, and why?
@@ -310,7 +355,7 @@ Would you answer five questions? The paper and a one-page table of the nearest a
 Thank you,
 Jeremy Beebe
 
-Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
+Deposited paper: https://doi.org/10.5281/zenodo.24641137 (this points to the newest deposited version, 1.0.0; the 1.1.0 draft linked above is newer)
 
 ---
 
@@ -327,7 +372,12 @@ Dear Andrew,
 
 We have gone back and forth on this in class more than once, so you know the argument better than most people I could ask. I have written it up as a short paper: shipment recognition failure is the delay between a work product being good enough and it being sent for the evaluation it was made for.
 
-I would rather hear that it is wrong from you now than from a reviewer later. The paper and a one-page table of the nearest accounts are attached. You do not need all 17 pages; Section 3.1 and Section 9 are enough.
+I would rather hear that it is wrong from you now than from a reviewer later. The paper and a one-page table of the nearest accounts are here:
+
+1.1.0 draft: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/manuscript/SRF_V1_Manuscript.pdf
+One-page table: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/outreach/SRF-construct-comparison.pdf
+
+You do not need all 17 pages; Section 3.1 and Section 9 are enough.
 
 Five questions, and a few lines or a voice note is fine:
 
@@ -344,7 +394,7 @@ Be blunt. I will not quote you without asking. Wednesday, 16 December would help
 Thanks,
 Jeremy
 
-Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
+Deposited paper: https://doi.org/10.5281/zenodo.24641137 (this points to the newest deposited version, 1.0.0; the 1.1.0 draft linked above is newer)
 
 ---
 
@@ -361,7 +411,12 @@ Dear Jeremias,
 
 We have talked this through in class, and you tend to push on the examples rather than the theory. That is the part of this paper I trust least. I have written it up as a short paper: shipment recognition failure is the delay between a work product being good enough and it being sent for the evaluation it was made for.
 
-I would rather hear that it is wrong from you now than from a reviewer later. The paper and a one-page table of the nearest accounts are attached. You do not need all 17 pages; Section 3.1 and Section 9 are enough.
+I would rather hear that it is wrong from you now than from a reviewer later. The paper and a one-page table of the nearest accounts are here:
+
+1.1.0 draft: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/manuscript/SRF_V1_Manuscript.pdf
+One-page table: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/outreach/SRF-construct-comparison.pdf
+
+You do not need all 17 pages; Section 3.1 and Section 9 are enough.
 
 Five questions, and a few lines or a voice note is fine:
 
@@ -378,7 +433,7 @@ Be blunt. I will not quote you without asking. Wednesday, 16 December would help
 Thanks,
 Jeremy
 
-Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
+Deposited paper: https://doi.org/10.5281/zenodo.24641137 (this points to the newest deposited version, 1.0.0; the 1.1.0 draft linked above is newer)
 
 ---
 
