@@ -1,4 +1,4 @@
-# Reader notes — send Thursday, 10 December
+# Reader notes — eleven readers, send from 12 December
 
 Reply deadline in every note: **Wednesday, 16 December**.
 
@@ -9,7 +9,9 @@ Attach to each note two files:
 
 The notes work without file 2, but question 1 is easier to answer with it.
 
-All four pages were opened in the last two days: Nolte and Stefan on 9 December, Mertens and Bouwens on 10 December. Each shows the address used below. No page says whether the person will answer; that stays unknown until a reply arrives.
+I opened every page listed below myself, between 9 and 12 December, and each one printed the address used. No page says whether the person will answer; that stays unknown until a reply arrives.
+
+Record every send and every reply in `outreach/reply-log.md`.
 
 The five questions are the §6 set, with "§4" changed to plain words, because an outside reader has not seen the sprint doc.
 
@@ -100,6 +102,204 @@ Your 2025 experiment on willfully ignoring decision support is close to the poin
 Would you answer five questions? The paper and a one-page table of the nearest accounts are attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
 
 1. What does this model predict that information avoidance does not?
+2. Which of the five propositions in Section 9 would you expect to fail first, and why?
+3. Is the coding scheme usable by someone who did not write it?
+4. What study would you run, and what result would make you drop the idea?
+5. Is the difference between internal iteration and the external evaluation clear enough to apply the coding scheme?
+
+"No" is a useful answer, and I will report what I do with the replies. I will not name you or quote you without your permission. If you can answer by Wednesday, 16 December, that would help.
+
+Thank you,
+Jeremy Beebe
+
+Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
+
+---
+
+## 4. Procrastination — Professor Piers Steel
+
+- **To:** `piers.steel@haskayne.ucalgary.ca`
+- **Where I saw it:** https://profiles.ucalgary.ca/piers-david-gareth-steel (under "Contact information", opened 12 December)
+- **Affiliation:** Professor and Brookfield Research Chair, Haskayne School of Business, University of Calgary
+- **Why him:** his 2007 review in *Psychological Bulletin* is the account the §8 table compares SRF to. He wrote the account that the model argues against, so he can say whether the table states his model fairly.
+- **Risk:** his unit is the task and the person's traits; SRF's is the versioned artifact. He may read approach-oriented delay as temporal motivation with new words.
+
+**Subject:** Five questions on temporal motivation and a stopping model
+
+Dear Professor Steel,
+
+I am Jeremy Beebe, an independent researcher. I have written a short paper on what I call shipment recognition failure: the delay between a work product being good enough and it being sent for the evaluation it was made for.
+
+Your 2007 review in *Psychological Bulletin* made procrastination a matter of temporal motivation: a reward that sits further away is worth less, and delay follows from that. My model keeps delay as the outcome and changes its source. The stop is the expected verdict of a named evaluator, and delay rises with the benefit of one more revision and with effort already spent, not with task aversiveness or low self-efficacy.
+
+Would you answer five questions? The paper and a one-page table of the nearest accounts are attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
+
+1. What does this model predict that temporal motivation theory does not?
+2. Which of the five propositions in Section 9 would you expect to fail first, and why?
+3. Is the coding scheme usable by someone who did not write it?
+4. What study would you run, and what result would make you drop the idea?
+5. Is the difference between internal iteration and the external evaluation clear enough to apply the coding scheme?
+
+"No" is a useful answer, and I will report what I do with the replies. I will not name you or quote you without your permission. If you can answer by Wednesday, 16 December, that would help.
+
+Thank you,
+Jeremy Beebe
+
+Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
+
+---
+
+## 5. Information search — Professor Dirk Wulff
+
+- **To:** `dirk.wulff@wu.ac.at`
+- **Where I saw it:** https://www.wu.ac.at/en/bads/team/dirk-wulff (printed under his name, opened 12 December)
+- **Affiliation:** Professor of AI and Behavioral Science, Department of Business Analytics and Decision Sciences, WU Vienna
+- **Why him:** Spektor and Wulff (2024), "Predecisional information search adaptively reduces three types of uncertainty", *PNAS* 121(47), e2311714121. That paper separates search from choice and models when people stop. SRF is also a stopping model, so the comparison is direct.
+- **Risk:** his stop ends uncertainty about options; SRF's stop trades one more revision for a verdict. He may say the two are the same problem with different labels.
+
+**Subject:** Five questions on information search and a stopping model
+
+Dear Professor Wulff,
+
+I am Jeremy Beebe, an independent researcher. I have written a short paper on what I call shipment recognition failure: the delay between a work product being good enough and it being sent for the evaluation it was made for.
+
+Your 2024 *PNAS* paper with Mikhail Spektor separates search from choice and shows that people stop sampling to cut three kinds of uncertainty. It is the closest model of stopping I know. My stop is a different one: a producer decides when to hand over a finished product, and the stopping value is the expected verdict of a named evaluator. Delay there persists after the product clears the producer's own bar.
+
+Would you answer five questions? The paper and a one-page table of the nearest accounts are attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
+
+1. What does this model predict that predecisional search does not?
+2. Which of the five propositions in Section 9 would you expect to fail first, and why?
+3. Is the coding scheme usable by someone who did not write it?
+4. What study would you run, and what result would make you drop the idea?
+5. Is the difference between internal iteration and the external evaluation clear enough to apply the coding scheme?
+
+"No" is a useful answer, and I will report what I do with the replies. I will not name you or quote you without your permission. If you can answer by Wednesday, 16 December, that would help.
+
+Thank you,
+Jeremy Beebe
+
+Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
+
+---
+
+## 6. Escalation of commitment — Dr Hannes Gerstel
+
+- **To:** `Hannes.Gerstel@wirtschaft.uni-giessen.de`
+- **Where I saw it:** https://www.uni-giessen.de/de/fbz/fb02/fb/professuren/bwl/BWL-IV/kontakt/Team/Hannes%20Gerstel (line "E-Mail:", opened 12 December)
+- **Affiliation:** Research associate, Chair of Managerial Accounting (BWL IV, Wöhrmann), Justus Liebig University Giessen
+- **Why him:** Gerstel, Kreilkamp, Schmidt and Wöhrmann (2025), "Mitigating escalation of commitment through error management climate and the devil's advocate approach", *Journal of Business Economics* 95(7), 975–1004. The experiment shows that a challenge from outside the actor lowers escalation. SRF asks when the actor asks for that challenge at all.
+- **Risk:** his setting is a failing project that gets negative feedback; SRF's is a product that already meets the bar. He may read the delay as escalation under another name.
+
+**Subject:** Five questions on de-escalation and a stopping model
+
+Dear Dr Gerstel,
+
+I am Jeremy Beebe, an independent researcher. I have written a short paper on what I call shipment recognition failure: the delay between a work product being good enough and it being sent for the evaluation it was made for.
+
+Your 2025 experiment in the *Journal of Business Economics* shows that a devil's advocate lowers escalation of commitment in both error climates. My model starts one step earlier. It asks when the actor seeks an outside challenge, and it says the delay tracks the credibility of the named evaluator and the supply of further revisions, with the cost of asking held fixed.
+
+Would you answer five questions? The paper and a one-page table of the nearest accounts are attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
+
+1. What does this model predict that escalation research does not?
+2. Which of the five propositions in Section 9 would you expect to fail first, and why?
+3. Is the coding scheme usable by someone who did not write it?
+4. What study would you run, and what result would make you drop the idea?
+5. Is the difference between internal iteration and the external evaluation clear enough to apply the coding scheme?
+
+"No" is a useful answer, and I will report what I do with the replies. I will not name you or quote you without your permission. If you can answer by Wednesday, 16 December, that would help.
+
+Thank you,
+Jeremy Beebe
+
+Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
+
+---
+
+## 7. Procrastination and health — Professor Fuschia Sirois
+
+- **To:** `fuschia.sirois@durham.ac.uk`
+- **Where I saw it:** https://fuschiasirois.com/contact/ (printed with her Durham address, opened 12 December)
+- **Affiliation:** Professor, Department of Psychology, Durham University
+- **Why her:** Sirois, Stride and Pychyl (2023), "Procrastination and health: A longitudinal test of the roles of stress and health behaviours", *British Journal of Health Psychology* 28(3), 860–875. The study links chronic procrastination to worse health through stress, so it names the affect that SRF leaves out.
+- **Risk:** her unit is a trait and a health outcome, not a versioned product. She may say the model describes a different population.
+
+**Subject:** Five questions on procrastination and a stopping model
+
+Dear Professor Sirois,
+
+I am Jeremy Beebe, an independent researcher. I have written a short paper on what I call shipment recognition failure: the delay between a work product being good enough and it being sent for the evaluation it was made for.
+
+Your 2023 longitudinal study in the *British Journal of Health Psychology* traces the harm of chronic procrastination through stress and fewer health behaviours. The delay there comes from self-regulation under aversive affect. My model keeps the delay and takes the aversion out: delay rises with the perceived benefit of one more revision and with effort already invested, and the evaluator's credibility sets it.
+
+Would you answer five questions? The paper and a one-page table of the nearest accounts are attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
+
+1. What does this model predict that procrastination research does not?
+2. Which of the five propositions in Section 9 would you expect to fail first, and why?
+3. Is the coding scheme usable by someone who did not write it?
+4. What study would you run, and what result would make you drop the idea?
+5. Is the difference between internal iteration and the external evaluation clear enough to apply the coding scheme?
+
+"No" is a useful answer, and I will report what I do with the replies. I will not name you or quote you without your permission. If you can answer by Wednesday, 16 December, that would help.
+
+Thank you,
+Jeremy Beebe
+
+Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
+
+---
+
+## 8. Information avoidance — Dr Radhika Santhanagopalan
+
+- **To:** `radhikas@uchicago.edu`
+- **Where I saw it:** https://psychology.uchicago.edu/directory/radhika-santhanagopalan (a link labelled "Email"; the address is in the link target, not in visible text; opened 12 December)
+- **Affiliation:** Postdoctoral Scholar, Department of Psychology, University of Chicago
+- **Why her:** Santhanagopalan, Risen and Kinzler (2025), "Becoming an Ostrich: The Development of Information Avoidance", *Psychological Science* 36(7), 528–544. It shows that children avoid available information more with age when they have a reason. SRF has the same choice on the other side of the desk.
+- **Risk:** her sample is children and her unit is one information choice; SRF is adult work on a versioned product. She may say the analogy is too loose.
+
+**Subject:** Five questions on information avoidance and a stopping model
+
+Dear Dr Santhanagopalan,
+
+I am Jeremy Beebe, an independent researcher. I have written a short paper on what I call shipment recognition failure: the delay between a work product being good enough and it being sent for the evaluation it was made for.
+
+Your 2025 *Psychological Science* paper with Jane Risen and Katherine Kinzler shows that children avoid available information more as they get older, when they have a reason to avoid it. That is the clearest evidence I know that avoidance is chosen and not passive. My model puts the same choice on the producer's side: whether to collect the evaluator's verdict, where the delay tracks the verdict's credibility with its informativeness held fixed.
+
+Would you answer five questions? The paper and a one-page table of the nearest accounts are attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
+
+1. What does this model predict that information avoidance does not?
+2. Which of the five propositions in Section 9 would you expect to fail first, and why?
+3. Is the coding scheme usable by someone who did not write it?
+4. What study would you run, and what result would make you drop the idea?
+5. Is the difference between internal iteration and the external evaluation clear enough to apply the coding scheme?
+
+"No" is a useful answer, and I will report what I do with the replies. I will not name you or quote you without your permission. If you can answer by Wednesday, 16 December, that would help.
+
+Thank you,
+Jeremy Beebe
+
+Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
+
+---
+
+## 9. Gossip and cooperation — Professor Bianca Beersma
+
+- **To:** `b.beersma@vu.nl`
+- **Where I saw it:** https://vu.nl/en/about-vu/faculties/school-of-social-sciences/teams/staff-organization-sciences (under "Head of the Department, Professor", opened 12 December). Her own scientist page prints no address.
+- **Affiliation:** Professor and Head of the Department, Organization Sciences, VU Amsterdam
+- **Why her:** Testori, Giardini, Hemelrijk, Dores Cruz and Beersma (2023), "What Matters Most in Supporting Cooperation, the Gossip Content or the Gossiper's Intention?", *JASSS* 26(4), 1. The model shows that cooperation holds when receivers discount senders they judge unreliable. SRF makes a claim about how a social verdict is weighed, which her work tests in another form.
+- **Risk:** the link is the thinnest of the nine, and I say so in the note. She leads a group that studies cooperation and conflict; her unit is a group member's reputation, not a work product.
+
+**Subject:** Five questions on cooperation and a stopping model
+
+Dear Professor Beersma,
+
+I am Jeremy Beebe, an independent researcher. I have written a short paper on what I call shipment recognition failure: the delay between a work product being good enough and it being sent for the evaluation it was made for.
+
+Your 2023 simulation paper in *JASSS* with Martina Testori and colleagues finds that cooperation survives when receivers discount gossip from senders they judge unreliable. My paper is not about gossip, and its nearest neighbour is feedback seeking. I write to you because the model's central move is social: a named evaluator's credibility sets how long the producer waits, and I do not know whether that move holds up when a group, not one person, holds the verdict.
+
+Would you answer five questions? The paper and a one-page table of the nearest accounts are attached. Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
+
+1. What does this model predict that work on cooperation and reputation does not?
 2. Which of the five propositions in Section 9 would you expect to fail first, and why?
 3. Is the coding scheme usable by someone who did not write it?
 4. What study would you run, and what result would make you drop the idea?

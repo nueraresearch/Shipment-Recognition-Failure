@@ -1,0 +1,55 @@
+# Reply log — reader notes
+
+One row per person. Update the row on the day the note goes out and again when an answer arrives.
+
+Rules:
+
+- Put the date sent, and the address it went to.
+- Record the answer in the reader's own words, or a short summary marked as a summary.
+- Leave **What I did** empty until you act on the answer.
+- No reader is named or quoted in the paper, the repository or online without written permission.
+- If the due date passes with no answer, write `no reply` and move to the spare.
+- Any change to the paper that follows from an answer goes in the commit message as well as here.
+
+Due date in every note: **Wednesday, 16 December 2026**.
+Sender: Jeremy Beebe, `nuera.agtech@gmail.com`.
+Attachments: `manuscript/SRF_V1_Manuscript.pdf`, `outreach/SRF-construct-comparison.pdf`.
+
+## Status counts
+
+| Status | Count |
+|---|---|
+| Draft ready, not sent | 9 |
+| Spare, not sent | 1 |
+| Classmate, note not drafted | 2 |
+| Sent | 0 |
+| Answered | 0 |
+
+Update this table when the rows below change.
+
+## Log
+
+| # | Reader | Note | Address | Sent | Answer | What they said | What I did |
+|---|---|---|---|---|---|---|---|
+| 1 | Dr Julia Nolte | decision avoidance | `J.Nolte@tilburguniversity.edu` | | | | |
+| 2 | Dr Shana Mertens | feedback seeking | `shana.mertens@ou.nl` | | | | |
+| 3 | Dr Matthias Stefan | information avoidance | `matthias.stefan@uibk.ac.at` | | | | |
+| 4 | Prof. Piers Steel | procrastination | `piers.steel@haskayne.ucalgary.ca` | | | | |
+| 5 | Prof. Dirk Wulff | information search | `dirk.wulff@wu.ac.at` | | | | |
+| 6 | Dr Hannes Gerstel | escalation of commitment | `Hannes.Gerstel@wirtschaft.uni-giessen.de` | | | | |
+| 7 | Prof. Fuschia Sirois | procrastination and health | `fuschia.sirois@durham.ac.uk` | | | | |
+| 8 | Dr Radhika Santhanagopalan | information avoidance | `radhikas@uchicago.edu` | | | | |
+| 9 | Prof. Bianca Beersma | gossip and cooperation | `b.beersma@vu.nl` | | | | |
+| S | Dr Akvilė Bouwens (spare) | negative feedback | `a.bouwens@utwente.nl` | | | | |
+| C1 | Andrew Williams | classmate | `adwilliams25@student.fullsail.edu` | | | | |
+| C2 | Jeremias Rodriguez | classmate | `jrodriquez@student.fullsail.edu` | | | | |
+
+## Notes on the rows
+
+- **S — Bouwens:** use note 2 with the first paragraph changed to name her 2025 paper in the *Journal of Organizational Behavior* 46(9), 1285–1304, and to say the model treats the cost of a negative verdict as a price, not a threat. Send only if a reader falls through.
+- **C1, C2 — classmates:** no note is drafted. They asked the five questions in conversation, not by mail, and the note to them should read as a peer request, not an expert one. Their answers go in the same table.
+- **Address checks:** every address above was seen by me on a public page between 9 and 12 December, except the two classmate addresses, which the account holder supplied.
+
+## Replies received
+
+Add one short block per answer under this heading, newest first, with the date, the reader, and what changed in the paper because of it. Keep it to five lines.
