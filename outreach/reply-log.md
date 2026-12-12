@@ -19,9 +19,8 @@ Attachments: `manuscript/SRF_V1_Manuscript.pdf`, `outreach/SRF-construct-compari
 
 | Status | Count |
 |---|---|
-| Draft ready, not sent | 9 |
+| Draft ready, not sent | 11 |
 | Spare, not sent | 1 |
-| Classmate, note not drafted | 2 |
 | Sent | 0 |
 | Answered | 0 |
 
@@ -41,13 +40,13 @@ Update this table when the rows below change.
 | 8 | Dr Radhika Santhanagopalan | information avoidance | `radhikas@uchicago.edu` | | | | |
 | 9 | Prof. Bianca Beersma | gossip and cooperation | `b.beersma@vu.nl` | | | | |
 | S | Dr Akvilė Bouwens (spare) | negative feedback | `a.bouwens@utwente.nl` | | | | |
-| C1 | Andrew Williams | classmate | `adwilliams25@student.fullsail.edu` | | | | |
-| C2 | Jeremias Rodriguez | classmate | `jrodriquez@student.fullsail.edu` | | | | |
+| 10 | Andrew Williams | classmate, peer note | `adwilliams25@student.fullsail.edu` | | | | |
+| 11 | Jeremias Rodriguez | classmate, peer note | `jrodriquez@student.fullsail.edu` | | | | |
 
 ## Notes on the rows
 
 - **S — Bouwens:** use note 2 with the first paragraph changed to name her 2025 paper in the *Journal of Organizational Behavior* 46(9), 1285–1304, and to say the model treats the cost of a negative verdict as a price, not a threat. Send only if a reader falls through.
-- **C1, C2 — classmates:** no note is drafted. They asked the five questions in conversation, not by mail, and the note to them should read as a peer request, not an expert one. Their answers go in the same table.
+- **10, 11 — classmates:** the notes read as a peer request. They get the same five questions in plainer words, plus one extra: where the paper gets boring or where the example only works because I chose it. Their answers go in the same table, and they may arrive by voice note, so summarise before you log them.
 - **Address checks:** every address above was seen by me on a public page between 9 and 12 December, except the two classmate addresses, which the account holder supplied.
 
 ## Replies received

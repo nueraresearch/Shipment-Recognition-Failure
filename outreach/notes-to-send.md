@@ -314,6 +314,74 @@ Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the n
 
 ---
 
+## 10. Classmate — Andrew Williams
+
+- **To:** `adwilliams25@student.fullsail.edu`
+- **Where I saw it:** he gave me the address himself; not on a public page
+- **Why him:** we have argued about this in class, so he knows the claim and will say when it is thin. This is a peer request, not an expert one.
+- **Risk:** he is busy with his own work and may not read a 17-page paper. The note points him at two sections only.
+
+**Subject:** Can you read this and tell me where it fails?
+
+Dear Andrew,
+
+We have gone back and forth on this in class more than once, so you know the argument better than most people I could ask. I have written it up as a short paper: shipment recognition failure is the delay between a work product being good enough and it being sent for the evaluation it was made for.
+
+I would rather hear that it is wrong from you now than from a reviewer later. The paper and a one-page table of the nearest accounts are attached. You do not need all 17 pages; Section 3.1 and Section 9 are enough.
+
+Five questions, and a few lines or a voice note is fine:
+
+1. What does this say that the usual talk about delay does not?
+2. Which of the five propositions in Section 9 do you think fails first, and why?
+3. Could you use the coding scheme in Section 3.1 without me there to explain it?
+4. What would you test, and what result would make you drop the idea?
+5. Is the difference between internal iteration and the external evaluation clear enough to code?
+
+One more, and this is the useful one: where did you get bored or lost?
+
+Be blunt. I will not quote you without asking. Wednesday, 16 December would help, but later is fine.
+
+Thanks,
+Jeremy
+
+Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
+
+---
+
+## 11. Classmate — Jeremias Rodriguez
+
+- **To:** `jrodriquez@student.fullsail.edu`
+- **Where I saw it:** he gave me the address himself; not on a public page
+- **Why him:** we have talked this through in class, and he pushes on the examples rather than the theory. That is the part I trust least.
+- **Risk:** same as Andrew. The note points him at two sections only.
+
+**Subject:** Can you read this and tell me where it fails?
+
+Dear Jeremias,
+
+We have talked this through in class, and you tend to push on the examples rather than the theory. That is the part of this paper I trust least. I have written it up as a short paper: shipment recognition failure is the delay between a work product being good enough and it being sent for the evaluation it was made for.
+
+I would rather hear that it is wrong from you now than from a reviewer later. The paper and a one-page table of the nearest accounts are attached. You do not need all 17 pages; Section 3.1 and Section 9 are enough.
+
+Five questions, and a few lines or a voice note is fine:
+
+1. What does this say that the usual talk about delay does not?
+2. Which of the five propositions in Section 9 do you think fails first, and why?
+3. Could you use the coding scheme in Section 3.1 without me there to explain it?
+4. What would you test, and what result would make you drop the idea?
+5. Is the difference between internal iteration and the external evaluation clear enough to code?
+
+One more: could you score one of your own projects with the two axes in Section 3.1, or would you have to guess at the criteria?
+
+Be blunt. I will not quote you without asking. Wednesday, 16 December would help, but later is fine.
+
+Thanks,
+Jeremy
+
+Paper: https://doi.org/10.5281/zenodo.24641137 (this link always points to the newest deposited version; the attached draft is 1.1.0, newer than that)
+
+---
+
 ## Spare: negative feedback — Dr Akvilė Bouwens
 
 - **To:** `a.bouwens@utwente.nl`
