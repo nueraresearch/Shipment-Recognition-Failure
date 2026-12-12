@@ -13,7 +13,7 @@ Rules:
 
 Due date in every note: **Wednesday, 16 December 2026**.
 Sender: Jeremy Beebe, `nuera.agtech@gmail.com`.
-Attachments: `manuscript/SRF_V1_Manuscript.pdf`, `outreach/SRF-construct-comparison.pdf`.
+No attachments. Every note links two files: `manuscript/SRF_V1_Manuscript.pdf` (1.1.0 draft) and `outreach/SRF-construct-comparison.pdf` (one-page table).
 
 ## Status counts
 
@@ -23,6 +23,7 @@ Attachments: `manuscript/SRF_V1_Manuscript.pdf`, `outreach/SRF-construct-compari
 | Spare, not sent | 1 |
 | Sent | 0 |
 | Answered | 0 |
+| Issue posted, no answer | 1 |
 
 Update this table when the rows below change.
 
@@ -42,6 +43,14 @@ Update this table when the rows below change.
 | S | Dr Akvilė Bouwens (spare) | negative feedback | `a.bouwens@utwente.nl` | | | | |
 | 10 | Andrew Williams | classmate, peer note | `adwilliams25@student.fullsail.edu` | | | | |
 | 11 | Jeremias Rodriguez | classmate, peer note | `jrodriquez@student.fullsail.edu` | | | | |
+
+## Second channel: repository issue
+
+| Channel | Where | Posted | Answer | What they said | What I did |
+|---|---|---|---|---|---|
+| Issue #1 | https://github.com/nueraresearch/Shipment-Recognition-Failure/issues/1 | 12 December | | | |
+
+Posted on 12 December with the same five questions and the same two links as the notes. Read back the same day: open, 0 comments, body holds both links and all five questions. Update the row when a comment arrives.
 
 ## Notes on the rows
 

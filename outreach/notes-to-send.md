@@ -458,7 +458,7 @@ Body:
 >
 > The claim is a threshold-stopping one, and I do not know whether it says anything its neighbours do not. I would rather find that out now than after a deposit.
 >
-> [paper PDF link] · [comparison table link]
+> [1.1.0 draft](https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/manuscript/SRF_V1_Manuscript.pdf) · [one-page comparison table](https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/outreach/SRF-construct-comparison.pdf)
 >
 > Five questions:
 >
@@ -469,3 +469,5 @@ Body:
 > 5. Is the difference between internal iteration and the external evaluation clear enough to apply the coding scheme?
 >
 > A one-line answer is enough. I will post what I do with the replies, and I will not name you or quote you without your permission. Please answer by **Wednesday, 16 December**.
+
+Posted on 12 December as issue #1: https://github.com/nueraresearch/Shipment-Recognition-Failure/issues/1 — open, 0 comments. Read it back the same day and confirmed the two links and the five questions are in the body.
