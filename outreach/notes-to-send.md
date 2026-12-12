@@ -444,7 +444,35 @@ Deposited paper: https://doi.org/10.5281/zenodo.24641137 (this points to the new
 - **Affiliation:** Postdoctoral researcher, Professional Learning & Technology (BMS-LDT-PLT), University of Twente
 - **Use if:** Mertens does not answer, or you want a second feedback reader. 2025 paper on negative feedback and the organisation's social context, *Journal of Organizational Behavior* 46(9), 1285–1304.
 
-Use note 2 with the first paragraph changed to name her paper and to say the model treats the cost of a negative verdict as a price, not a threat.
+Gmail draft id: `r7262788633364074899`, saved 12 December. Read back the same day: address `a.bouwens@utwente.nl`, no file attached, text as below. Send only if Mertens does not answer.
+
+**Subject:** Five questions on negative feedback and a stopping model
+
+Dear Dr Bouwens,
+
+I am Jeremy Beebe, an independent researcher. I have written a short paper on what I call shipment recognition failure: the delay between a work product being good enough and it being sent for the evaluation it was made for.
+
+Your 2025 paper in the Journal of Organizational Behavior with Stephenson, El Baroudi, Khapova and Gorbatov, "Negative Feedback as a Necessary Evil", finds that whether people give negative feedback depends on what the organisation authorises and on what they have learned to expect. My model puts the receiving end of that in as a price. A negative verdict is a cost the producer pays on purpose, not a threat to be avoided, and the delay tracks the size of that price against the benefit of one more revision.
+
+Would you answer five questions? The paper and a one-page table of the nearest accounts are here:
+
+1.1.0 draft: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/manuscript/SRF_V1_Manuscript.pdf
+One-page table: https://github.com/nueraresearch/Shipment-Recognition-Failure/blob/main/outreach/SRF-construct-comparison.pdf
+
+Half an hour at most. A short reply is enough; Sections 3.1 and 9 are the only parts you need.
+
+1. What does this model predict that work on negative feedback does not?
+2. Which of the five propositions in Section 9 would you expect to fail first, and why?
+3. Is the coding scheme usable by someone who did not write it?
+4. What study would you run, and what result would make you drop the idea?
+5. Is the difference between internal iteration and the external evaluation clear enough to apply the coding scheme?
+
+"No" is a useful answer, and I will report what I do with the replies. I will not name you or quote you without your permission. If you can answer by Wednesday, 16 December, that would help.
+
+Thank you,
+Jeremy Beebe
+
+Deposited paper: https://doi.org/10.5281/zenodo.24641137 (this points to the newest deposited version, 1.0.0; the 1.1.0 draft linked above is newer)
 
 ---
 

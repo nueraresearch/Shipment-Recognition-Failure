@@ -20,7 +20,7 @@ No attachments. Every note links two files: `manuscript/SRF_V1_Manuscript.pdf` (
 | Status | Count |
 |---|---|
 | Draft ready, not sent | 11 |
-| Spare, not sent | 1 |
+| Spare, draft ready, not sent | 1 |
 | Sent | 0 |
 | Answered | 0 |
 | Issue posted, no answer | 1 |
@@ -40,7 +40,7 @@ Update this table when the rows below change.
 | 7 | Prof. Fuschia Sirois | procrastination and health | `fuschia.sirois@durham.ac.uk` | | | | |
 | 8 | Dr Radhika Santhanagopalan | information avoidance | `radhikas@uchicago.edu` | | | | |
 | 9 | Prof. Bianca Beersma | gossip and cooperation | `b.beersma@vu.nl` | | | | |
-| S | Dr Akvilė Bouwens (spare) | negative feedback | `a.bouwens@utwente.nl` | | | | |
+| S | Dr Akvilė Bouwens (spare) | negative feedback — draft `r7262788633364074899` | `a.bouwens@utwente.nl` | | | | |
 | 10 | Andrew Williams | classmate, peer note | `adwilliams25@student.fullsail.edu` | | | | |
 | 11 | Jeremias Rodriguez | classmate, peer note | `jrodriquez@student.fullsail.edu` | | | | |
 
@@ -54,7 +54,7 @@ Posted on 12 December with the same five questions and the same two links as the
 
 ## Notes on the rows
 
-- **S — Bouwens:** use note 2 with the first paragraph changed to name her 2025 paper in the *Journal of Organizational Behavior* 46(9), 1285–1304, and to say the model treats the cost of a negative verdict as a price, not a threat. Send only if a reader falls through.
+- **S — Bouwens:** draft `r7262788633364074899`, saved 12 December, address and text checked against the notes file. It names her 2025 paper in the *Journal of Organizational Behavior* 46(9), 1285–1304, "Negative Feedback as a Necessary Evil", and treats the cost of a negative verdict as a price, not a threat. Send only if a reader falls through.
 - **10, 11 — classmates:** the notes read as a peer request. They get the same five questions in plainer words, plus one extra: where the paper gets boring or where the example only works because I chose it. Their answers go in the same table, and they may arrive by voice note, so summarise before you log them.
 - **Address checks:** every address above was seen by me on a public page between 9 and 12 December, except the two classmate addresses, which the account holder supplied.
 
