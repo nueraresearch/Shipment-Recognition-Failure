@@ -6,15 +6,23 @@ Its first line records the doc revision and the block the copy came from, and
 that stamp goes into the PDF metadata.
 
 A doc-side §8 edit must not pass unnoticed. The script cannot open the sprint
-doc itself, so the check takes the §8 text as input at check time:
+doc itself, so the doc check takes the §8 text as input at check time:
 
     python outreach/make-comparison-table.py --check --doc - < section8-from-doc.md
 
-`--doc` is the Markdown of the doc's §8 table block, read from the doc now, not
-a stored copy. The check then fails when the doc table and outreach/section8.md
-differ, cell by cell, and when the PDF on disk differs from that source. The
-exit code is 1 in each case. `--offline` checks only the PDF and says that the
-doc was not read.
+`--doc` is required. It is the Markdown of the doc's §8 table block, read from
+the doc now, not a stored copy. Every row the doc has is compared cell by cell,
+and any difference fails with exit code 1.
+
+A row that the doc has not got yet is declared in the stamp, so the comparison
+stays honest while the doc catches up:
+
+    doc-missing=Productive procrastination
+
+The script then drops that row from the doc comparison and compares all the
+others. The declaration cannot hide other drift: a name that matches no row in
+section8.md fails the check, and once the doc gains the row the row count no
+longer matches, so the stamp must be corrected and §8 copied again.
 
 The build is checked, not assumed:
   * every row must parse into six non-empty cells, and there must be seven rows;
@@ -66,7 +74,7 @@ def read_text(path: str) -> str:
         )
 
 
-def parse_table(text: str, label: str):
+def parse_table(text: str, label: str, expected_rows=None):
     """Return (header, rows) from the first Markdown table in text."""
     header, rows = None, []
     for raw in text.splitlines():
@@ -94,12 +102,44 @@ def parse_table(text: str, label: str):
             for j, cell in enumerate(row, 1):
                 if not cell:
                     problems.append(f"row {i} column {j} is empty")
-        if len(rows) != EXPECTED_ROWS:
-            problems.append(f"{len(rows)} rows, expected {EXPECTED_ROWS}")
+        if expected_rows is not None and len(rows) != expected_rows:
+            problems.append(f"{len(rows)} rows, expected {expected_rows}")
     if problems:
         raise SystemExit(f"{label} is not the §8 table:\n  " + "\n  ".join(problems))
 
     return header, rows
+
+
+# The stamp key that names a row the doc has not got yet.
+DOC_MISSING_KEY = "doc-missing="
+
+
+def declared_missing(stamp: str):
+    """Row names the stamp declares that the doc does not have yet."""
+    m = re.search(re.escape(DOC_MISSING_KEY) + r"([^\u00b7]*)", stamp)
+    if not m:
+        return []
+    return [n.strip() for n in m.group(1).split(";") if n.strip()]
+
+
+def split_rows(rows, stamp: str):
+    """Return (rows to compare with the doc, names declared as not in the doc)."""
+    declared = declared_missing(stamp)
+    shared, matched = [], set()
+    for row in rows:
+        name = plain(row[0])
+        hits = [n for n in declared if n.lower() in name.lower()]
+        if hits:
+            matched.update(hits)
+        else:
+            shared.append(row)
+    unused = [n for n in declared if n not in matched]
+    if unused:
+        raise SystemExit(
+            "the stamp declares a row this file has not got: " + "; ".join(unused)
+            + "\nFix the doc-missing= part of the stamp."
+        )
+    return shared, declared
 
 
 def parse_source(path: Path):
@@ -148,7 +188,7 @@ def fingerprint(stamp: str, header, rows) -> str:
     return hashlib.sha256("\n".join(parts).encode("utf-8")).hexdigest()
 
 
-def compare_doc(doc_text: str, label: str, source: Path, header, rows) -> None:
+def compare_doc(doc_text: str, label: str, source: Path, header, rows, declared) -> None:
     """Raise SystemExit when the doc's §8 table is not the source table."""
     doc_header, doc_rows = parse_table(doc_text, label)
     problems = []
@@ -156,6 +196,12 @@ def compare_doc(doc_text: str, label: str, source: Path, header, rows) -> None:
         problems.append(
             f"the doc has {len(doc_rows)} rows, {source.name} has {len(rows)}"
         )
+        if declared and len(doc_rows) == len(rows) + len(declared):
+            problems.append(
+                "the doc now has the row(s) the stamp calls doc-missing: "
+                + "; ".join(declared)
+                + "\nDrop them from doc-missing= and copy §8 again."
+            )
     pairs = [(0, header, doc_header)]
     pairs += [(i, a, b) for i, (a, b) in enumerate(zip(rows, doc_rows), 1)]
     for i, mine, theirs in pairs:
@@ -285,12 +331,8 @@ def main() -> None:
     )
     ap.add_argument(
         "--doc",
+        required=True,
         help="Markdown of the doc's §8 table block, read now; '-' for stdin",
-    )
-    ap.add_argument(
-        "--offline",
-        action="store_true",
-        help="check the PDF alone; the doc is not read, so a doc edit can pass",
     )
     ap.add_argument(
         "--source",
@@ -299,45 +341,28 @@ def main() -> None:
     )
     args = ap.parse_args()
 
-    if args.doc and args.offline:
-        raise SystemExit("pass --doc or --offline, not both")
-    if not args.doc and not args.offline:
-        raise SystemExit(
-            "--doc is missing, so the doc §8 table would not be read.\n"
-            "Pass the §8 table text from the doc: --doc PATH (- for stdin), or\n"
-            "--offline to check the PDF alone (a doc-side edit can then pass)."
-        )
-
     source = Path(args.source)
     stamp, header, rows = parse_source(source)
+    shared, declared = split_rows(rows, stamp)
     fp = fingerprint(stamp, header, rows)
 
-    doc_text = None
-    if args.doc:
-        doc_text = read_text(args.doc)
-        label = "the doc §8 block" if args.doc == "-" else f"the doc block in {args.doc}"
-        compare_doc(doc_text, label, source, header, rows)
+    doc_text = read_text(args.doc)
+    label = "the doc §8 block" if args.doc == "-" else f"the doc block in {args.doc}"
+    compare_doc(doc_text, label, source, header, shared, declared)
+    note = f"; not in the doc yet: {'; '.join(declared)}" if declared else ""
 
     if args.check:
         if not OUT.exists():
             raise SystemExit(f"{OUT.name} is missing; run without --check to build it")
         compare(OUT, source, stamp, fp, header, rows)
-        if doc_text is None:
-            print(
-                f"ok: {OUT.name} matches {source.name} (rows {fp[:12]}); the doc was NOT read"
-            )
-        else:
-            print(
-                f"ok: doc §8, {source.name} and {OUT.name} agree (rows {fp[:12]})"
-            )
+        print(
+            f"ok: doc §8, {source.name} and {OUT.name} agree (rows {fp[:12]})" + note
+        )
         return
 
     build(OUT, stamp, fp, header, rows)
     compare(OUT, source, stamp, fp, header, rows)
-    if doc_text is None:
-        print(f"wrote {OUT} (rows {fp[:12]}); the doc was NOT read")
-    else:
-        print(f"wrote {OUT}; doc §8, source and page agree (rows {fp[:12]})")
+    print(f"wrote {OUT}; doc §8, source and page agree (rows {fp[:12]})" + note)
 
 
 if __name__ == "__main__":

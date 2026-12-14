@@ -1,4 +1,4 @@
-<!-- sprint doc §8 · artifact 01a2296f-29b3-7eb6-a9db-bfdcc0edb9d6 · revision 14 · block 0ccfm4p · copied 2026-12-10 · productive-procrastination row added here 2026-12-14, not yet in the doc -->
+<!-- sprint doc §8 · artifact 01a2296f-29b3-7eb6-a9db-bfdcc0edb9d6 · revision 14 · block 0ccfm4p · copied 2026-12-10 · doc-missing=Productive procrastination · row added here 2026-12-14 -->
 | Construct | Unit | Mechanism | Outcome it explains | Overlap with SRF | SRF prediction it does not make |
 |---|---|---|---|---|---|
 | **Decision avoidance** (Anderson, 2003) | A decision episode | Threat and uncertainty produce postponement, inaction, or delegation | The decision is not made; the status quo holds | Both present as a late or missing evaluation | Delay persists *after* an independent readiness judgment and rises with revision-option supply under ambiguous criteria (supply × ambiguity), while avoidance falls when the decision is moved out of the actor's hands |
