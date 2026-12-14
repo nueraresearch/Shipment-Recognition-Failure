@@ -156,7 +156,7 @@ def parse_source(path: Path):
             "Put the doc revision and block it was copied from on the first line, as:\n"
             "  <!-- sprint doc §8, revision 14, block 0ccfm4p, copied 2026-12-10 -->"
         )
-    header, rows = parse_table(text, str(path))
+    header, rows = parse_table(text, str(path), expected_rows=EXPECTED_ROWS)
     return stamp, header, rows
 
 
@@ -202,6 +202,13 @@ def compare_doc(doc_text: str, label: str, source: Path, header, rows, declared)
                 + "; ".join(declared)
                 + "\nDrop them from doc-missing= and copy §8 again."
             )
+        # With a different row count the rows are out of step, so a cell-by-cell
+        # pass would report noise. The count is the finding.
+        raise SystemExit(
+            f"the doc §8 table is not {source.name}:\n  "
+            + "\n  ".join(problems)
+            + "\nFix the stamp or copy §8 again, then rebuild."
+        )
     pairs = [(0, header, doc_header)]
     pairs += [(i, a, b) for i, (a, b) in enumerate(zip(rows, doc_rows), 1)]
     for i, mine, theirs in pairs:
