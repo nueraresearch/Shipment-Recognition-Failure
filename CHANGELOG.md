@@ -5,6 +5,21 @@ Notable changes to this repository, newest first. Versions follow
 [README.md](README.md). The manuscript is a conceptual working paper,
 so a patch release corrects how the model is presented, not what it claims.
 
+## [Unreleased]
+
+### Fixed
+
+- **§3.1 gave two labels for one episode.** The classification sentence called an episode SRF
+  when its revisions were non-traceable *or* traceable yet late, while the counting rule required
+  a non-traceable revision *and* a cost proxy. An episode with only traceable late revisions and
+  a cost proxy was SRF under the first rule and indeterminate under the second. Both now state one
+  rule: SRF needs a non-traceable revision and a cost proxy, and an episode whose revisions are all
+  traceable is correction, reported as *correction past the window* where a cost proxy was met.
+  The cost-window paragraph no longer treats lateness alone as a candidate instance.
+- **The counting rule is now ordered.** Predominance is tested first, then correction, then SRF.
+  Before, its first sentence could label Appendix A's episode correction while its own
+  "otherwise" clause and A.7 called it indeterminate. Appendix A's verdict is unchanged.
+
 ## [1.1.0] — 2026-11-29
 
 ### Added
