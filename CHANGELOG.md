@@ -7,6 +7,18 @@ so a patch release corrects how the model is presented, not what it claims.
 
 ## [Unreleased]
 
+### Added
+
+- **§2.3 Productive procrastination.** Perry's structured procrastination is now in the literature
+  review (Perry, 2012). The new subsection separates it from SRF on two points: the substitute
+  activity is another task in structured procrastination and the same work product in SRF, and the
+  structured procrastinator knows which task matters while the SRF case is a readiness judgment.
+- **§2.5 Construct proliferation.** The subsection states the objection that SRF may be a new name
+  for an old process, cites the discriminant-validity guidance of Shaffer et al. (2016), and names
+  the three answers: a process-level claim, discriminant testing in one sample, and a stated
+  condition under which the label should be retired. Subsections 2.3 and 2.4 are renumbered to 2.4
+  and 2.6.
+
 ### Fixed
 
 - **§3.1 gave two labels for one episode.** The classification sentence called an episode SRF

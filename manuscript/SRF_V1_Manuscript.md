@@ -65,11 +65,31 @@ These constructs are relevant antecedents or correlates, not exclusions that SRF
 
 Two additional literatures mark important boundaries. Information-avoidance research examines choosing not to acquire available information, which may describe a direct decision to defer external evaluation (Sweeny et al., 2010). Escalation-of-commitment and sunk-cost research examine persistence with a course of action after prior investment or adverse feedback (Staw, 1976; Arkes & Blumer, 1985). Goal-disengagement research, in turn, studies withdrawing effort and commitment from unattainable goals (Wrosch et al., 2003). SRF's proposed unit is narrower and episode-specific: whether a work product is ready for a named next evaluation, and whether another internal iteration is expected to add more decision value than obtaining that evaluation. These distinctions are provisional; studies should compare SRF directly with these established accounts rather than assume discriminant validity.
 
-### 2.3 Feedback seeking and human-AI evaluation
+### 2.3 Productive procrastination
+
+Procrastination does not always look idle. Perry's account of structured procrastination describes a person who avoids the task that matters most by doing other tasks that still need doing. The avoided task is put off while the time goes to work that someone values, so the day is productive and the important task stays undone (Perry, 2012). The account began as a short essay rather than as an empirical theory, and it is useful here because it names a pattern that a count of revisions cannot separate from SRF.
+
+Two differences make the patterns distinguishable. First, the substitute activity differs. In structured procrastination the substitute is *another task*: the grant proposal waits while the grades get marked. In SRF the substitute is *the same work product*: the manuscript is revised again instead of being sent for review. Second, the belief differs. The structured procrastinator knows which task matters and invents a deadline for it; the SRF case is a person who holds that the current version is not yet informative enough for the next reader. The first is a problem of task order. The second is a problem of readiness judgment. The criterion-traceability axis in §3.1 supplies the test. A revision that a written criterion required is correction, not work on another task. A revision that no written criterion required is the candidate SRF instance.
+
+The difference also sets what a study should measure. A history that shows output on unrelated tasks is productive procrastination, or ordinary delay, and the interval to evaluation is its cost. A history that shows further work on the same product after an independent readiness judgment is the case this paper addresses. Both can occur in one project, and the counting rule in §3.1 applies only to the second.
+
+### 2.4 Feedback seeking and human-AI evaluation
 
 Feedback-seeking research already studies when people proactively seek information, what motivates them, and what costs accompany that behavior (Ashford et al., 2016). Research on trust in automation emphasizes calibrated reliance rather than trust alone (Lee & See, 2004); an experiment on AI advice found evidence of overreliance in financially risky decision tasks (Klingbeil et al., 2024). Separately, Sharma et al. (2024) documented sycophantic responses in several language-model assistants. These findings motivate questions about the credibility and informational value of AI evaluation, but they do not directly test SRF.
 
-### 2.4 Proposed theoretical focus
+### 2.5 Construct proliferation
+
+A new label carries a cost. Construct proliferation is the accumulation of ostensibly different constructs that may in fact represent the same phenomenon, and it weakens a literature because later work spends its effort on distinctions that do not exist (Shaffer et al., 2016). SRF arrives in a crowded space: decision avoidance, procrastination, perfectionism, feedback seeking and escalation of commitment all describe some part of continued work that a reader might expect to have stopped.
+
+The objection to this paper is therefore fair: on present evidence SRF may be a new name for an old process. The paper answers it in three ways, and does not claim to have settled it.
+
+First, the claim is stated at the level the evidence supports. SRF is proposed as a process-level description of one episode type, not as a new trait, a new motive, or a new individual difference. It shares antecedents with decision avoidance and procrastination, and it does not assert that those constructs fail to explain the behaviour. Its narrower claim is that a stopping decision can be wrong at one point in one episode, for reasons specific to that point: unclear readiness criteria, discounted feedback, an oversupply of revisions, and no one assigned to stop the work. A trait account predicts a stable tendency across tasks. SRF predicts a tendency that depends on the next evaluation and on who owns the decision. That difference is testable.
+
+Second, the burden falls on measurement rather than on argument. §9 sets studies that hold a readiness judgment fixed and then measure what happens next, so that the episode, not the person, is the unit of analysis. Discriminant validity is a result to be earned: SRF must add explained variance beyond decision avoidance, procrastination, perfectionism and feedback seeking, measured in the same sample. If it does not, the label should be dropped and the finding reported under the older construct.
+
+Third, the paper states the condition for withdrawal. If the P3 interaction keeps failing in adequately powered studies while the older constructs explain the same delay, SRF has no separate content and should be retired rather than refined. A construct that cannot fail in that way is not a construct. Section 10 records the same limit from the other side, as a limitation of the present paper.
+
+### 2.6 Proposed theoretical focus
 
 SRF focuses on the transition from internal iteration to a defined external evaluation. The proposed model asks how readiness criteria, the perceived value and credibility of feedback, the supply of revision options, and team decision rights shape that transition. This framing is intended to complement work on feedback seeking and human-AI co-creativity, not replace it. Whether this process-level framing yields distinct predictions is an empirical question.
 
@@ -321,6 +341,8 @@ The mechanism evidence in A.5 is nonetheless informative: it is the configuratio
 - Hewitt, P. L., & Flett, G. L. (1991). Perfectionism in the self and social contexts: Conceptualization, assessment, and association with psychopathology. *Journal of Personality and Social Psychology*, 60(3), 456---470. https://doi.org/10.1037/0022-3514.60.3.456
 - Klingbeil, A., Grützner, C., & Schreck, P. (2024). Trust and reliance on AI: An experimental study on the extent and costs of overreliance on AI. *Computers in Human Behavior*, 160, 108352. https://doi.org/10.1016/j.chb.2024.108352
 - Lee, J. D., & See, K. A. (2004). Trust in automation: Designing for appropriate reliance. *Human Factors*, 46(1), 50---80. https://doi.org/10.1518/hfes.46.1.50.30392
+- Perry, J. (2012). *The art of procrastination: A guide to effective dawdling, lollygagging, and postponing*. Workman Publishing.
+- Shaffer, J. A., DeGeest, D., & Li, A. (2016). Tackling the problem of construct proliferation: A guide to assessing the discriminant validity of conceptually related constructs. *Organizational Research Methods*, 19(1), 80---110. https://doi.org/10.1177/1094428115598239
 - Sharma, M., Tong, M., Korbak, T., Duvenaud, D., Askell, A., Bowman, S. R., Cheng, N., Durmus, E., Hatfield-Dodds, Z., Johnston, S. R., Kravec, S., Maxwell, T., McCandlish, S., Ndousse, K., Rausch, O., Schiefer, N., Yan, D., Zhang, M., & Perez, E. (2024). Towards understanding sycophancy in language models. In *Proceedings of the International Conference on Learning Representations*. https://arxiv.org/abs/2310.13548
 - Simon, H. A. (1955). A behavioral model of rational choice. *The Quarterly Journal of Economics*, 69(1), 99---118. https://doi.org/10.2307/1884852
 - Staw, B. M. (1976). Knee-deep in the big muddy: A study of escalating commitment to a chosen course of action. *Organizational Behavior and Human Performance*, 16(1), 27---44. https://doi.org/10.1016/0030-5073(76)90005-2
