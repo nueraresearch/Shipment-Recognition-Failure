@@ -17,7 +17,7 @@ exit code is 1 in each case. `--offline` checks only the PDF and says that the
 doc was not read.
 
 The build is checked, not assumed:
-  * every row must parse into six non-empty cells, and there must be six rows;
+  * every row must parse into six non-empty cells, and there must be seven rows;
   * after writing, the text of the PDF is read back and compared cell by cell
     with the source, and the page must be one page;
   * a fingerprint of the rows is written into the PDF metadata. It stays in the
@@ -45,7 +45,7 @@ HERE = Path(__file__).resolve().parent
 OUT = HERE / "SRF-construct-comparison.pdf"
 SOURCE = HERE / "section8.md"
 COLUMNS = 6
-EXPECTED_ROWS = 6
+EXPECTED_ROWS = 7
 # The only change the build makes: the outside reader has not seen §9.
 DROP_MARKER = "(§9)"
 
@@ -259,7 +259,7 @@ def build(path: Path, stamp: str, fingerprint_value: str, header, rows) -> None:
         Paragraph("What shipment recognition failure predicts that neighbouring accounts do not", title),
         Paragraph(
             "Shipment recognition failure (SRF), draft 1.1.0 \u00b7 comparison table, "
-            "10 December 2026 \u00b7 Jeremy Beebe",
+            "14 December 2026 \u00b7 Jeremy Beebe",
             sub,
         ),
         Spacer(1, 8),
