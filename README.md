@@ -15,7 +15,8 @@
 
 [**Read Manuscript (PDF)**](manuscript/SRF_V1_Manuscript.pdf) &nbsp;|&nbsp; 
 [**Read Manuscript (Markdown)**](manuscript/SRF_V1_Manuscript.md) &nbsp;|&nbsp; 
-[**Zenodo Record**](.zenodo.json) &nbsp;|&nbsp; 
+[**Zenodo Record (v1.0.0)**](https://doi.org/10.5281/zenodo.24641139) &nbsp;|&nbsp; 
+[**Lab Page**](https://nueraresearch.com/papers/shipment-recognition-failure/) &nbsp;|&nbsp; 
 [**Citation**](CITATION.cff) &nbsp;|&nbsp; 
 [**Automated Builds**](BUILD.md)
 
@@ -169,7 +170,7 @@ This repository adheres strictly to **[Semantic Versioning 2.0.0 (SemVer)](https
 
 ## 📖 Citation
 
-If you reference this conceptual framework, cite it using the metadata in [`CITATION.cff`](CITATION.cff). That file names the **deposited** record — version 1.0.0, version DOI `10.5281/zenodo.24641139` — because a DOI must resolve to a deposit, and version 1.1.0 exists in this repository but is not deposited. The **concept** DOI `10.5281/zenodo.24641137` always resolves to the most recent deposited version, which is 1.0.0 today. At the 1.1.0 deposit, `CITATION.cff`, `DEPOSITED` and this paragraph move to 1.1.0 in one commit.
+If you reference this conceptual framework, cite it using the metadata in [`CITATION.cff`](CITATION.cff). That file names the **deposited** record — version 1.0.0, version DOI `10.5281/zenodo.24641139` — because a DOI must resolve to a deposit, and version 1.1.0 exists in this repository but is not deposited. The **concept** DOI `10.5281/zenodo.24641137` always resolves to the most recent deposited version, which is 1.0.0 today. At the 1.1.0 deposit, `CITATION.cff`, `DEPOSITED` and this paragraph move to 1.1.0 in one commit. Read the paper on the lab site: <https://nueraresearch.com/papers/shipment-recognition-failure/>.
 
 ```bibtex
 @article{beebe2026srf,

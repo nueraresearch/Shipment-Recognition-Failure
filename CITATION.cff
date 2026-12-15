@@ -17,6 +17,7 @@ license: CC-BY-4.0
 doi: 10.5281/zenodo.24641139
 type: article
 repository-code: "https://github.com/nueraresearch/Shipment-Recognition-Failure"
+url: "https://nueraresearch.com/papers/shipment-recognition-failure/"
 abstract: >-
   This conceptual paper proposes Shipment Recognition Failure (SRF) as a
   process-level account of continued internal iteration after a work product
