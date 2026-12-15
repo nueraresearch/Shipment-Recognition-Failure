@@ -19,6 +19,17 @@ so a patch release corrects how the model is presented, not what it claims.
   condition under which the label should be retired. Subsections 2.3 and 2.4 are renumbered to 2.4
   and 2.6.
 
+### Changed
+
+- **§2.2 now states temporal motivation theory in full.** The review named only delay; it now covers
+  expectancy, value, impulsiveness, and the comparison of two courses of action, and says what SRF
+  adds: the readiness criterion and the evaluator set the two values, and the comparison is between
+  another revision and exposure of the same product.
+- **§9 answers the P4 objection.** More revision can raise confidence, so the prediction is limited
+  to revisions that add no evidence of readiness. Reverse causation is met with a fixed independent
+  readiness judgment, uncertainty measured before and after the interval, and a delay the producer
+  does not choose.
+
 ### Fixed
 
 - **§3.1 gave two labels for one episode.** The classification sentence called an episode SRF
