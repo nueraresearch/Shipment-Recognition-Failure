@@ -25,10 +25,11 @@ so a patch release corrects how the model is presented, not what it claims.
   expectancy, value, impulsiveness, and the comparison of two courses of action, and says what SRF
   adds: the readiness criterion and the evaluator set the two values, and the comparison is between
   another revision and exposure of the same product.
-- **§9 answers the P4 objection.** More revision can raise confidence, so the prediction is limited
-  to revisions that add no evidence of readiness. Reverse causation is met with a fixed independent
-  readiness judgment, uncertainty measured before and after the interval, and a delay the producer
-  does not choose.
+- **§9 answers the P4 objection and states the narrowed prediction in P4 itself.** More revision
+  can raise confidence, so P4 now covers only delays that consist of non-traceable revisions: a
+  traceable revision is correction and is expected to raise confidence. Reverse causation is met
+  with a fixed independent readiness judgment, uncertainty measured before and after the interval,
+  and a delay the producer does not choose.
 
 ### Fixed
 
@@ -42,6 +43,9 @@ so a patch release corrects how the model is presented, not what it claims.
 - **The counting rule is now ordered.** Predominance is tested first, then correction, then SRF.
   Before, its first sentence could label Appendix A's episode correction while its own
   "otherwise" clause and A.7 called it indeterminate. Appendix A's verdict is unchanged.
+- **§3.1, P4 and the P4 answer use one set of terms.** A criterion is one written down before the
+  episode began; a revision that no such criterion required is non-traceable; a traceable revision
+  is correction. P4 and the paragraph below it now use those terms.
 
 ## [1.1.0] — 2026-11-29
 
