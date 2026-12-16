@@ -1,6 +1,6 @@
-version=1.1.0
-source_sha256=5d2be4bfcabda4ed597ad8214641f8e5ce4aa2bea41bbea961c7b3f3c48e0adb
-figures_sha256=73146d13b997e8f347f93518f53f66e1bf12e6813fd3075945b1d5d06207d1f6
-pandoc=pandoc 3.13
-engine=xelatex
-built=2026-12-16T00:12:26Z
+version=1.1.1
+source_sha256=257801b100aff31eab8c9d6524ea828a74482550e5c11e6c11e00cb4d0666ac6
+figures_sha256=071cad95a9f9d30416e9e0c8ec6c0cc63873192b9dfae493af7b4555591d6832
+pandoc=pandoc 3.1.11
+engine=tectonic
+built=2026-12-16T16:40:16Z

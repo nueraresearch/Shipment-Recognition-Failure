@@ -5,7 +5,7 @@ author:
 institute:
   - "Nuera Research and Developmental Laboratories"
 date: "November 28, 2026"
-version: "1.1.0"
+version: "1.1.1"
 header-includes: |
   \usepackage{float}
   \floatplacement{figure}{H}
@@ -17,7 +17,7 @@ header-includes: |
 
 **Author:** J.B.T. Beebe [ORCID: [0009-0009-2394-9714](https://orcid.org/0009-0009-2394-9714)]  
 **Affiliation:** Independent Researcher, Nuera Research and Developmental Laboratories  
-**Publication Status:** Version 1.1.0 (Conceptual Working Paper / Preprint)  
+**Publication Status:** Version 1.1.1 (Conceptual Working Paper / Preprint)  
 
 ---
 
@@ -237,7 +237,7 @@ The propositions state relationships that distinguish the proposed process model
 - **P2 --- Feedback value and trust calibration:** The greater the expected informativeness and credibility of the next external evaluator, the more likely a team is to seek that evaluation instead of another internal revision. The prediction concerns calibrated trust, not simply greater trust.
 - **P3 --- Revision-option supply:** Greater availability of plausible revisions will predict more post-readiness iteration when stopping criteria are ambiguous, and will not predict it when criteria are clear. Where supply rises with criteria held clear, the competing satisficing prediction — that more options shorten the interval to an acceptable version (Caplin et al., 2011) — is the result that would falsify the proposition.
 - **P4 --- Calibration feedback:** After a work product is independently judged ready for a specified evaluation, longer delays that consist of non-traceable revisions will predict greater uncertainty about readiness at later observations, which in turn will predict further delay. A traceable revision is correction, and the model expects it to raise confidence.
-- **P5 --- Team governance:** Where no rule requires a request for further work to name the criterion it believes unmet, the association between threshold ambiguity and post-readiness delay will be stronger; a named shipment owner with explicit criteria should weaken it. The moderator is the blocking rule, not the ambiguity of decision rights, which is the variable P1 already carries.
+- **P5 --- Team governance:** Where no rule requires a request for further work to name the criterion it believes unmet, the association between threshold ambiguity and post-readiness delay will be stronger. A named shipment owner weakens this association only by enforcing such a rule or an explicit readiness criterion. The moderator is the blocking rule, not the ambiguity of decision rights, which is the variable P1 already carries.
 
 P4 meets two objections, and a test must answer both. First, more revision can raise confidence rather than lower it: a familiar draft and a visible improvement both feel closer to ready. The prediction is therefore limited to delays that consist of non-traceable revisions: revisions that add no evidence of readiness, because no criterion written down before the episode began required them. A traceable revision is correction, and the model expects it to raise confidence. Second, the causal arrow may point the other way, because uncertainty may cause both the delay and the later doubt. A test needs a readiness judgment from an independent reviewer at a fixed point, a measure of uncertainty before the interval as well as after it, and a delay the producer does not choose, such as one set by evaluator availability. Under those conditions P4 predicts a rise in uncertainty across the interval. Without them, an association between delay and doubt says nothing about direction.
 

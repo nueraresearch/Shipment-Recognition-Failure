@@ -5,7 +5,7 @@ Notable changes to this repository, newest first. Versions follow
 [README.md](README.md). The manuscript is a conceptual working paper,
 so a patch release corrects how the model is presented, not what it claims.
 
-## [Unreleased]
+## [1.1.1] — 2026-12-16
 
 ### Added
 
@@ -30,6 +30,11 @@ so a patch release corrects how the model is presented, not what it claims.
   traceable revision is correction and is expected to raise confidence. Reverse causation is met
   with a fixed independent readiness judgment, uncertainty measured before and after the interval,
   and a delay the producer does not choose.
+- **P5 now makes ownership an enforcer, not an independent moderator.** The proposition now says
+  that a named shipment owner weakens the association between threshold ambiguity and
+  post-readiness delay only by enforcing the rule that a request for further work must name the
+  criterion it believes unmet, or an explicit readiness criterion. This matches §4.4, which
+  already says ownership is not monotone in delay.
 
 ### Fixed
 
