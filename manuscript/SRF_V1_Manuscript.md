@@ -5,7 +5,7 @@ author:
 institute:
   - "Nuera Research and Developmental Laboratories"
 date: "November 28, 2026"
-version: "1.1.1"
+version: "1.1.2"
 header-includes: |
   \usepackage{float}
   \floatplacement{figure}{H}
@@ -17,7 +17,7 @@ header-includes: |
 
 **Author:** J.B.T. Beebe [ORCID: [0009-0009-2394-9714](https://orcid.org/0009-0009-2394-9714)]  
 **Affiliation:** Independent Researcher, Nuera Research and Developmental Laboratories  
-**Publication Status:** Version 1.1.1 (Conceptual Working Paper / Preprint)  
+**Publication Status:** Version 1.1.2 (Conceptual Working Paper / Preprint)  
 
 ---
 
@@ -152,6 +152,8 @@ The conditional is load-bearing, because the two accounts this paragraph draws o
 The model proposes a team-level condition in plain terms: a work product's shipment decision may belong to no one in particular, so that anyone can ask for further work while no one can be identified as the party who decides that enough has been done. A team may lack a shared readiness criterion, a named decision owner, or a process for recording why a further revision is necessary. This is proposed as a team-level mechanism; the manuscript does not assume that one dissenting collaborator always causes delay. The manuscript uses "decision rights" descriptively for this, not as a claim about the allocation of authority in the organisational literature's sense. Ashford et al. (2016) motivate direct study of the interpersonal and group costs that shape whether information is sought or withheld, but no source cited here tests a relationship between ownership and delay.
 
 Two cautions follow. Ownership is not monotone in delay: a named owner is a threshold defender and also a potential blocker, so the prediction concerns the clarity of the stopping rule rather than the presence of a decider. And ownership is confounded in the field with team size and with the number of people whose dissent is legitimate; a study must measure or hold both.
+
+One reader made the same point from his own work: “When I use [AI] for school assignments and my game projects, I'm clearly the owner who makes the call, but what actually gets things shipped is the written criteria. The rubric and due date for school, or a locked spec for a game level, tell me when it's ready, and I send it. Without those, I could own it all day and still keep tweaking. To me that points to criterion clarity doing the work, not ownership” (J. Rodriquez, personal communication, December 15, 2026). The account illustrates the distinction; it is not a test of it.
 
 | Proposed mechanism | Candidate condition | Observable prediction |
 | --- | --- | --- |

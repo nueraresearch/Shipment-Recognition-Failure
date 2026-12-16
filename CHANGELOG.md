@@ -5,6 +5,16 @@ Notable changes to this repository, newest first. Versions follow
 [README.md](README.md). The manuscript is a conceptual working paper,
 so a patch release corrects how the model is presented, not what it claims.
 
+## [1.1.2] — 2026-12-16
+
+### Added
+
+- **§4.4 includes a named personal communication.** A reader described the same priority
+  from his own work: he is the owner who makes the call, but written criteria decide when
+  the work ships. The quote is attributed to J. Rodriquez (personal communication, December
+  15, 2026), with his written permission. It illustrates the distinction between ownership
+  and a readiness criterion; it is not a test of it.
+
 ## [1.1.1] — 2026-12-16
 
 ### Added
