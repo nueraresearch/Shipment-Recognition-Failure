@@ -51,6 +51,7 @@ if [[ $TAG_ONLY -eq 1 ]]; then
   git rev-parse -q --verify "refs/tags/v$V" >/dev/null && die "tag v$V already exists"
   ./scripts/set-version.sh --check || die "sources do not declare $V"
   ./scripts/set-version.sh --check-build || die "artifacts were not built from these sources at $V"
+  ./scripts/check-author.py || die "citation or author metadata does not use Beebe, J.B.T."
   git tag -a "v$V" -m "SRF $V"
   printf '\nrelease: created annotated tag v%s at %s\n' "$V" "$(git rev-parse --short HEAD)"
   printf 'Next: git push origin main && git push origin v%s\n' "$V"
@@ -109,6 +110,7 @@ step "4. Rebuilding PDF and DOCX (the build records its provenance in manuscript
 # ---------------------------------------------------------------- 5. verify
 step "5. Checking the artifacts were built from these sources at $VERSION"
 ./scripts/set-version.sh --check-build
+./scripts/check-author.py || die "citation or author metadata does not use Beebe, J.B.T."
 
 # ---------------------------------------------------------------- 6. next
 step "6. Review, then commit and publish"

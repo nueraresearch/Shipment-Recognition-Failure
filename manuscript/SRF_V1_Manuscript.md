@@ -1,7 +1,7 @@
 ---
 title: "Shipment Recognition Failure (SRF): A Theory of Over-Optimization and Calibration Delay in Human-AI Systems"
 author:
-  - "J.B.T. Beebe"
+  - "Beebe, J.B.T."
 institute:
   - "Nuera Research and Developmental Laboratories"
 date: "November 28, 2026"
@@ -15,7 +15,7 @@ header-includes: |
   \renewcommand{\floatpagefraction}{0.7}
 ---
 
-**Author:** J.B.T. Beebe [ORCID: [0009-0009-2394-9714](https://orcid.org/0009-0009-2394-9714)]  
+**Author:** Beebe, J.B.T. [ORCID: [0009-0009-2394-9714](https://orcid.org/0009-0009-2394-9714)]  
 **Affiliation:** Independent Researcher, Nuera Research and Developmental Laboratories  
 **Publication Status:** Version 1.1.2 (Conceptual Working Paper / Preprint)  
 

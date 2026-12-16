@@ -59,6 +59,7 @@ DROP_MARKER = "(§9)"
 
 COLUMN_INCHES = [1.3, 0.92, 1.4, 1.28, 1.3, 3.45]
 BODY_SIZE = 9.6
+AUTHOR = "Beebe, J.B.T."
 
 
 def read_text(path: str) -> str:
@@ -268,7 +269,7 @@ def build(path: Path, stamp: str, fingerprint_value: str, header, rows) -> None:
         topMargin=0.4 * inch,
         bottomMargin=0.4 * inch,
         title="SRF construct comparison",
-        author="Jeremy Beebe",
+        author=AUTHOR,
         subject="What shipment recognition failure predicts that neighbouring accounts do not",
         keywords=f"section8-sha256:{fingerprint_value}; {stamp}",
     )
@@ -312,7 +313,7 @@ def build(path: Path, stamp: str, fingerprint_value: str, header, rows) -> None:
         Paragraph("What shipment recognition failure predicts that neighbouring accounts do not", title),
         Paragraph(
             "Shipment recognition failure (SRF), draft 1.1.0 \u00b7 comparison table, "
-            "14 December 2026 \u00b7 Jeremy Beebe",
+            f"14 December 2026 \u00b7 {AUTHOR}",
             sub,
         ),
         Spacer(1, 8),
