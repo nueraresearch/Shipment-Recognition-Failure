@@ -10,12 +10,13 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC--BY--4.0-green.svg?style=flat-square)](https://creativecommons.org/licenses/by/4.0/)
 [![Status: Conceptual Working Paper](https://img.shields.io/badge/status-conceptual_working_paper-orange.svg?style=flat-square)](#scope-and-status-of-claims)
 [![Manuscript: PDF & DOCX](https://img.shields.io/badge/manuscript-PDF%20%7C%20DOCX%20%28pandoc%20%2B%20XeLaTeX%29-lightgrey.svg?style=flat-square)](BUILD.md)
-[![DOI: 1.0.0 (deposited)](https://zenodo.org/badge/DOI/10.5281/zenodo.24641139.svg)](https://doi.org/10.5281/zenodo.24641139)
+[![DOI: 1.1.0](https://zenodo.org/badge/DOI/10.5281/zenodo.25256766.svg)](https://doi.org/10.5281/zenodo.25256766)
 [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24641137.svg)](https://doi.org/10.5281/zenodo.24641137)
 
 [**Read Manuscript (PDF)**](manuscript/SRF_V1_Manuscript.pdf) &nbsp;|&nbsp; 
 [**Read Manuscript (Markdown)**](manuscript/SRF_V1_Manuscript.md) &nbsp;|&nbsp; 
-[**Zenodo Record**](.zenodo.json) &nbsp;|&nbsp; 
+[**Zenodo Record (v1.1.0)**](https://doi.org/10.5281/zenodo.25256766) &nbsp;|&nbsp; 
+[**Lab Page**](https://nueraresearch.com/papers/shipment-recognition-failure/) &nbsp;|&nbsp; 
 [**Citation**](CITATION.cff) &nbsp;|&nbsp; 
 [**Automated Builds**](BUILD.md)
 
@@ -169,7 +170,7 @@ This repository adheres strictly to **[Semantic Versioning 2.0.0 (SemVer)](https
 
 ## 📖 Citation
 
-If you reference this conceptual framework, cite it using the metadata in [`CITATION.cff`](CITATION.cff). That file names the **deposited** record — version 1.0.0, version DOI `10.5281/zenodo.24641139` — because a DOI must resolve to a deposit, and version 1.1.0 exists in this repository but is not deposited. The **concept** DOI `10.5281/zenodo.24641137` always resolves to the most recent deposited version, which is 1.0.0 today. At the 1.1.0 deposit, `CITATION.cff`, `DEPOSITED` and this paragraph move to 1.1.0 in one commit.
+If you reference this conceptual framework, cite it using the metadata in [`CITATION.cff`](CITATION.cff). That file names version 1.1.0 and its version DOI `10.5281/zenodo.25256766` for the deposited record. The **concept** DOI `10.5281/zenodo.24641137` always resolves to the most recent deposited version, now 1.1.0. Read the paper on the lab site: <https://nueraresearch.com/papers/shipment-recognition-failure/>.
 
 ```bibtex
 @article{beebe2026srf,
@@ -177,10 +178,9 @@ If you reference this conceptual framework, cite it using the metadata in [`CITA
   title        = {Shipment Recognition Failure (SRF): A Theory of Over-Optimization and Calibration Delay in Human-AI Systems},
   journal      = {Nuera Research and Developmental Laboratories Preprints},
   year         = {2026},
-  version      = {1.0.0},
-  doi          = {10.5281/zenodo.24641139},
-  url          = {https://doi.org/10.5281/zenodo.24641139},
-  note         = {Cites the deposited 1.0.0 record; version 1.1.0 is in the repository and not yet deposited}
+  version      = {1.1.0},
+  doi          = {10.5281/zenodo.25256766},
+  url          = {https://doi.org/10.5281/zenodo.25256766}
 }
 ```
 

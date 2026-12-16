@@ -6,17 +6,15 @@ authors:
     given-names: J.B.T.
     orcid: "https://orcid.org/0009-0009-2394-9714"
     affiliation: Nuera Research and Developmental Laboratories
-version: 1.0.0
+version: 1.1.0
 date-released: 2026-11-28
 license: CC-BY-4.0
-# Cites the deposited record, not the working tree: a DOI must resolve to a deposit.
-# Version 1.1.0 exists in this repository but is not deposited, so this file names 1.0.0
-# and its version DOI. The concept DOI is 10.5281/zenodo.24641137 and always resolves to
-# the latest deposited version. At the 1.1.0 deposit, set version, date-released and doi
-# here and update DEPOSITED in the same commit.
-doi: 10.5281/zenodo.24641139
+# Cites the deposited version 1.1.0 record and its version DOI.
+# The concept DOI is 10.5281/zenodo.24641137 and resolves to the latest deposited version.
+doi: 10.5281/zenodo.25256766
 type: article
 repository-code: "https://github.com/nueraresearch/Shipment-Recognition-Failure"
+url: "https://nueraresearch.com/papers/shipment-recognition-failure/"
 abstract: >-
   This conceptual paper proposes Shipment Recognition Failure (SRF) as a
   process-level account of continued internal iteration after a work product
