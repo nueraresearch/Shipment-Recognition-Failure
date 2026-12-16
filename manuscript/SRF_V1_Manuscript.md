@@ -4,7 +4,7 @@ author:
   - "J.B.T. Beebe"
 institute:
   - "Nuera Research and Developmental Laboratories"
-date: "November 29, 2026"
+date: "November 28, 2026"
 version: "1.1.0"
 header-includes: |
   \usepackage{float}
