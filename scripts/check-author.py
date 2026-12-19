@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Fail when a citation or author metadata surface does not use Beebe, J.B.T.
+with affiliation Independent Researcher.
 
 Checks the source metadata, built manuscript artifacts and comparison table.
 Uses only the Python standard library so it can run in the release environment.
@@ -15,6 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 AUTHOR = "Beebe, J.B.T."
+AFFILIATION = "Independent Researcher"
 PROBLEMS = []
 
 
@@ -50,6 +52,11 @@ def parse_zenodo(relative):
         return
     names = [item.get("name") if isinstance(item, dict) else None for item in creators]
     check_exact_list(f"{relative} creators", names, [AUTHOR])
+    affiliations = [
+        item.get("affiliation") if isinstance(item, dict) else None
+        for item in creators
+    ]
+    check_exact_list(f"{relative} creators affiliation", affiliations, [AFFILIATION])
 
 
 def parse_citation_cff():
@@ -90,6 +97,12 @@ def parse_citation_cff():
         "CITATION.cff authors (family-names, given-names)",
         pairs,
         [("Beebe", "J.B.T.")],
+    )
+    affiliations = [entry.get("affiliation") for entry in entries]
+    check_exact_list(
+        "CITATION.cff authors affiliation",
+        affiliations,
+        [AFFILIATION],
     )
 
 
@@ -139,8 +152,14 @@ def parse_manuscript():
             parse_yaml_list(front, "author"),
             [AUTHOR],
         )
+        check_exact_list(
+            f"{relative} front-matter institute",
+            parse_yaml_list(front, "institute"),
+            [AFFILIATION],
+        )
 
     bylines = []
+    affiliations = []
     for line in text.splitlines():
         match = re.match(
             r"^\*\*Author:\*\*\s*(.*?)(?:\s+\[ORCID:.*)?\s*$",
@@ -148,7 +167,13 @@ def parse_manuscript():
         )
         if match:
             bylines.append(match.group(1).strip())
+        match = re.match(r"^\*\*Affiliation:\*\*\s*(.*?)\s*$", line)
+        if match:
+            affiliations.append(match.group(1).strip())
     check_exact_list(f"{relative} byline", bylines, [AUTHOR])
+    check_exact_list(
+        f"{relative} byline affiliation", affiliations, [AFFILIATION]
+    )
 
 
 def parse_readme():
@@ -161,6 +186,11 @@ def parse_readme():
         return
     if any(value != AUTHOR for value in authors):
         report("README.md BibTeX author", f"expected {AUTHOR!r}, found {authors!r}")
+    journals = re.findall(r"^\s*journal\s*=\s*\{([^{}]*)\}\s*,?\s*$", text, re.M)
+    if not journals:
+        report("README.md BibTeX journal", "missing journal field")
+        return
+    check_exact_list("README.md BibTeX journal", journals, [AFFILIATION])
 
 
 def check_docx():
@@ -333,7 +363,10 @@ def main():
             file=sys.stderr,
         )
         return 1
-    print(f"check-author: every citation and author metadata surface uses {AUTHOR}")
+    print(
+        f"check-author: every citation and author metadata surface uses {AUTHOR} "
+        f"with affiliation {AFFILIATION}"
+    )
     return 0
 
 

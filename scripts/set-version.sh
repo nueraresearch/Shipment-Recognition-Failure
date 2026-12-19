@@ -105,8 +105,8 @@ sweep() {
 
 # Provenance stamp written by the build (scripts/build.sh, scripts/build.ps1). The build records
 # what produced the artifacts and from which sources; this compares that record with VERSION and
-# with the current source hashes. It replaces reading the version back out of the PDF and DOCX,
-# which needed an extractor per platform and could not see a source change at all.
+# with the current source, reference-document and figure hashes. It replaces reading the version
+# back out of the PDF and DOCX, which needed an extractor per platform and could not see a source change at all.
 STAMP="manuscript/BUILD-INFO"
 
 sha256_of() {
@@ -144,6 +144,12 @@ stamp_check() {
   got="$(stamp_value source_sha256)"
   if [[ "$got" != "$want" ]]; then
     printf '  STALE  the manuscript changed since the last build; rebuild\n'
+    status=1
+  fi
+  want="$(sha256_of "$ROOT/manuscript/reference.docx")"
+  got="$(stamp_value reference_sha256)"
+  if [[ "$got" != "$want" ]]; then
+    printf '  STALE  the reference document changed since the last build; rebuild\n'
     status=1
   fi
   want="$(figures_digest)"

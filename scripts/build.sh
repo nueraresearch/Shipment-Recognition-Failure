@@ -71,6 +71,7 @@ cd "$REPO_ROOT"
 {
     printf 'version=%s\n' "$(tr -d '[:space:]' < VERSION)"
     printf 'source_sha256=%s\n' "$(sha256_of "$SOURCE_MD")"
+    printf 'reference_sha256=%s\n' "$(sha256_of "$MANUSCRIPT_DIR/reference.docx")"
     printf 'figures_sha256=%s\n' "$(
         for f in figures/*.png figures/*.svg; do
             [[ -f "$f" ]] && printf '%s\n' "$(sha256_of "$f")"

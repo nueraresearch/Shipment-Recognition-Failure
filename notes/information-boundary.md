@@ -8,7 +8,7 @@
 
 Readiness is how a named evaluator or test will respond. Before the boundary, revision can resolve an unmet criterion, so the expected verdict can change. After it, revision recycles evidence in the artifact and changes the draft, not uncertainty about the verdict; only exposure can settle that.
 
-The boundary depends on where evidence is missing, not time, effort, or revision count; a revision that only shows "how the draft looks" is past. Under §3.1, these are traceable versus non-traceable revisions.
+The boundary depends on where evidence is missing, not time, effort, or revision count; a revision that only shows "how the draft looks" is past. Under §3.1, these are criterion-required or evidence-responsive revisions, with indeterminate revisions reported apart, versus potential SRF revisions.
 
 ## 2. TMT against the source-error account
 

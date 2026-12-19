@@ -3,7 +3,7 @@ title: "Shipment Recognition Failure (SRF): A Theory of Over-Optimization and Ca
 author:
   - "Beebe, J.B.T."
 institute:
-  - "Nuera Research and Developmental Laboratories"
+  - "Independent Researcher"
 date: "November 28, 2026"
 version: "1.1.2"
 header-includes: |
@@ -16,7 +16,7 @@ header-includes: |
 ---
 
 **Author:** Beebe, J.B.T. [ORCID: [0009-0009-2394-9714](https://orcid.org/0009-0009-2394-9714)]  
-**Affiliation:** Independent Researcher, Nuera Research and Developmental Laboratories  
+**Affiliation:** Independent Researcher  
 **Publication Status:** Version 1.1.2 (Conceptual Working Paper / Preprint)  
 
 ---
@@ -71,7 +71,7 @@ Two additional literatures mark important boundaries. Information-avoidance rese
 
 Procrastination does not always look idle. Perry's account of structured procrastination describes a person who avoids the task that matters most by doing other tasks that still need doing. The avoided task is put off while the time goes to work that someone values, so the day is productive and the important task stays undone (Perry, 2012). The account began as a short essay rather than as an empirical theory, and it is useful here because it names a pattern that a count of revisions cannot separate from SRF.
 
-Two differences make the patterns distinguishable. First, the substitute activity differs. In structured procrastination the substitute is *another task*: the grant proposal waits while the grades get marked. In SRF the substitute is *the same work product*: the manuscript is revised again instead of being sent for review. Second, the belief differs. The structured procrastinator knows which task matters and invents a deadline for it; the SRF case is a person who holds that the current version is not yet informative enough for the next reader. The first is a problem of task order. The second is a problem of readiness judgment. The criterion-traceability axis in §3.1 supplies the test. A revision that a written criterion required is correction, not work on another task. A revision that no written criterion required is the candidate SRF instance.
+Two differences make the patterns distinguishable. First, the substitute activity differs. In structured procrastination the substitute is *another task*: the grant proposal waits while the grades get marked. In SRF the substitute is *the same work product*: the manuscript is revised again instead of being sent for review. Second, the belief differs. The structured procrastinator knows which task matters and invents a deadline for it; the SRF case is a person who holds that the current version is not yet informative enough for the next reader. The first is a problem of task order. The second is a problem of readiness judgment. The revision classification in §3.1 supplies the test. A revision that a written criterion required is criterion-required correction, not work on another task. A revision that addresses genuinely new evidence or a newly discovered material defect is evidence-responsive and is also not a candidate. A potential SRF instance requires three things: a revision that is neither criterion-required nor evidence-responsive, a cost proxy, and an episode with written criteria.
 
 The difference also sets what a study should measure. A history that shows output on unrelated tasks is productive procrastination, or ordinary delay, and the interval to evaluation is its cost. A history that shows further work on the same product after an independent readiness judgment is the case this paper addresses. Both can occur in one project, and the counting rule in §3.1 applies only to the second.
 
@@ -107,25 +107,45 @@ The **unit of analysis** is a work episode: a person or team develops a particul
 
 Let `N_e(t)` denote the expected net decision value of external evaluation at time `t`, and `N_i(t)` the expected net decision value of one additional internal iteration. These values include likely information or improvement and relevant costs, such as effort, exposure risk, privacy, and safety. The proposed stopping point is reached when `N_e(t) > N_i(t)`, provided material requirements for the next evaluation are met. SRF is continued deferral after this condition may hold because of readiness ambiguity, miscalibrated evaluator trust, revision-option inflation, or unclear decision rights. The inequality is a conceptual decision rule, not a claim that actors can calculate precise numerical values.
 
-### 3.1 Operationalizing the construct: criterion-traceability and observable delay
+### 3.1 Operationalizing the construct: revision classification and observable delay
 
 Two axes are used in this paper to keep the definition from absorbing every long revision history. Both are scored from records an independent reader could inspect: independent readiness assessments, dated revisions, and the agreed date of the next evaluation.
 
-**Criterion-traceability.** For each revision made after independent assessors judged the version ready for the stated next evaluation, was that revision required by a criterion written down before the episode began? A traceable revision is one required by such a criterion, and is correction. A revision that cannot be traced to any such criterion is **non-traceable**, and is a candidate instance of SRF. Where no criteria were written down at all, the revision is classified as **indeterminate** rather than as non-traceable: unstated criteria are the first mechanism under test, and scoring them as the outcome would test nothing. Only a criterion written down before the episode began qualifies. A criterion that a reader can reconstruct from the artifact's function but that was never written down, a *structural* criterion, is treated as unstated for scoring: reconstructing it is the inference this axis exists to expose, and counting it as a pre-existing rule would let an unstated standard of care pass as one. Where several criteria apply, the revision takes the least favourable of their verdicts. For such episodes, assessors should reconstruct the criteria the project was operating under and report the reconstruction as an inference.
+**Revision classification.** For each revision made after independent assessors judged the version ready for the stated next evaluation, assign one of four labels. Apply the definitions in order; a revision takes the first label the record supports:
 
-**Cost against the evaluation window.** The comparison of expected net value is not observable and is not scored. Three observable proxies stand in for it: whether an evaluation window that had been agreed passed unused; whether revisions continued after the agreed date of the next evaluation without that evaluation being requested or conducted; and whether the delay exceeded the interval the project itself expected between readiness and evaluation. Extending past all three makes a revision late; it does not make the episode SRF by itself, because the counting rule below also requires a revision that is non-traceable. A revision that repairs a defect the scheduled evaluation would itself have surfaced is not a candidate instance, because the repair changes what that evaluation could test.
+- **Criterion-required.** The revision addresses an unmet readiness criterion that was written down before the episode began. Such a revision is correction.
+- **Evidence-responsive.** The revision addresses genuinely new evidence or a newly discovered material defect. The reason must be documented in the record; a reason supplied only after the fact does not qualify.
+- **Potential SRF.** The revision is neither criterion-required nor evidence-responsive, the episode has at least one written criterion, and at least one observable cost proxy below is met.
+- **Indeterminate.** The revision cannot be scored under the first three labels. This applies when the record is insufficient, when no cost proxy is met, or when the episode has no written criteria.
 
-An episode is classified as **SRF** only when both conditions hold: at least one counted revision is non-traceable, and at least one observable cost proxy is met. Neither condition alone is sufficient. An episode whose revisions are all traceable to written criteria is **correction**, however long it ran, because a revision that a written criterion required shows that a material requirement was still unmet; where a cost proxy was also met, the episode is reported as *correction past the window* and the proxies are listed, so that the cost of the delay stays visible without being scored as a failure to recognize readiness. Revisions that no written criterion covers are classified as indeterminate, and the counting rule below decides the episode label.
+Only a criterion written down before the episode began qualifies as criterion-required. A criterion that a reader can reconstruct from the artifact's function but that was never written down, a *structural* criterion, is treated as unstated for scoring: reconstructing it is the inference this axis exists to expose, and counting it as a pre-existing rule would let an unstated standard of care pass as one. Where no criteria were written down at all, a revision that is not evidence-responsive is classified indeterminate rather than potential SRF: unstated criteria are the first mechanism under test, and scoring them as the outcome would test nothing. Evidence-responsive repair can still be scored in such an episode when the record documents the new evidence or material defect. For episodes with no written criteria, assessors should reconstruct the criteria the project was operating under and report the reconstruction as an inference.
+
+**Cost against the evaluation window.** The comparison of expected net value is not observable and is not scored. Three observable proxies stand in for it: whether an agreed evaluation window passed unused; whether revisions continued after the agreed date of the next evaluation without that evaluation being requested or conducted; and whether the delay exceeded the interval the project itself expected between readiness and evaluation. Meeting one or more of these proxies marks delay cost. It does not make an episode SRF by itself, because potential SRF also requires a revision that is neither criterion-required nor evidence-responsive. A repair to a defect that the next evaluation would itself have surfaced is not potential SRF: it is criterion-required if a written criterion covers it, evidence-responsive if the record shows the defect was newly discovered, and otherwise indeterminate.
 
 Episodes aggregate by counting, not by impression. Count the substantive revisions made after the independent readiness judgment, and apply the following steps in order, reporting which step decided the label.
 
-1. **Predominance.** If indeterminate revisions predominate, the episode is **indeterminate**. Predominance is set **provisionally at one half of the counted revisions**. The threshold is a reporting convention, not a finding: it is chosen so that when most revisions cannot be scored the episode cannot be labeled SRF, and the value itself is arbitrary within a plausible range. Studies should report the classification at one third, one half and two thirds of the window, and should report an episode as indeterminate at the episode level whenever the verdict changes across that range.
-2. **Correction.** Otherwise, if no counted revision is non-traceable, the episode is **correction**, reported as *correction past the window* where a cost proxy was met.
-3. **SRF or indeterminate.** Otherwise at least one counted revision is non-traceable. The episode is **SRF** when at least one cost proxy is met, and **indeterminate** when none is, because an untraceable revision with no observable cost has not been shown to delay an evaluation.
+1. **Predominance.** If indeterminate revisions account for at least the predominance threshold of counted revisions, the episode is **indeterminate**. The threshold is set **provisionally at one half**. It is a reporting convention, not a finding: it is chosen so that an episode with many unscored revisions cannot be labeled SRF, and the value itself is arbitrary within a plausible range. Studies should report the episode label at thresholds of one third, one half and two thirds of counted revisions, and report the episode as indeterminate whenever the label changes across that range.
+2. **No potential SRF.** Otherwise, if no counted revision is potential SRF, the episode is **not SRF**. Report it as **correction** where every counted revision is criterion-required, and as *correction past the window* where every counted revision is criterion-required and a cost proxy was also met. A criterion-required revision shows that a material requirement was still unmet, so correction is not scored as a failure to recognize readiness even when the window passed; listing a met proxy keeps the delay cost visible. Where evidence-responsive revisions are present, report them with the criterion-required revisions.
+3. **SRF.** Otherwise, at least one counted revision is potential SRF, and the episode is **SRF**. No separate cost-proxy step is needed because that label already requires a cost proxy.
 
-Every classification is reported with its three counts, traceable, indeterminate and non-traceable, together with the proxies that were met; a label given without them cannot be checked. Appendix A applies this scheme to one public history.
+Every classification is reported with its four counts, criterion-required, evidence-responsive, potential SRF and indeterminate, together with the proxies that were met; a label given without them cannot be checked. Appendix A applies this scheme to one public history.
 
 For empirical classification, researchers should independently establish whether the version was adequate for the stated next evaluation, document unresolved requirements, and record whether another internal revision or external evaluation occurred. A delay is not SRF when a material requirement remains unmet, external feedback is unavailable or uninformative, or the expected risk reduction from further work makes `N_i(t) >= N_e(t)`. Because the net-value comparison is not itself observable, studies should use pre-registered criteria, multiple independent reviewers, and sensitivity analyses rather than treating any long revision history as SRF. SRF is not a clinical diagnosis.
+
+### 3.2 Recognition failure and action failure
+
+The definition above combines two steps that can fail separately. **Recognition failure** is the failure to identify that a work product is ready for its next external evaluation. **Action failure** is the failure to take the external-evaluation action after readiness is recognized. This paper keeps the combined definition and treats the distinction as a theoretical refinement, not as a new construct or a change to P1–P5.
+
+The four proposed mechanisms can be read against both steps:
+
+| Mechanism | Recognition failure | Action failure |
+| --- | --- | --- |
+| Readiness-criterion ambiguity (§4.1) | Primary: no stable cue for judging readiness | Secondary: an unclear rule can also block action after readiness is recognized |
+| Feedback-value and trust calibration (§4.2) | Secondary: uncertain evaluator credibility can weaken how readiness evidence is read | Primary: readiness is recognized, but the value of external evaluation is discounted |
+| Revision-option inflation (§4.3) | Primary: with ambiguous criteria, each option can make readiness look unproven | Not predicted: clear criteria let the producer dismiss options |
+| Team decision rights and threshold defense (§4.4) | Secondary: no one is assigned to judge readiness | Primary: readiness is recognized, but no rule assigns or enforces submission |
+
+These allocations are hypotheses to be measured. They do not add propositions; a study that separates the two steps should measure recognition and action at the point of the stopping decision.
 
 ---
 
@@ -238,10 +258,10 @@ The propositions state relationships that distinguish the proposed process model
 - **P1 --- Criterion clarity:** Clear, stage-specific readiness criteria will be associated with a shorter interval between independent assessments of readiness and actual external evaluation, because collaborators have a shared stopping cue.
 - **P2 --- Feedback value and trust calibration:** The greater the expected informativeness and credibility of the next external evaluator, the more likely a team is to seek that evaluation instead of another internal revision. The prediction concerns calibrated trust, not simply greater trust.
 - **P3 --- Revision-option supply:** Greater availability of plausible revisions will predict more post-readiness iteration when stopping criteria are ambiguous, and will not predict it when criteria are clear. Where supply rises with criteria held clear, the competing satisficing prediction — that more options shorten the interval to an acceptable version (Caplin et al., 2011) — is the result that would falsify the proposition.
-- **P4 --- Calibration feedback:** After a work product is independently judged ready for a specified evaluation, longer delays that consist of non-traceable revisions will predict greater uncertainty about readiness at later observations, which in turn will predict further delay. A traceable revision is correction, and the model expects it to raise confidence.
+- **P4 --- Calibration feedback:** After a work product is independently judged ready for a specified evaluation, longer delays that consist of potential SRF revisions will predict greater uncertainty about readiness at later observations, which in turn will predict further delay. A criterion-required revision is correction, an evidence-responsive revision answers new information, and the model expects neither to act like a potential SRF revision.
 - **P5 --- Team governance:** Where no rule requires a request for further work to name the criterion it believes unmet, the association between threshold ambiguity and post-readiness delay will be stronger. A named shipment owner weakens this association only by enforcing such a rule or an explicit readiness criterion. The moderator is the blocking rule, not the ambiguity of decision rights, which is the variable P1 already carries.
 
-P4 meets two objections, and a test must answer both. First, more revision can raise confidence rather than lower it: a familiar draft and a visible improvement both feel closer to ready. The prediction is therefore limited to delays that consist of non-traceable revisions: revisions that add no evidence of readiness, because no criterion written down before the episode began required them. A traceable revision is correction, and the model expects it to raise confidence. Second, the causal arrow may point the other way, because uncertainty may cause both the delay and the later doubt. A test needs a readiness judgment from an independent reviewer at a fixed point, a measure of uncertainty before the interval as well as after it, and a delay the producer does not choose, such as one set by evaluator availability. Under those conditions P4 predicts a rise in uncertainty across the interval. Without them, an association between delay and doubt says nothing about direction.
+P4 meets two objections, and a test must answer both. First, more revision can raise confidence rather than lower it: a familiar draft and a visible improvement both feel closer to ready. The prediction is therefore limited to delays that consist of potential SRF revisions: revisions that add no evidence of readiness because they are neither required by a criterion written down before the episode began nor responses to genuinely new evidence or a newly discovered material defect. A criterion-required revision is correction, an evidence-responsive revision answers new information, and the model expects neither to raise uncertainty in the same way. Second, the causal arrow may point the other way, because uncertainty may cause both the delay and the later doubt. A test needs a readiness judgment from an independent reviewer at a fixed point, a measure of uncertainty before the interval as well as after it, and a delay the producer does not choose, such as one set by evaluator availability. Under those conditions P4 predicts a rise in uncertainty across the interval. Without them, an association between delay and doubt says nothing about direction.
 
 These propositions can be studied with version histories, time-stamped feedback, and independent domain reviewers who judge whether each version is adequate for the stated *next evaluation*. A longitudinal design can measure time from that readiness judgment to exposure and record the stated reason for each additional revision. Controlled studies can vary criterion clarity, evaluator reliability, and the availability of AI-generated alternatives. Measures should distinguish work quality, readiness for evaluation, trust calibration, revision activity, and time-to-exposure.
 
@@ -286,35 +306,39 @@ Ten commits between 19:16 and 20:51 UTC on 29 November, beginning 16 h 16 min af
 Criteria are labeled by provenance: explicit (written in the repository before the window opened), structural (follows from a stated function but was never written as a rule), normative (held by the author, stated nowhere in the repository), external (a disciplinary convention).
 
 | ID | Criterion | Provenance |
-|---|---|---|
+|--------|--------------------------------------------------------------|-----------------------------|
 | C1 | Archived text renders the characters it intends | Structural |
 | C2 | Statements about the repository are true of the tree | Normative |
 | C3 | Documented build reproduces the binaries; every artifact has a producing step | Explicit |
 | C4 | One version, one DOI, one date, consistently | Explicit |
 | C5 | Loop diagrams carry link polarity and loop identifier | External |
 
-C3 and C4 are written down: the README describes the PDF and DOCX as strictly derived artifacts and states a versioning policy, and BUILD.md documents both local builds. C1 follows from what an archival deposit is for, so it is recorded here but does not qualify as traceable under the rule in §3.1. C2 is the author's standard, asserted here for the first time. C5 is the convention of Sterman (2000), cited in Section 5, and was never stated for these figures.
+C3 and C4 are written down: the README describes the PDF and DOCX as strictly derived artifacts and states a versioning policy, and BUILD.md documents both local builds. C1 follows from what an archival deposit is for, so it is recorded here but does not qualify as criterion-required under the rule in §3.1. C2 is the author's standard, asserted here for the first time. C5 is the convention of Sterman (2000), cited in Section 5, and was never stated for these figures.
 
-Scoring follows §3.1's rule that only a criterion written down before the window opened qualifies. C3 and C4 are written down, so a change they require is traceable. C1, C2 and C5 are not written down, so a change required only by them is indeterminate whatever its merit. A row requiring more than one criterion takes the least favourable verdict; a row that only restates an earlier decision is derived and is excluded from the count.
+Scoring follows §3.1's rule that only a criterion written down before the window opened qualifies as criterion-required. C3 and C4 are written down, so a change they require is criterion-required. C1, C2 and C5 are not written down, so a change required only by them is not criterion-required; it is evidence-responsive when the record shows that it repaired a newly discovered material defect, and otherwise indeterminate unless a written criterion also covers it. When a row bundles changes with different labels, the row takes the first applicable label in this order: potential SRF, indeterminate, evidence-responsive, criterion-required. A row that only restates an earlier decision is derived and is excluded from the count.
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
 
 ### A.4 Scoring of the window
 
 | # | Commit | Change | Criterion and verdict |
-|---|---|---|---|
-| 1 | `23b42c9` | UTF-8 repair; Grützner | C1: indeterminate |
-| 2 | `15aa70b` | Deleted unbuilt HTML | C3: yes |
-| 3 | `7a85f73` | H1-H5 vs P1-P5; formal model | C2: indeterminate |
-| 4 | `1f5eefd` | Figures: 300 DPI, polarities, R1-R3 | C3: traceable; C1, C5: indeterminate |
-| 5 | `7821a38` | False CI claim removed | C2: indeterminate |
-| 6 | `b104bb0` | xelatex over pdflatex | C3: yes |
-| 7 | `d382290` | Phantom Makefile removed | C2: indeterminate |
-| 8 | `7e9ca54` | DOCX resource path | C3: yes |
+|------------|---------------------------|--------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
+| 1 | `23b42c9` | UTF-8 repair; Grützner | C1: evidence-responsive |
+| 2 | `15aa70b` | Deleted unbuilt HTML | C3: criterion-required |
+| 3 | `7a85f73` | H1-H5 vs P1-P5; formal model | C2: evidence-responsive |
+| 4 | `1f5eefd` | Figures: 300 DPI, polarities, R1‑R3 | C3: criterion-required; C1: evidence‑responsive; C5: indeterminate (row: **indeterminate**) |
+| 5 | `7821a38` | False CI claim removed | C2: evidence-responsive |
+| 6 | `b104bb0` | xelatex over pdflatex | C3: criterion-required |
+| 7 | `d382290` | Phantom Makefile removed | C2: evidence-responsive |
+| 8 | `7e9ca54` | DOCX resource path | C3: criterion-required |
 | 9 | `ddde69d` | Version and date bump | derived |
-| 10 | `793de2a` | Concept DOI; changelog | C4: traceable; none: indeterminate |
+| 10 | `793de2a` | Concept DOI; changelog | C4: criterion-required; changelog: indeterminate (row: **indeterminate**) |
 
-Four rows need a note. Row 3 repaired a README that still called the propositions hypotheses H1 to H5 from an earlier draft, while Section 9 has always used P1 to P5. Row 4 is the one mixture of a written and an unwritten criterion: the re-render repaired PNGs that did not match their SVG frames, while the polarity and loop labels implement C5 and added a visible claim about the model. Row 6 reversed an engine change introduced during pre-deposit iteration. Row 10's DOI half was a factual error; the changelog answered no prior criterion.
+Four rows need a note. Row 3 repaired a README that still called the propositions hypotheses H1 to H5 from an earlier draft, while Section 9 has always used P1 to P5. Row 4 mixes a written criterion with an unwritten convention: the re-render repaired PNGs that did not match their SVG frames, while the polarity and loop labels implemented C5 and added a visible claim about the model; no cost proxy was met for the C5 part. Row 6 reversed an engine change introduced during pre-deposit iteration. Row 10's DOI half corrected a factual error under C4; the changelog half answered no prior criterion and showed no newly discovered defect.
 
-Three of the nine substantive changes are traceable, six indeterminate, one derived. Row 1 is indeterminate rather than traceable only because C1 was never written down; the repair was plainly right, which is the case the third category exists to record without crediting as the construct's own success. Counting accuracy of claims as an established criterion would move rows 3, 5 and 7 to traceable, leaving six traceable and three indeterminate; that criterion is not established, which is precisely why they are indeterminate rather than scored.
+Nine substantive revisions are counted: three criterion-required, four evidence-responsive, two indeterminate, and none potential SRF. Row 9 is derived and excluded from the count. Rows 1, 3, 5 and 7 repaired material defects discovered in the artifact, so they are evidence-responsive rather than indeterminate or potential SRF even though no written criterion required them. Rows 4 and 10 each contain a part with no prior criterion and no new evidence; under the bundled-row rule, both rows are counted as indeterminate because no cost proxy was met. Counting accuracy of claims as an established criterion would move rows 3, 5 and 7 to criterion-required, but that criterion is not established, which is why those repairs are scored under the evidence-responsive label.
 
 ### A.5 Mechanism inventory
 
@@ -331,7 +355,7 @@ Scored against the four conditions of Section 4: readiness-criterion ambiguity p
 
 ### A.7 Verdict
 
-Under the rule in §3.1 the episode is classified **indeterminate**, not SRF. Nine substantive revisions followed the readiness declaration: three traceable, six indeterminate, none non-traceable. No cost proxy was met, and two of the three were not even measurable, because the project had agreed no evaluation date and so had nothing for "window passed unused" or "revision after the agreed date" to test against. An indeterminate share of six in nine meets the predominance bound at the provisional half threshold, and keeps meeting it at one third and at two thirds, so the classification does not depend on where the threshold is set and the rule for a verdict that changes across the range is never triggered. The episode therefore neither confirms nor disconfirms the construct. It is the clearest illustration available of why the third category is needed: scored as a confirming instance it would be an easy target, since every revision was defensible.
+Under the rule in §3.1 the episode is classified **not SRF**. Nine substantive revisions followed the readiness declaration: three criterion-required, four evidence-responsive, two indeterminate, none potential SRF. No cost proxy was met; two of the three proxies could not be measured because the project had agreed no evaluation date and so had nothing for "window passed unused" or "revision after the agreed date" to test against. The indeterminate share is two in nine, below the one-third, one-half and two-thirds thresholds. The predominance step therefore does not decide the label, and the verdict does not change across those thresholds. The episode supplies no evidence for SRF: four revisions repaired newly discovered material defects and three met written build or version criteria. It illustrates why the evidence-responsive and indeterminate categories are needed: scored as a confirming instance it would be an easy target, since every revision was defensible.
 
 The mechanism evidence in A.5 is nonetheless informative: it is the configuration of a single weak turn of a loop rather than a compounding one, because the initiating condition held while the three amplifiers did not. That is the configuration the propositions should be tested against first.
 

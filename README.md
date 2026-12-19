@@ -121,7 +121,7 @@ Prolonging internal polishing without external exposure would itself constitute 
 │   ├── SRF_V1_Manuscript.md    # Primary source manuscript in GitHub Flavored Markdown
 │   ├── SRF_V1_Manuscript.pdf   # Publication-ready compiled PDF (XeLaTeX / pdflatex)
 │   ├── SRF_V1_Manuscript.docx  # Compiled Word document
-│   ├── BUILD-INFO              # What built the binaries: version, source and figure hashes
+│   ├── BUILD-INFO              # What built the binaries: version, source, reference and figure hashes
 │   └── reference.docx          # Pandoc reference document: Letter, 1in margins
 ├── scripts/
 │   ├── build.ps1               # Local Windows PowerShell compilation script
@@ -176,7 +176,7 @@ If you reference this conceptual framework, cite it using the metadata in [`CITA
 @article{beebe2026srf,
   author       = {Beebe, J.B.T.},
   title        = {Shipment Recognition Failure (SRF): A Theory of Over-Optimization and Calibration Delay in Human-AI Systems},
-  journal      = {Nuera Research and Developmental Laboratories Preprints},
+  journal      = {Independent Researcher},
   year         = {2026},
   version      = {1.1.0},
   doi          = {10.5281/zenodo.25256766},
